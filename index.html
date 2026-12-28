@@ -1116,11 +1116,12 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     }).join("");
     $("left").innerHTML = `<h3>Bài tập ${b.id}${b.n ? ". " + b.n : ""}</h3><p class="de">${hat(b.de)}</p>${b.hinh || ""}`;
     const ready = b.cm ? M.chk[1] && M.chk[2] && (!b.f || M.chk[0]) : b.a || M.chk.every(Boolean), gm = st.gm || 1, names = ["định hướng", "phương pháp", "khung lời giải"];
+    const rieng = nc && !!P[S.cur].cau[c].gk, xem1 = !b.gk || st.g1 || st.open > 1 || st.end || nc && !rieng && M.q.some((x) => x && (x.g1 || x.open > 1));
     let h = `<div class="lock" role="img" aria-label="Đã mở ${st.open} trên 3 thẻ">${[1, 2, 3].map((i) => `<span${st.open >= i ? ` class="c${i}"` : ""}></span>`).join("")}</div>`;
     if (!ready) h += `<div class="box checks"><h3>Trước hết, em làm vào vở</h3>${["Vẽ hình", "Ghi giả thiết", "Ghi kết luận"].map((t, i) => b.cm && !i ? "" : `<label for="k${i}"><input type="checkbox" id="k${i}" data-k="${i}"${M.chk[i] ? " checked" : ""}>${t}</label>`).join("")}<p>${!b.cm ? "Đánh dấu đủ ba việc để bắt đầu." : b.f ? "Đánh dấu hai việc này và tích ô “Em đã vẽ xong hình vào vở” ở dưới đề bài để làm tiếp." : "Đánh dấu đủ hai việc để làm tiếp."}</p></div>`;
     else {
       if (nc) h = `<div class="cau" id="cauh" tabindex="-1">${b.cau.map((x, i) => `<b class="${i == c ? "now" : i < c ? "xong" : ""}">Câu ${chu(i)}${i < c || i == c && st.end ? " ✓" : i > c ? " (làm sau)" : ""}</b>`).join("")}</div>${b.cau.slice(0, c).map((x, i) => `<details class="box"><summary>Xem lại lời giải câu ${chu(i)}</summary>${x.s.map((t) => `<p>${hat(t)}</p>`).join("")}</details>`).join("")}` + h;
-      [1, 2, 3].filter((i) => i <= st.open).forEach((i) => h += `<div class="card c${i}" id="c${i}" tabindex="-1"><h3>Thẻ ${i}: ${names[i - 1]}</h3>${i == 1 ? b.gk ? gkB(b.gk, nc && b.gk[1].length > 1 ? c : -1) + (b.cm ? "<p>Em so với giả thiết, kết luận đã ghi trong vở.</p>" : "") : b.h1.map((t) => `<p>${hat(t)}</p>`).join("") : i == 2 ? `<ol>${b.h2.slice(0, gm).map((t, k) => `<li id="gm${k + 1}" tabindex="-1">${hat(t)}</li>`).join("")}</ol>${gm < b.h2.length ? '<button id="gnext">Gợi mở tiếp theo</button>' : ""}` : card3(b, st) + `<button id="chk3">Kiểm tra chỗ trống</button><p class="msg" role="status">${st.chk3 ? blanks(b).every((a, k) => st.fill[k] === a) ? "Đúng hết rồi. Đây chính là lời giải của bài. Em chép vào vở rồi trả lời câu hỏi bên dưới nhé." : "Còn chỗ chưa đúng, em xem lại các ô màu hồng." : ""}</p>`}</div>` + (i == 2 && b.sd && gm >= b.h2.length && (st.so || !st.end && !(st.chk3 && du3(b, st))) ? sdV(b, st, nc ? " câu " + chu(c) : "", "sdb") : ""));
+      [1, 2, 3].filter((i) => i <= st.open).forEach((i) => h += `<div class="card c${i}" id="c${i}" tabindex="-1"><h3>Thẻ ${i}: ${names[i - 1]}</h3>${i == 1 ? b.gk ? xem1 ? gkB(b.gk, nc && b.gk[1].length > 1 ? c : -1) + "<p>Em so với bài trong vở, chỗ nào thiếu hoặc sai thì sửa lại nhé.</p>" : `<p><b>Em hãy viết giả thiết và kết luận của ${rieng ? "câu " + chu(c) : "bài toán"} vào vở.</b></p><p>Giả thiết: đề bài cho biết những gì?</p><p>Kết luận: đề bài yêu cầu làm gì?</p><button id="xem1">Em đã viết xong, xem kết quả</button>` : b.h1.map((t) => `<p>${hat(t)}</p>`).join("") : i == 2 ? `<ol>${b.h2.slice(0, gm).map((t, k) => `<li id="gm${k + 1}" tabindex="-1">${hat(t)}</li>`).join("")}</ol>${gm < b.h2.length ? '<button id="gnext">Gợi mở tiếp theo</button>' : ""}` : card3(b, st) + `<button id="chk3">Kiểm tra chỗ trống</button><p class="msg" role="status">${st.chk3 ? blanks(b).every((a, k) => st.fill[k] === a) ? "Đúng hết rồi. Đây chính là lời giải của bài. Em chép vào vở rồi trả lời câu hỏi bên dưới nhé." : "Còn chỗ chưa đúng, em xem lại các ô màu hồng." : ""}</p>`}</div>` + (i == 2 && b.sd && gm >= b.h2.length && (st.so || !st.end && !(st.chk3 && du3(b, st))) ? sdV(b, st, nc ? " câu " + chu(c) : "", "sdb") : ""));
       if (!st.end) {
         h += b.a ? `<div class="box"><h3>Em ${b.cm ? `chứng minh xong ${nc ? `câu ${chu(c)} ` : ""}vào vở rồi thì trả lời` : nc ? `làm câu ${chu(c)} vào vở, rồi ` : "làm vào vở, rồi "}${b.cm ? "" : b.dk ? "viết điều kiện cần thêm" : b.a.every((x) => x[2]) ? "chọn đáp án" : b.dem ? "trả lời" : typeof b.a[0][1] == "string" ? "viết kí hiệu" : "nhập đáp số"}</h3><div class="ans${b.a.every((x) => x[2]) && b.a.length == 6 ? " cap" : b.a.some((x) => {
           var _a2, _b2;
@@ -1129,6 +1130,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
         h += `</div>`;
         if (st.open == 2 && gm < b.h2.length) h += `<div class="box"><h3>Em đang vướng?</h3><p>Em suy nghĩ rồi bấm “Gợi mở tiếp theo” ở thẻ 2. Xem hết các gợi mở${b.sd ? " và hoàn thành sơ đồ tư duy ngược" : ""} thì mới mở được thẻ 3.</p></div>`;
         else if (st.open == 2 && b.sd && !st.so) h += '<div class="box" id="khoa3"><h3>Em đang vướng?</h3><p>Em hoàn thành sơ đồ tư duy ngược ở trên thì mới mở được thẻ 3.</p></div>';
+        else if (st.open == 1 && !xem1) h += '<div class="box"><h3>Em đang vướng?</h3><p>Em viết giả thiết, kết luận rồi bấm “Em đã viết xong, xem kết quả” ở thẻ 1 thì mới mở được thẻ 2.</p></div>';
         else if (st.open < 3) h += `<div class="box"><h3>Em đang vướng?</h3><button id="open" style="margin-top:8px">Mở thẻ ${st.open + 1}: ${names[st.open]}</button></div>`;
       } else {
         const nx = mine[mine.indexOf(S.cur) + 1];
@@ -1958,6 +1960,9 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
       st.open++;
       note = "";
       foc = "c" + st.open;
+    } else if (t.id == "xem1") {
+      st.g1 = 1;
+      foc = "c1";
     } else if (t.id == "gnext") {
       st.gm = (st.gm || 1) + 1;
       foc = "gm" + st.gm;
