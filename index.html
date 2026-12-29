@@ -42,12 +42,12 @@ nav{flex-basis:100%;display:flex;gap:4px}
 nav a{color:#fff;text-decoration:none;padding:11px 16px;border-radius:12px 12px 0 0;font-weight:600}
 nav a[aria-current]{background:var(--bg);color:var(--ink)}
 .kn{display:none}
-@media(max-width:480px){nav{gap:0}nav a{padding:11px 8px;font-size:14px;white-space:nowrap}}@media(max-width:780px){.kd{display:none}.kn{display:inline}}
+@media(max-width:480px){nav{gap:0}nav a{padding:11px 7px;font-size:14px;white-space:nowrap}}@media(max-width:780px){.kd{display:none}.kn{display:inline}}@media(max-width:400px){nav a{padding:11px 6px}nav .okh{display:none}}@media(max-width:350px){nav a{padding:11px 4px;font-size:12.5px}}
 </style>
 <header><div class="w">
 <div><h1>Mở khóa Hình học</h1><p>Tự làm trước, vướng chỗ nào mở thẻ gợi ý chỗ đó.</p></div>
 <div class="code" id="who" hidden>Mã số: <b id="me"></b><a href="#ket-qua" id="tsao" aria-label="Số sao của em"></a></div>
-<nav id="nav" aria-label="Các mục"><a href="#lam-bai"><span class="kd">Ôn tập theo bài học</span><span class="kn">Ôn tập</span></a><a href="#kho-tro-choi"><span class="kd">Chơi vui - Học giỏi</span><span class="kn">Chơi vui</span></a><a href="#nong-trai"><span class="kd">Nông trại toán học</span><span class="kn">Nông trại</span></a><a href="#ket-qua">Kết quả</a><a href="#giao-vien" id="tabgv"><svg class="okh" viewBox="0 0 20 22" width="15" height="17" aria-hidden="true"><path d="M5 10V6.5a5 5 0 0 1 10 0V10" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="2" y="9.5" width="16" height="11.5" rx="2.5" fill="currentColor"/></svg><span class="kd">Giáo viên</span><span class="kn">GV</span></a></nav>
+<nav id="nav" aria-label="Các mục"><a href="#lam-bai"><span class="kd">Ôn tập theo bài học</span><span class="kn">Ôn tập</span></a><a href="#kho-tro-choi"><span class="kd">Chơi vui - Học giỏi</span><span class="kn">Chơi vui</span></a><a href="#nong-trai">Nhặt tri thức</a><a href="#ket-qua">Kết quả</a><a href="#giao-vien" id="tabgv"><svg class="okh" viewBox="0 0 20 22" width="15" height="17" aria-hidden="true"><path d="M5 10V6.5a5 5 0 0 1 10 0V10" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="2" y="9.5" width="16" height="11.5" rx="2.5" fill="currentColor"/></svg><span class="kd">Giáo viên</span><span class="kn">GV</span></a></nav>
 </div></header>
 <style>
 main{padding-block:20px 56px}
@@ -389,13 +389,13 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 @keyframes ntlon{0%{transform:scale(.4)}60%{transform:scale(1.15)}100%{transform:scale(1)}}.ntmoi{-webkit-transform-origin:50% 100%;transform-origin:50% 100%;transform-box:fill-box;animation:ntlon .6s ease-out}
 @keyframes ntmay{from{transform:translateX(-30px)}to{transform:translateX(60px)}}.ntmay{animation:ntmay 24s ease-in-out infinite alternate}@keyframes ntvat{0%,86%,100%{transform:none}90%,96%{transform:translateY(-5px)}93%{transform:translateY(0)}}.ntvat{animation:ntvat 5s infinite}@media(prefers-reduced-motion:reduce){.ntmoi,.ntmay,.ntvat{animation:none}}
 .nto{margin:10px -4px 0;font-size:0}.dg .nto button,.dg .nto .mon{display:inline-block;vertical-align:top;width:calc(33.33% - 8px);margin:4px;box-sizing:border-box;background:#fffdf6;color:#1c1a12;font-size:16px;line-height:1.25;padding:8px 4px;border-radius:14px;min-height:0;font-weight:700;text-align:center}
-.nto svg{display:block;width:72px;height:72px;margin:0 auto 4px}.nto small{display:block;font-size:14px;font-weight:600;color:#4d4634}.dg .nto button.co{background:#dff3e7}.dg .nto button:disabled{opacity:.55}.dg .nto button.chon{background:#ffd23f}
+.nto svg{display:block;width:72px;height:72px;margin:0 auto 4px}.nhat{font-weight:600;font-size:19px;margin:0 0 14px;color:var(--g)}.nto small{display:block;font-size:14px;font-weight:600;color:#4d4634}.dg .nto button.co{background:#dff3e7}.dg .nto button:disabled{opacity:.55}.dg .nto button.chon{background:#ffd23f}
 .dg .nth{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:10px 14px;margin:10px 0}.nth u{text-decoration-color:#d63a33;text-underline-offset:4px}
 .dg .ntt button{display:block;width:100%;margin:8px 0 0;background:#fff;font-size:18px;line-height:1.35;text-align:left;padding:10px 14px}
 .dg .ntb button{font-size:17px;padding:6px 14px;min-height:46px}.dg .nte{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:8px 12px;margin:8px 0;font-size:17px}.nte svg{width:34px;height:34px;vertical-align:middle}
 .dg .nte button:disabled{opacity:.5}#nt .mmnote{margin-bottom:10px}.dg select.nts{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:0;padding:4px 10px;background:#fffdf6;color:#1c1a12}
 </style>
-<section id="v-nt" hidden><h2>Nông trại toán học</h2><div id="nt" class="dg"><div id="ntb"></div></div></section>
+<section id="v-nt" hidden><h2>Nhặt tri thức</h2><p class="nhat">Mỗi ngày nhặt một chút – mỗi ngày tiến bộ một chút</p><div id="nt" class="dg"><div id="ntb"></div></div></section>
 <!-- Khung làm bài tập, dùng chung cho mọi bài học -->
 <section id="v-bt" hidden>
 <a class="back" id="btback" href="#on-theo-bai">← Quay lại</a><h2 id="btitle" style="margin-bottom:16px"></h2>
