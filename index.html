@@ -42,19 +42,19 @@ nav{flex-basis:100%;display:flex;gap:4px}
 nav a{color:#fff;text-decoration:none;padding:11px 16px;border-radius:12px 12px 0 0;font-weight:600}
 nav a[aria-current]{background:var(--bg);color:var(--ink)}
 .kn{display:none}
-@media(max-width:480px){nav{gap:0}nav a{padding:11px 8px;font-size:14px;white-space:nowrap}.kd{display:none}.kn{display:inline}}
+@media(max-width:480px){nav{gap:0}nav a{padding:11px 8px;font-size:14px;white-space:nowrap}}@media(max-width:780px){.kd{display:none}.kn{display:inline}}
 </style>
 <header><div class="w">
 <div><h1>Mở khóa Hình học</h1><p>Tự làm trước, vướng chỗ nào mở thẻ gợi ý chỗ đó.</p></div>
 <div class="code" id="who" hidden>Mã số: <b id="me"></b><a href="#ket-qua" id="tsao" aria-label="Số sao của em"></a></div>
-<nav id="nav" aria-label="Các mục"><a href="#lam-bai">Làm bài</a><a href="#kho-tro-choi"><span class="kd">Chơi vui - Học giỏi</span><span class="kn">Chơi vui</span></a><a href="#nong-trai"><span class="kd">Nông trại tri thức</span><span class="kn">Nông trại</span></a><a href="#ket-qua">Kết quả</a><a href="#giao-vien" id="tabgv"><svg class="okh" viewBox="0 0 20 22" width="15" height="17" aria-hidden="true"><path d="M5 10V6.5a5 5 0 0 1 10 0V10" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="2" y="9.5" width="16" height="11.5" rx="2.5" fill="currentColor"/></svg><span class="kd">Giáo viên</span><span class="kn">GV</span></a></nav>
+<nav id="nav" aria-label="Các mục"><a href="#lam-bai"><span class="kd">Ôn tập theo bài học</span><span class="kn">Ôn tập</span></a><a href="#kho-tro-choi"><span class="kd">Chơi vui - Học giỏi</span><span class="kn">Chơi vui</span></a><a href="#nong-trai"><span class="kd">Nông trại toán học</span><span class="kn">Nông trại</span></a><a href="#ket-qua">Kết quả</a><a href="#giao-vien" id="tabgv"><svg class="okh" viewBox="0 0 20 22" width="15" height="17" aria-hidden="true"><path d="M5 10V6.5a5 5 0 0 1 10 0V10" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="2" y="9.5" width="16" height="11.5" rx="2.5" fill="currentColor"/></svg><span class="kd">Giáo viên</span><span class="kn">GV</span></a></nav>
 </div></header>
 <style>
 main{padding-block:20px 56px}
 .pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 .pick button{border-color:var(--line);color:var(--ink);padding:8px 14px}
 .pick [aria-pressed=true]{background:var(--band);border-color:var(--band);color:#fff}
-.pick .ok::after{content:" ✓"}
+.pick .ok::after{content:" ✓"}.pick .xemda::after{content:" ↺"}.pick .xemda{border-style:dashed}#ltmo{margin:0 0 14px}
 .work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
 @media(max-width:680px){.work{grid-template-columns:minmax(0,1fr)}}
 .fig{width:100%;display:block;border:2px solid var(--line);border-radius:14px;margin-top:14px}
@@ -133,7 +133,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 @media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}.two a{min-height:0}.two svg{height:70px}}
 </style>
 <section id="v-on-theo-bai" hidden>
-<h2>Ôn luyện theo bài học</h2><p>Hôm nay em muốn ôn bài nào?</p><div class="les" id="les"></div></section>
+<h2>Ôn tập theo bài học</h2><p>Hôm nay em muốn ôn bài nào?</p><div class="les" id="les"></div></section>
 <section id="v-bai" hidden>
 <a class="back" href="#on-theo-bai">← Các bài học</a><h2 id="ltitle"></h2>
 <div class="two" id="lcards"></div></section>
@@ -187,7 +187,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 @media(max-width:680px){.kt{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="v-kt" hidden><a class="back" id="ktback" href="#on-theo-bai">← Quay lại</a><h2 id="kttitle"></h2><div id="ktbox"></div></section>
-<section id="v-lt" hidden><a class="back" id="ltback" href="#on-theo-bai">← Quay lại</a><h2 id="lttitle"></h2><div class="lt"><div class="pick" id="ltpick" style="margin:14px 0" role="group" aria-label="Chọn câu hỏi"></div><div id="ltbox"></div></div></section>
+<section id="v-lt" hidden><a class="back" id="ltback" href="#on-theo-bai">← Quay lại</a><h2 id="lttitle"></h2><div class="lt"><div class="pick" id="ltpick" style="margin:14px 0" role="group" aria-label="Chọn câu hỏi"></div><p id="ltmo" role="status"></p><div id="ltbox"></div></div></section>
 <!-- Kho trò chơi: ôn tập chung cả chương, mở tự do. Thêm trò mới: thêm một dòng vào mảng TC và một nhánh trong route(). -->
 <section id="v-kho-tro-choi" hidden><h2>Chơi vui - Học giỏi</h2><p>Vừa chơi vừa ôn tập chương Tam giác bằng nhau. Em chọn một trò để bắt đầu nhé.</p><div class="two" id="tcds"></div></section>
 <!-- Trò chơi kéo co với máy -->
@@ -395,7 +395,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 .dg .ntb button{font-size:17px;padding:6px 14px;min-height:46px}.dg .nte{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:8px 12px;margin:8px 0;font-size:17px}.nte svg{width:34px;height:34px;vertical-align:middle}
 .dg .nte button:disabled{opacity:.5}#nt .mmnote{margin-bottom:10px}.dg select.nts{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:0;padding:4px 10px;background:#fffdf6;color:#1c1a12}
 </style>
-<section id="v-nt" hidden><h2>Nông trại tri thức</h2><div id="nt" class="dg"><div id="ntb"></div></div></section>
+<section id="v-nt" hidden><h2>Nông trại toán học</h2><div id="nt" class="dg"><div id="ntb"></div></div></section>
 <!-- Khung làm bài tập, dùng chung cho mọi bài học -->
 <section id="v-bt" hidden>
 <a class="back" id="btback" href="#on-theo-bai">← Quay lại</a><h2 id="btitle" style="margin-bottom:16px"></h2>
@@ -1713,6 +1713,31 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     var _a2, _b2;
     return ((_b2 = (_a2 = S.lt) == null ? void 0 : _a2[q.k]) == null ? void 0 : _b2.ok) == 1;
   }).length;
+  const btMo = (n) => {
+    var _a2, _b2;
+    const d = !(LT[n] || []).length || saoLT(n) == LT[n].length;
+    if (d && inn && LT[n] && !((_a2 = S.mbt) == null ? void 0 : _a2[n])) {
+      (S.mbt || (S.mbt = {}))[n] = 1;
+      save();
+    }
+    return d || !!((_b2 = S.mbt) == null ? void 0 : _b2[n]);
+  };
+  const btVao = (n) => btMo(n) || gvMo;
+  const ltSau = () => {
+    const Q = LT[ltN], o = (i) => {
+      var _a2, _b2;
+      return ((_b2 = (_a2 = S.lt) == null ? void 0 : _a2[Q[i].k]) == null ? void 0 : _b2.ok) || 0;
+    }, T = Q.map((x, i) => i).filter((i) => i != ltI), c = [...T.filter((i) => i > ltI), ...T.filter((i) => i < ltI)];
+    const a = c.find((i) => !o(i)), b = c.find((i) => o(i) == 3), me = o(ltI) == 3 && !btMo(ltN);
+    return (me ? '<button class="main" id="ltredo">Làm lại câu này</button>' : "") + (a != null ? `<button class="main" data-lt="${a}">Câu tiếp theo</button>` : btMo(ltN) ? inL(ltN).length ? `<a class="back" href="#bai-${ltN}-bt">Xong lí thuyết, sang bài tập</a>` : `<a class="back" href="#bai-${ltN}">Xong, quay lại Bài ${ltN}</a>` : b != null ? `<button class="main" data-lt="${b}">Đến câu ${b + 1} để làm lại</button>` : "") + (me ? "" : '<button id="ltredo">Làm lại câu này</button>');
+  };
+  const ltMo = () => {
+    const n = ltN, t = LT[n].length, d = saoLT(n), x = LT[n].map((q, i) => {
+      var _a2, _b2;
+      return ((_b2 = (_a2 = S.lt) == null ? void 0 : _a2[q.k]) == null ? void 0 : _b2.ok) == 3 ? i + 1 : 0;
+    }).filter(Boolean);
+    $("ltmo").innerHTML = !inL(n).length ? "" : btMo(n) ? "<b>Phần bài tập đã mở.</b>" : `<b>Đúng ${d}/${t} câu.</b> Em trả lời đúng hết ${t} câu thì phần bài tập sẽ mở.${x.length ? ` Câu ${x.join(", ")} em đã xem đáp án nên cần làm lại cho đúng.` : ""}`;
+  };
   let ltN = 12, ltI = 0, ltShow = false, ltMsg = "";
   function ltDraw() {
     var _a2;
@@ -1720,8 +1745,9 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     $("ltpick").innerHTML = Q.map((x, i) => {
       var _a3, _b2;
       const o = (_b2 = (_a3 = S.lt) == null ? void 0 : _a3[x.k]) == null ? void 0 : _b2.ok;
-      return `<button data-lt="${i}" aria-pressed="${i == ltI}" aria-label="Câu ${i + 1}${o ? ", đã xong" : ""}" class="${o ? "ok" : ""}">${i + 1}</button>`;
+      return `<button data-lt="${i}" aria-pressed="${i == ltI}" aria-label="Câu ${i + 1}${o == 3 ? ", đã xem đáp án, cần làm lại" : o ? ", đã xong" : ""}" class="${o == 3 ? "xemda" : o ? "ok" : ""}">${i + 1}</button>`;
     }).join("");
+    ltMo();
     if (q.y) return bsDraw(q, st);
     const cls = (i) => done || ltShow ? A[i] === key[i] ? "yes" : "no" : "";
     const opt = (g, i, t, fb) => {
@@ -1747,11 +1773,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     if (q.t == "err") h += q.st.map((x, i) => opt(0, i, `<b>Bước ${i + 1}.</b> ${x}`, "Bước này chưa phải chỗ sai đầu tiên.")).join("") + "<h3>Vì sao bước đó sai?</h3>" + q.r.map((x, i) => opt(1, i, x, "Lí do này chưa đúng.")).join("");
     h += `<p class="msg" id="ltmsg" role="status" tabindex="-1">${done ? (st.ok == 3 ? "Đây là đáp án đúng. Em đọc kĩ phần giải thích nhé." : st.ok == 1 ? "Em làm đúng ngay lần đầu." : "Em đã sửa đúng rồi.") + (st.ok < 3 ? ' <span class="sc">★ +1 sao</span>' : "") : ltMsg}</p>`;
     if (done) h += `<div class="ex"><b>Giải thích.</b> ${hat(q.g)}</div>`;
-    const nx = Q.findIndex((x, i) => {
-      var _a3, _b2;
-      return i > ltI && !((_b2 = (_a3 = S.lt) == null ? void 0 : _a3[x.k]) == null ? void 0 : _b2.ok);
-    });
-    h += `<div class="row">${done ? (nx > 0 ? `<button class="main" data-lt="${nx}">Câu tiếp theo</button>` : inL(ltN).length ? `<a class="back" href="#bai-${ltN}-bt">Xong lí thuyết, sang bài tập</a>` : `<a class="back" href="#bai-${ltN}">Xong, quay lại Bài ${ltN}</a>`) + '<button id="ltredo">Làm lại câu này</button>' : '<button class="main" id="ltchk">Kiểm tra</button>' + (st.sai > 1 ? '<button id="ltgive">Xem đáp án</button>' : "")}</div>`;
+    h += `<div class="row">${done ? ltSau() : '<button class="main" id="ltchk">Kiểm tra</button>' + (st.sai > 1 ? '<button id="ltgive">Xem đáp án</button>' : "")}</div>`;
     const vc = $("ltbox").querySelector("video"), dt = (_a2 = $("ltbox").querySelector("details")) == null ? void 0 : _a2.open;
     $("ltbox").innerHTML = h;
     const vm = $("ltbox").querySelector("video");
@@ -1806,11 +1828,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
       h += `<article class="bs${xong ? " bsx" : ""}${y.h ? "" : " bs1"}" id="bs${i}" tabindex="-1">${y.h ? `<div>${y.h}</div>` : ""}<div><p><b>${m ? chu(i) + ") " : ""}${y.de}</b></p>${y.st ? `<div class="bg"><b>Bài giải của bạn ${y.ai}</b>${y.st.map((x, j) => `<p${j && j < y.st.length - 1 ? ' class="th"' : ""}>${hat(x)}</p>`).join("")}</div>` : ""}${xong ? `<p class="fb">✓ ${y.st ? `Bài giải ${y.d ? "đúng" : "sai"}.` : `Cần thêm: ${hat(y.o[y.d][0])}`}</p><p>${hat(y.g)}</p>` : `${y.st ? `<p>Theo em, bài giải này đúng hay sai?</p><div class="dsx">${[[1, "Đúng"], [0, "Sai"]].map(([v, t]) => `<label for="l${i}-${v}"><input type="radio" name="lg${i}" id="l${i}-${v}" data-g="${i}" data-v="${v}"${st.a[i] === v ? " checked" : ""}>${t}</label>`).join("")}</div>` : `<p>Cần thêm điều kiện:</p>${dkO(Array.isArray(st.a[i]) ? st.a[i] : [])}`}<p class="msg" id="ltmsg" role="status" tabindex="-1">${ltMsg}</p><div class="row"><button class="main" id="ltchk">Kiểm tra${m ? " ý " + chu(i) : ""}</button>${st.w > 1 ? `<button id="ltgive">Xem đáp án${m ? " ý này" : ""}</button>` : ""}</div>`}</div></article>`;
     });
     if (st.ok) {
-      const nx = Q.findIndex((x, i) => {
-        var _a2, _b2;
-        return i > ltI && !((_b2 = (_a2 = S.lt) == null ? void 0 : _a2[x.k]) == null ? void 0 : _b2.ok);
-      });
-      h += `<p class="msg" id="ltmsg" role="status" tabindex="-1">${st.ok == 1 ? `Em làm đúng ${m ? "cả bài " : ""}ngay lần đầu.` : m ? "Em đã làm xong cả bài." : "Em đã làm xong câu này."}${st.ok < 3 ? ' <span class="sc">★ +1 sao</span>' : ""}</p>${q.g ? `<div class="ex"><b>Ghi nhớ.</b> ${q.g}</div>` : ""}<div class="row">${nx > 0 ? `<button class="main" data-lt="${nx}">Câu tiếp theo</button>` : ""}<button id="ltredo">Làm lại câu này</button></div>`;
+      h += `<p class="msg" id="ltmsg" role="status" tabindex="-1">${st.ok == 1 ? `Em làm đúng ${m ? "cả bài " : ""}ngay lần đầu.` : m ? "Em đã làm xong cả bài." : "Em đã làm xong câu này."}${st.ok < 3 ? ' <span class="sc">★ +1 sao</span>' : ""}</p>${q.g ? `<div class="ex"><b>Ghi nhớ.</b> ${q.g}</div>` : ""}<div class="row">${ltSau()}</div>`;
     }
     $("ltbox").innerHTML = h;
   }
@@ -1908,7 +1926,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
   const LESSONS = [[12, "Tổng các góc trong một tam giác"], [13, "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác"], [14, "Trường hợp bằng nhau thứ hai và thứ ba của tam giác"], [15, "Các trường hợp bằng nhau của tam giác vuông"], [16, "Tam giác cân. Đường trung trực của đoạn thẳng"]];
   const lessons = () => $("les").innerHTML = LESSONS.map(([n, t]) => {
     const g = inL(n);
-    return `<a href="#bai-${n}"><b>Bài ${n}</b>${t}<small>${[LT[n] ? `Lí thuyết ${ltDone(n)}/${LT[n].length}` : "", g.length ? `Bài tập ${g.filter((i) => at(i).self).length}/${g.length}` : ""].filter(Boolean).join(" · ") || "Đã có kiến thức trọng tâm"}</small><small class="sl">★ ${saoB(n)}/${saoMax(n)} sao</small></a>`;
+    return `<a href="#bai-${n}"><b>Bài ${n}</b>${t}<small>${[LT[n] ? `Lí thuyết ${saoLT(n)}/${LT[n].length}` : "", g.length ? `Bài tập ${g.filter((i) => at(i).self).length}/${g.length}` : ""].filter(Boolean).join(" · ") || "Đã có kiến thức trọng tâm"}</small><small class="sl">★ ${saoB(n)}/${saoMax(n)} sao</small></a>`;
   }).join("");
   const VIEWS = ["vao", "on-theo-bai", "bai", "kt", "lt", "bt", "ket-qua", "khoa", "giao-vien", "tc", "mm", "bc", "sg", "cg", "lc", "rr", "td", "nc", "oq", "tt", "nt", "kho-tro-choi"];
   const GV_S = "6c2d7f77801c8159948c66e9", GV_H = "2867ac624e8bda267fb2df5c197f69106e6cc7af9f9e1361a533cd4cd58bb2b9", GV_K = "the-hinh-7-gv";
@@ -4825,7 +4843,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
         const d = T.dau.split("-");
         h = `<h3>Nông trại của ${T.ma}</h3>${canh()}<ul><li>Bắt đầu từ ngày ${d[2]}/${d[1]}/${d[0]}, đã chăm <b>${T.cham}</b> ngày.</li><li>Trả lời đúng <b>${T.xp}</b> câu, thu hoạch <b>${T.thu}</b> giỏ.</li><li>Có <b>${T.co.length}</b>/${Object.keys(DO).length} món nhà và đồ trang trí.</li></ul><p>Mỗi ngày em chăm nông trại, một bông hoa nở bên hàng rào.</p>${ve_("Chăm nông trại tiếp")}`;
       }
-      if (m == "nghi") h = dau() + `<h3>Hôm nay nghỉ nhé!</h3><p>Em đã trả lời đủ ${NGAY} câu. Cây cối vẫn ở nguyên đó, ngày mai em chăm tiếp.</p><p>Bây giờ em có thể vào mục Làm bài, hoặc nghỉ ngơi một chút.</p>${ve_()}`;
+      if (m == "nghi") h = dau() + `<h3>Hôm nay nghỉ nhé!</h3><p>Em đã trả lời đủ ${NGAY} câu. Cây cối vẫn ở nguyên đó, ngày mai em chăm tiếp.</p><p>Bây giờ em có thể vào mục Ôn tập theo bài học, hoặc nghỉ ngơi một chút.</p>${ve_()}`;
       if (m == "hat") h = dau() + `<h3>Em gieo hạt gì?</h3><div class="nto">${Object.keys(CAY).map((c) => `<button data-k="h${c}"${mo(c) ? "" : " disabled"}>${hinhC(c)}${CAY[c].t}<small>${mo(c) ? `${CAY[c].n} câu đúng<br>bán ${CAY[c].g} xu` : `Mở ở cấp ${CAY[c].c}`}</small></button>`).join("")}</div>${ve_("Để sau")}`;
       if (m == "hoi" || m == "tl") {
         const c = G.c, tl = m == "tl", L = G.lam;
@@ -5116,9 +5134,14 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     if (L) {
       const n = L[0], g2 = inL(n), ten2 = `Bài ${n}. ${L[1]}`;
       v = hm[2] == "kt" && KT[n] ? "kt" : hm[2] == "lt" && LT[n] ? "lt" : hm[2] == "bt" && g2.length ? "bt" : "bai";
+      if (v == "bt" && inn && !btVao(n)) {
+        v = "bai";
+        kho(() => history.replaceState(null, "", "#bai-" + n));
+      }
+      const kb = inn && g2.length && !btVao(n);
       if (v == "bai") {
         $("ltitle").textContent = ten2;
-        $("lcards").innerHTML = [["kt", "1. Kiến thức trọng tâm", KT[n] && `${KT[n].length} nội dung cần nhớ${((_a2 = S.kt) == null ? void 0 : _a2[n]) ? ", đã học ✓" : ""}`, '<path d="M52 8a34 34 0 0 1 20 61v9H32v-9A34 34 0 0 1 52 8Z" fill="#ffd23f"/><path d="M34 84h36M40 92h24" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'], ["lt", "2. Câu hỏi ôn tập lí thuyết", LT[n] && `${LT[n].length} câu hỏi, đã xong ${ltDone(n)}`, '<path d="M110 22C86 6 48 6 22 14V84C48 76 86 76 110 90C134 76 172 76 198 84V14C172 6 134 6 110 22Z" fill="#fff" opacity=".9"/><path d="M110 22V90" stroke="#187a4b" stroke-width="4"/>'], ["bt", "3. Bài tập", g2.length && `${g2.length} bài, đã xong ${g2.filter((i) => at(i).self).length}`, '<path d="M8 88L88 8V88Z" fill="#3d2a8f"/><path d="M112 88L192 88L152 14Z" fill="none" stroke="#3d2a8f" stroke-width="6" stroke-linejoin="round"/>']].map(([k, t, c, p]) => `<a href="#bai-${n}${c ? "-" + k : ""}"${c ? "" : ' aria-disabled="true" style="opacity:.6"'}><svg viewBox="0 0 220 96" preserveAspectRatio="xMinYMid meet" aria-hidden="true">${p}</svg><span><b>${t}</b><span>${c || "Đang cập nhật"}</span></span></a>`).join("");
+        $("lcards").innerHTML = [["kt", "1. Kiến thức trọng tâm", KT[n] && `${KT[n].length} nội dung cần nhớ${((_a2 = S.kt) == null ? void 0 : _a2[n]) ? ", đã học ✓" : ""}`, '<path d="M52 8a34 34 0 0 1 20 61v9H32v-9A34 34 0 0 1 52 8Z" fill="#ffd23f"/><path d="M34 84h36M40 92h24" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'], ["lt", "2. Câu hỏi ôn tập lí thuyết", LT[n] && `${LT[n].length} câu hỏi, đúng ${saoLT(n)}/${LT[n].length}`, '<path d="M110 22C86 6 48 6 22 14V84C48 76 86 76 110 90C134 76 172 76 198 84V14C172 6 134 6 110 22Z" fill="#fff" opacity=".9"/><path d="M110 22V90" stroke="#187a4b" stroke-width="4"/>'], ["bt", "3. Bài tập", g2.length && (kb ? `Đang khóa. Em trả lời đúng hết ${LT[n].length} câu lí thuyết để mở, còn ${LT[n].length - saoLT(n)} câu.` : `${g2.length} bài, đã xong ${g2.filter((i) => at(i).self).length}${inn && gvMo && !btMo(n) ? ". Đang mở cho giáo viên, học sinh vẫn bị khóa." : ""}`), '<path d="M8 88L88 8V88Z" fill="#3d2a8f"/><path d="M112 88L192 88L152 14Z" fill="none" stroke="#3d2a8f" stroke-width="6" stroke-linejoin="round"/>']].map(([k, t, c, p]) => `<a href="#bai-${n}${c ? "-" + (k == "bt" && kb ? "lt" : k) : ""}"${c ? k == "bt" && kb ? ' class="khoabt"' : "" : ' aria-disabled="true" style="opacity:.6"'}><svg viewBox="0 0 220 96" preserveAspectRatio="xMinYMid meet" aria-hidden="true">${k == "bt" && kb ? '<path d="M34 46V32a22 22 0 0 1 44 0V46" fill="none" stroke="#3d2a8f" stroke-width="9"/><rect x="22" y="44" width="68" height="46" rx="10" fill="#3d2a8f"/><circle cx="56" cy="63" r="7" fill="#ffd23f"/><path d="M56 66V78" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/>' : p}</svg><span><b>${t}</b><span>${c || "Đang cập nhật"}</span></span></a>`).join("");
       }
       if (v == "kt") ktDraw(n);
       if (v == "lt") {
