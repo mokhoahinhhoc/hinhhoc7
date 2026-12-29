@@ -47,7 +47,7 @@ nav a[aria-current]{background:var(--bg);color:var(--ink)}
 <header><div class="w">
 <div><h1>Mở khóa Hình học</h1><p>Tự làm trước, vướng chỗ nào mở thẻ gợi ý chỗ đó.</p></div>
 <div class="code" id="who" hidden>Mã số: <b id="me"></b><a href="#ket-qua" id="tsao" aria-label="Số sao của em"></a></div>
-<nav id="nav" aria-label="Các mục"><a href="#lam-bai">Làm bài</a><a href="#kho-tro-choi"><span class="kd">Kho trò chơi</span><span class="kn">Trò chơi</span></a><a href="#ket-qua">Kết quả</a><a href="#giao-vien" id="tabgv"><svg class="okh" viewBox="0 0 20 22" width="15" height="17" aria-hidden="true"><path d="M5 10V6.5a5 5 0 0 1 10 0V10" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="2" y="9.5" width="16" height="11.5" rx="2.5" fill="currentColor"/></svg>Giáo viên</a></nav>
+<nav id="nav" aria-label="Các mục"><a href="#lam-bai">Làm bài</a><a href="#kho-tro-choi"><span class="kd">Chơi vui - Học giỏi</span><span class="kn">Chơi vui</span></a><a href="#nong-trai"><span class="kd">Nông trại tri thức</span><span class="kn">Nông trại</span></a><a href="#ket-qua">Kết quả</a><a href="#giao-vien" id="tabgv"><svg class="okh" viewBox="0 0 20 22" width="15" height="17" aria-hidden="true"><path d="M5 10V6.5a5 5 0 0 1 10 0V10" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="2" y="9.5" width="16" height="11.5" rx="2.5" fill="currentColor"/></svg><span class="kd">Giáo viên</span><span class="kn">GV</span></a></nav>
 </div></header>
 <style>
 main{padding-block:20px 56px}
@@ -189,7 +189,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 <section id="v-kt" hidden><a class="back" id="ktback" href="#on-theo-bai">← Quay lại</a><h2 id="kttitle"></h2><div id="ktbox"></div></section>
 <section id="v-lt" hidden><a class="back" id="ltback" href="#on-theo-bai">← Quay lại</a><h2 id="lttitle"></h2><div class="lt"><div class="pick" id="ltpick" style="margin:14px 0" role="group" aria-label="Chọn câu hỏi"></div><div id="ltbox"></div></div></section>
 <!-- Kho trò chơi: ôn tập chung cả chương, mở tự do. Thêm trò mới: thêm một dòng vào mảng TC và một nhánh trong route(). -->
-<section id="v-kho-tro-choi" hidden><h2>Kho trò chơi</h2><p>Vừa chơi vừa ôn tập chương Tam giác bằng nhau. Em chọn một trò để bắt đầu nhé.</p><div class="two" id="tcds"></div></section>
+<section id="v-kho-tro-choi" hidden><h2>Chơi vui - Học giỏi</h2><p>Vừa chơi vừa ôn tập chương Tam giác bằng nhau. Em chọn một trò để bắt đầu nhé.</p><div class="two" id="tcds"></div></section>
 <!-- Trò chơi kéo co với máy -->
 <style>
 #tcds{margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}#tcds a{min-height:200px;background:#b92d29;color:#fff}
@@ -214,7 +214,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 #kcb button.am{background:none;color:#fff;font-size:15px;min-height:44px;text-decoration:underline}
 @media (prefers-reduced-motion:reduce){#kct{transition:none}}
 </style>
-<section id="v-tc" hidden><a class="back" href="#kho-tro-choi">← Kho trò chơi</a><h2>Trò chơi: Kéo co tam giác</h2><div id="kc"><div id="kcs"></div><div id="kcb" aria-live="polite"></div></div></section>
+<section id="v-tc" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Kéo co tam giác</h2><div id="kc"><div id="kcs"></div><div id="kcb" aria-live="polite"></div></div></section>
 <!-- Trò chơi khóa mật mã: viết kí hiệu hai tam giác bằng nhau -->
 <style>
 #tcds a:nth-child(2){background:#17405c}
@@ -244,7 +244,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 #mmb ul{list-style:none;margin:8px 0 14px;padding:0}#mmb li{background:#fffdf6;color:#1c1a12;padding:10px 14px;border-radius:12px;margin-top:8px;font-size:18px}
 @media (prefers-reduced-motion:reduce){#mmn,#mmk,#mmng{transition:none}}
 </style>
-<section id="v-mm" hidden><a class="back" href="#kho-tro-choi">← Kho trò chơi</a><h2>Trò chơi: Khóa mật mã</h2><div id="mm"><div id="mms"></div><div id="mmb"></div></div></section>
+<section id="v-mm" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Khóa mật mã</h2><div id="mm"><div id="mms"></div><div id="mmb"></div></div></section>
 <!-- Trò chơi bắc cầu qua sông: bổ sung điều kiện còn thiếu -->
 <style>
 #tcds a:nth-child(3){background:#14624f}
@@ -269,7 +269,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 #bcb ul{list-style:none;margin:8px 0 14px;padding:0}#bcb li{background:#fffdf6;color:#1c1a12;padding:10px 14px;border-radius:12px;margin-top:8px;font-size:18px}
 @media (prefers-reduced-motion:reduce){#bct,#bcv{transition:none}#bcr.roi{animation:none}}
 </style>
-<section id="v-bc" hidden><a class="back" href="#kho-tro-choi">← Kho trò chơi</a><h2>Trò chơi: Bắc cầu qua sông</h2><div id="bc"><div id="bcs"></div><div id="bcb"></div></div></section>
+<section id="v-bc" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Bắc cầu qua sông</h2><div id="bc"><div id="bcs"></div><div id="bcb"></div></div></section>
 <!-- Trò chơi thợ săn góc: tính số đo góc rồi bắn trúng bia -->
 <style>
 #tcds a:nth-child(4){background:#7a3f10}
@@ -294,7 +294,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 #sgb ul{list-style:none;margin:8px 0 14px;padding:0}#sgb li{background:#fffdf6;color:#1c1a12;padding:10px 14px;border-radius:12px;margin-top:8px;font-size:18px}
 @media (prefers-reduced-motion:reduce){.sgten{animation:none}}
 </style>
-<section id="v-sg" hidden><a class="back" href="#kho-tro-choi">← Kho trò chơi</a><h2>Trò chơi: Thợ săn góc</h2><div id="sg"><div id="sgs"></div><div id="sgb"></div></div></section>
+<section id="v-sg" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Thợ săn góc</h2><div id="sg"><div id="sgs"></div><div id="sgb"></div></div></section>
 <!-- Trò chơi cờ gánh: trung điểm, thẳng hàng, tam giác vuông cân, đường trung trực -->
 <style>
 #tcds a:nth-child(5){background:#51306f}
@@ -313,7 +313,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 #cgb .mmnote button{background:#51306f;color:#fff}
 #cgb ul{list-style:none;margin:8px 0 14px;padding:0}#cgb li{background:#fffdf6;color:#1c1a12;padding:10px 14px;border-radius:12px;margin-top:8px;font-size:18px}
 </style>
-<section id="v-cg" hidden><a class="back" href="#kho-tro-choi">← Kho trò chơi</a><h2>Trò chơi: Cờ gánh</h2><div id="cg"><div id="cgb"></div></div></section>
+<section id="v-cg" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Cờ gánh</h2><div id="cg"><div id="cgb"></div></div></section>
 <!-- Trò chơi nhảy lò cò và rồng rắn lên mây, dùng chung khung .dg -->
 <style>
 #tcds a:nth-child(6){background:#8c2f5c}#tcds a:nth-child(7){background:#1b5a7a}
@@ -336,8 +336,66 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 .dg .rrc button.sai{background:#ffd9d6}
 .dg ol{margin:10px 0 0;padding:10px 14px 10px 40px;background:#fffdf6;color:#1c1a12;border-radius:12px;text-align:left;font-size:18px;line-height:1.55}
 </style>
-<section id="v-lc" hidden><a class="back" href="#kho-tro-choi">← Kho trò chơi</a><h2>Trò chơi: Nhảy lò cò</h2><div id="lc" class="dg"><div id="lcb"></div></div></section>
-<section id="v-rr" hidden><a class="back" href="#kho-tro-choi">← Kho trò chơi</a><h2>Trò chơi: Rồng rắn lên mây</h2><div id="rr" class="dg"><div id="rrb"></div></div></section>
+<section id="v-lc" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Nhảy lò cò</h2><div id="lc" class="dg"><div id="lcb"></div></div></section>
+<section id="v-rr" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Rồng rắn lên mây</h2><div id="rr" class="dg"><div id="rrb"></div></div></section>
+<style>
+#tcds a:nth-child(8){background:#1f5fa8}
+#v-td h2{margin-bottom:12px}#td{background:#1f5fa8;overflow:visible}.tdc{position:-webkit-sticky;position:sticky;top:0;z-index:3;padding:6px 0;background:#1f5fa8}
+.tdc svg{display:block;width:100%;max-width:440px;margin:0 auto;height:auto;border-radius:16px}
+.tds{margin:10px 0}.tds div{background:#fffdf6;color:#1c1a12;border-radius:12px;padding:8px 14px;font-size:18px;line-height:1.4}.tds div:first-child{background:#ffd23f}.tds i{display:block;font-style:normal;line-height:1.2;font-size:20px;color:#fff}.tds small{display:block;font-size:15px}
+.dg .tdq button{display:block;width:100%;margin:8px 0 0;background:#fff;font-size:18px;line-height:1.4;text-align:left;padding:10px 14px}
+.dg .tdq button.sai{background:#ffd9d6;text-decoration:line-through}
+</style>
+<section id="v-td" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Thả diều</h2><div id="td" class="dg"><div id="tdb"></div></div></section>
+<style>
+#tcds a:nth-child(9){background:#5d6b14}
+#v-nc h2{margin-bottom:12px}#nc{background:#5d6b14;overflow:visible}
+.ncc{position:-webkit-sticky;position:sticky;top:0;z-index:3;padding:6px 0;background:#5d6b14}.ncc svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:16px}
+.ncq{background:#ffd23f;color:#1c1a12;border-radius:14px;padding:12px 14px;font-size:22px;font-weight:700;line-height:1.35;margin:10px 0 4px}
+.dg .ncn{display:-webkit-box;display:flex;margin:0 -3px}.dg .ncn button{-webkit-box-flex:1;flex:1 1 0;margin:4px 3px;padding:8px 4px;font-size:17px;line-height:1.25;color:#fff;min-height:58px}
+.dg .ncn .nc-g{background:#b3261e}.dg .ncn .nc-k{background:#1f4fa8}.dg .ncn .nc-n{background:#4a4a4a}.dg .ncn button:disabled{opacity:.4;text-decoration:line-through}
+.dg table.nct{width:100%;border-collapse:collapse;background:#fffdf6;color:#1c1a12;border-radius:12px;margin:12px 0 0;font-size:18px;text-align:left}
+.nct th{width:64px;padding:10px 12px;border-right:3px solid #1c1a12;font-weight:800;vertical-align:top}.dg .nct th,.dg .nct td{border-bottom:0;white-space:normal;text-align:left}.nct td{padding:10px 14px;line-height:1.5}.nct tr+tr th,.nct tr+tr td{border-top:3px solid #1c1a12}.nct td div{margin:0}
+</style>
+<section id="v-nc" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Ném còn</h2><div id="nc" class="dg"><div id="ncb"></div></div></section>
+<style>
+#tcds a:nth-child(10){background:#7a3b1d}
+#v-oq h2{margin-bottom:12px}#oq{background:#7a3b1d}
+.oqb svg{display:block;width:100%;max-width:560px;height:auto;margin:8px auto}.oqb g[data-k]{cursor:pointer}.oqb g[data-k]:focus{outline:none}.oqb g[data-k]:focus rect{stroke:#fff}
+.oqd{display:-webkit-box;display:flex;-webkit-box-pack:justify;justify-content:space-between;font-size:19px;font-weight:700}.oqd b{color:#ffd23f}
+.oqq{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:10px 14px;margin:10px 0}.oqq u{text-decoration-color:#d63a33;text-underline-offset:4px}.oqq em{display:inline-block;font-style:normal;background:#ffd23f;border-radius:8px;padding:0 10px;font-weight:800}
+.dg .oqc button{display:block;width:100%;margin:8px 0 0;background:#fff;font-size:18px;line-height:1.35;text-align:left;padding:10px 14px}
+</style>
+<section id="v-oq" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Ô ăn quan</h2><div id="oq" class="dg"><div id="oqh"></div></div></section>
+<style>
+#tcds a:nth-child(11){background:#3a4160}
+#v-tt h2{margin-bottom:12px}#tt{background:#3a4160}
+.ttc svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:16px}
+.tth{background:#f3e9d2;color:#2a2118;border-radius:14px;padding:12px 12px 14px;margin:10px 0;text-align:left;position:relative}
+.tth p.tn{margin:0 0 6px;font-size:16px;text-align:center;font-weight:700}
+.dg .tth button{display:block;width:100%;margin:6px 0 0;background:#fffdf6;color:#1c1a12;font-size:18px;line-height:1.4;text-align:left;padding:9px 12px;border:2px solid #d8c69c;min-height:48px}
+.dg .tth button.oan{background:#dff3e7;border-color:#187a4b}.dg .tth button.bat{background:#ffd9d6;border-color:#c9303a}
+.tth .sua{margin:6px 0 0;background:#dff3e7;border:2px solid #187a4b;border-radius:14px;padding:9px 12px;font-size:18px;line-height:1.4}.tth s{text-decoration-color:#c9303a;text-decoration-thickness:2px}
+.tth .dau{display:inline-block;border:3px solid #c9303a;color:#c9303a;border-radius:10px;padding:2px 12px;font-weight:800;font-size:19px;-webkit-transform:rotate(-4deg);transform:rotate(-4deg);margin:0 0 6px}
+.dg .ttq button{display:block;width:100%;margin:8px 0 0;background:#fff;font-size:18px;line-height:1.4;text-align:left;padding:10px 14px}.dg .ttq button:disabled{background:#ffd9d6;text-decoration:line-through}
+</style>
+<section id="v-tt" hidden><a class="back" href="#kho-tro-choi">← Chơi vui - Học giỏi</a><h2>Trò chơi: Thám tử hình học</h2><div id="tt" class="dg"><div id="ttb"></div></div></section>
+<style>
+#v-nt h2{margin-bottom:12px}#nt{background:#1f7668}#nt>div{padding:12px 10px 18px}
+.ntd{display:-webkit-box;display:flex;-webkit-box-pack:justify;justify-content:space-between;font-size:17px;font-weight:700;margin:0 4px 6px}.ntd b{color:#ffd23f}
+.ntq{height:12px;border-radius:6px;background:rgba(0,0,0,.3);margin:0 4px;overflow:hidden}.ntq i{display:block;height:100%;background:#ffd23f;border-radius:6px}
+.dg p.ntn{font-size:15px;margin:4px 4px 8px}
+.ntc svg{display:block;width:100%;max-width:520px;height:auto;margin:0 auto;border-radius:18px}.ntc g[data-k]{cursor:pointer}.ntc g[data-k]:focus{outline:none}.ntc g[data-k]:focus .vien{stroke:#fff;stroke-width:4}
+@keyframes ntlon{0%{transform:scale(.4)}60%{transform:scale(1.15)}100%{transform:scale(1)}}.ntmoi{-webkit-transform-origin:50% 100%;transform-origin:50% 100%;transform-box:fill-box;animation:ntlon .6s ease-out}
+@keyframes ntmay{from{transform:translateX(-30px)}to{transform:translateX(60px)}}.ntmay{animation:ntmay 24s ease-in-out infinite alternate}@keyframes ntvat{0%,86%,100%{transform:none}90%,96%{transform:translateY(-5px)}93%{transform:translateY(0)}}.ntvat{animation:ntvat 5s infinite}@media(prefers-reduced-motion:reduce){.ntmoi,.ntmay,.ntvat{animation:none}}
+.nto{margin:10px -4px 0;font-size:0}.dg .nto button,.dg .nto .mon{display:inline-block;vertical-align:top;width:calc(33.33% - 8px);margin:4px;box-sizing:border-box;background:#fffdf6;color:#1c1a12;font-size:16px;line-height:1.25;padding:8px 4px;border-radius:14px;min-height:0;font-weight:700;text-align:center}
+.nto svg{display:block;width:72px;height:72px;margin:0 auto 4px}.nto small{display:block;font-size:14px;font-weight:600;color:#4d4634}.dg .nto button.co{background:#dff3e7}.dg .nto button:disabled{opacity:.55}.dg .nto button.chon{background:#ffd23f}
+.dg .nth{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:10px 14px;margin:10px 0}.nth u{text-decoration-color:#d63a33;text-underline-offset:4px}
+.dg .ntt button{display:block;width:100%;margin:8px 0 0;background:#fff;font-size:18px;line-height:1.35;text-align:left;padding:10px 14px}
+.dg .ntb button{font-size:17px;padding:6px 14px;min-height:46px}.dg .nte{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:8px 12px;margin:8px 0;font-size:17px}.nte svg{width:34px;height:34px;vertical-align:middle}
+.dg .nte button:disabled{opacity:.5}#nt .mmnote{margin-bottom:10px}.dg select.nts{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:0;padding:4px 10px;background:#fffdf6;color:#1c1a12}
+</style>
+<section id="v-nt" hidden><h2>Nông trại tri thức</h2><div id="nt" class="dg"><div id="ntb"></div></div></section>
 <!-- Khung làm bài tập, dùng chung cho mọi bài học -->
 <section id="v-bt" hidden>
 <a class="back" id="btback" href="#on-theo-bai">← Quay lại</a><h2 id="btitle" style="margin-bottom:16px"></h2>
@@ -1852,7 +1910,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     const g = inL(n);
     return `<a href="#bai-${n}"><b>Bài ${n}</b>${t}<small>${[LT[n] ? `Lí thuyết ${ltDone(n)}/${LT[n].length}` : "", g.length ? `Bài tập ${g.filter((i) => at(i).self).length}/${g.length}` : ""].filter(Boolean).join(" · ") || "Đã có kiến thức trọng tâm"}</small><small class="sl">★ ${saoB(n)}/${saoMax(n)} sao</small></a>`;
   }).join("");
-  const VIEWS = ["vao", "on-theo-bai", "bai", "kt", "lt", "bt", "ket-qua", "khoa", "giao-vien", "tc", "mm", "bc", "sg", "cg", "lc", "rr", "kho-tro-choi"];
+  const VIEWS = ["vao", "on-theo-bai", "bai", "kt", "lt", "bt", "ket-qua", "khoa", "giao-vien", "tc", "mm", "bc", "sg", "cg", "lc", "rr", "td", "nc", "oq", "tt", "nt", "kho-tro-choi"];
   const GV_S = "6c2d7f77801c8159948c66e9", GV_H = "2867ac624e8bda267fb2df5c197f69106e6cc7af9f9e1361a533cd4cd58bb2b9", GV_K = "the-hinh-7-gv";
   const kho = (x) => {
     try {
@@ -1932,7 +1990,11 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     ["tho-san-goc", "Thợ săn góc", "Tính góc còn thiếu rồi bắn trúng bia có số đo đúng. 10 mũi tên.", '<circle cx="56" cy="50" r="38" fill="#d63a33"/><circle cx="56" cy="50" r="29" fill="#fff"/><circle cx="56" cy="50" r="20" fill="#d63a33"/><circle cx="56" cy="50" r="10" fill="#ffd23f"/><path d="M58 50H150" stroke="#fff" stroke-width="6"/><path d="M150 50L166 38M150 50L166 62M138 50L154 38M138 50L154 62" stroke="#fff" stroke-width="5" stroke-linecap="round"/>', () => S.sangoc ? `Đã chơi ${S.sangoc.v} ván, trúng nhiều nhất ${S.sangoc.n}/10` : ""],
     ["co-ganh", "Cờ gánh", "Trò chơi dân gian. Chọn nước cờ, trả lời đúng câu hỏi ôn tập chương thì quân mới đi. Vào trung điểm để gánh quân của máy.", '<path d="M14 12H86V84H14ZM14 48H86M50 12V84M14 12L86 84M86 12L14 84" fill="none" stroke="#f0d9a8" stroke-width="4"/><circle cx="14" cy="48" r="11" fill="#8fb7ff"/><circle cx="50" cy="48" r="11" fill="#ff6b5e"/><circle cx="86" cy="48" r="11" fill="#8fb7ff"/>', () => S.coganh && S.coganh.v ? `Đã chơi ${S.coganh.v} ván, thắng ${S.coganh.n} ván` : ""],
     ["nhay-lo-co", "Nhảy lò cò", "Trò chơi dân gian. Nhảy vào các ô cạnh, góc cho đủ một trường hợp bằng nhau. 10 lượt.", '<path d="M8 38H48V66H8ZM52 22H92V50H52ZM52 54H92V82H52ZM96 38H136V66H96ZM140 22H180V50H140ZM140 54H180V82H140Z" fill="#fff6e3"/><path d="M184 20Q216 24 216 52T184 84Z" fill="#8fd3ec"/><path d="M58 47L72 25L86 47Z" fill="#ffd23f"/>', () => S.loco ? `Đã chơi ${S.loco.v} ván, nhiều nhất ${S.loco.n}/10 lượt đúng ngay` : ""],
-    ["rong-ran", "Rồng rắn lên mây", "Trò chơi dân gian. Xếp các bước chứng minh thành chú rồng, rồi trả lời thầy thuốc: Vì sao?", '<path d="M52 58Q80 30 108 56T164 54T212 60" fill="none" stroke="#ffd23f" stroke-width="16" stroke-linecap="round"/><circle cx="36" cy="54" r="24" fill="#ff8a3d"/><circle cx="28" cy="48" r="5" fill="#fff"/><circle cx="44" cy="48" r="5" fill="#fff"/><path d="M24 62Q36 72 48 62M24 32L18 16M46 32L54 16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>', () => S.rongran ? `Đã chơi ${S.rongran.v} ván, rồng dài nhất ${S.rongran.n} khúc` : ""]
+    ["rong-ran", "Rồng rắn lên mây", "Trò chơi dân gian. Xếp các bước chứng minh thành chú rồng, rồi trả lời thầy thuốc: Vì sao?", '<path d="M52 58Q80 30 108 56T164 54T212 60" fill="none" stroke="#ffd23f" stroke-width="16" stroke-linecap="round"/><circle cx="36" cy="54" r="24" fill="#ff8a3d"/><circle cx="28" cy="48" r="5" fill="#fff"/><circle cx="44" cy="48" r="5" fill="#fff"/><path d="M24 62Q36 72 48 62M24 32L18 16M46 32L54 16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>', () => S.rongran ? `Đã chơi ${S.rongran.v} ván, rồng dài nhất ${S.rongran.n} khúc` : ""],
+    ["tha-dieu", "Thả diều", "Trò chơi dân gian. Lần ngược từ điều cần chứng minh để nối dây cho diều bay cao. 5 chiếc diều.", '<path d="M30 84Q90 80 128 44" stroke="#fff" stroke-width="3" fill="none"/><path d="M160 6L128 44L160 74Z" fill="#ffd23f"/><path d="M160 6L192 44L160 74Z" fill="#ff8a3d"/><path d="M160 74Q172 84 164 94" stroke="#ff7b9c" stroke-width="5" fill="none" stroke-linecap="round"/>', () => S.thadieu ? `Đã chơi ${S.thadieu.v} ván, nhiều nhất ${S.thadieu.n}/5 diều bay tới mây` : ""],
+    ["nem-con", "Ném còn", "Trò chơi dân gian. Ném quả còn vào đúng vòng giả thiết hoặc kết luận của bài toán. 5 bài.", '<path d="M150 92V8" stroke="#fff6e3" stroke-width="6" stroke-linecap="round"/><circle cx="122" cy="30" r="18" fill="none" stroke="#ff7b6b" stroke-width="6"/><circle cx="178" cy="30" r="18" fill="none" stroke="#8fc1ff" stroke-width="6"/><path d="M40 80Q64 34 96 34" stroke="#fff" stroke-width="3" stroke-dasharray="6 6" fill="none"/><circle cx="36" cy="80" r="11" fill="#ffd23f"/><path d="M28 86L8 96M30 90L18 104" stroke="#ff8a3d" stroke-width="4" stroke-linecap="round"/>', () => S.nemcon ? `Đã chơi ${S.nemcon.v} ván, nhiều nhất ${S.nemcon.n} quả trúng ngay` : ""],
+    ["o-an-quan", "Ô ăn quan", "Trò chơi dân gian. Trả lời đúng câu hỏi thì được rải quân, ăn quân và ăn quan. Mỗi bên 10 lượt.", '<path d="M50 18H170V82H50Z" fill="#f0d9a8"/><path d="M50 18A32 32 0 0 0 50 82ZM170 18A32 32 0 0 1 170 82Z" fill="#e0b566"/><path d="M50 50H170M80 18V82M110 18V82M140 18V82M50 18V82M170 18V82" stroke="#7a3b1d" stroke-width="3"/><circle cx="36" cy="50" r="10" fill="#d63a33"/><circle cx="184" cy="50" r="10" fill="#234a86"/><g fill="#1f6b4c"><circle cx="60" cy="32" r="4"/><circle cx="70" cy="38" r="4"/><circle cx="95" cy="34" r="4"/><circle cx="122" cy="32" r="4"/><circle cx="130" cy="39" r="4"/><circle cx="64" cy="66" r="4"/><circle cx="92" cy="70" r="4"/><circle cx="100" cy="62" r="4"/><circle cx="126" cy="66" r="4"/><circle cx="155" cy="68" r="4"/><circle cx="155" cy="34" r="4"/></g>', () => S.oanquan && S.oanquan.v ? `Đã chơi ${S.oanquan.v} ván, thắng ${S.oanquan.n} ván` : ""],
+    ["tham-tu", "Thám tử hình học", "Mỗi vụ án là một bài giải có đúng một dòng sai. Em tìm dòng đó và nói rõ vì sao sai. 5 vụ án.", '<path d="M20 14H112V86H20Z" fill="#f3e9d2"/><path d="M32 28H98M32 42H88M32 70H92" stroke="#8b8062" stroke-width="5" stroke-linecap="round"/><path d="M32 56H78" stroke="#ff6b5e" stroke-width="6" stroke-linecap="round"/><circle cx="108" cy="54" r="24" fill="#bfe6f7" fill-opacity=".45" stroke="#ffd23f" stroke-width="7"/><path d="M126 72L148 92" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/>', () => S.thamtu ? `Đã phá án ${S.thamtu.v} lượt, cao nhất ${S.thamtu.n}/10 điểm` : ""]
   ];
   const khoTC = () => {
     $("tcds").innerHTML = TC.map(([k, t, m, p, q]) => `<a href="#${k}"><svg viewBox="0 0 220 96" preserveAspectRatio="xMinYMid meet" aria-hidden="true">${p}</svg><span><b>${t}</b><span>${m}${q() ? "<br>" + q() : ""}</span></span></a>`).join("");
@@ -2919,7 +2981,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
       c.b = b;
       return c;
     };
-    const cau = (c, da) => c.q.replace("__", da ? `<u>${c.o.find((x) => x[1])[0]}</u>` : '<span aria-label="chỗ trống">………</span>');
+    const cau = (c, da) => c.q.replace("__", da ? `<u>${c.o.find((x) => x[1])[0]}</u>` : '<span aria-label="chỗ trống">………</span>') + (da && !c.ds && !c.q.includes("__") ? `<br>Đáp án: <u>${c.o.find((x) => x[1])[0]}</u>.` : "");
     function ve() {
       if (!G) {
         const k = S.coganh;
@@ -3224,7 +3286,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
         bam(t.dataset.k);
       }
     });
-    return { mo() {
+    return { LT: LT2, mo() {
       clearTimeout(hen);
       G = null;
       ve();
@@ -3393,7 +3455,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
         {
           de: "Điểm M nằm trên tia phân giác Oz của góc xOy. Kẻ MA ⊥ Ox tại A, MB ⊥ Oy tại B. Chứng minh MA = MB.",
           t: ["OAM", "OBM"],
-          f: { p: { O: [40, 130, -14, 6], A: [196, 64, -4, -12], B: [196, 196, -4, 24], M: [252, 130, 8, -12] }, s: ["OA", "OB", "OM", "MA", "MB"], q: ["AOM", "BOM"], a: ["OAM", "OBM"], ray: [[40, 130, 300, 20, "x"], [40, 130, 330, 130, "z"], [40, 130, 300, 240, "y"]] },
+          f: { p: { O: [40, 130, -14, 6], A: [196, 64, -4, -12], B: [196, 196, -4, 24], M: [223.9, 130, 12, -12] }, s: ["OA", "OB", "OM", "MA", "MB"], q: ["AOM", "BOM"], a: ["OAM", "OBM"], ray: [[40, 130, 300, 20, "x"], [40, 130, 330, 130, "z"], [40, 130, 300, 240, "y"]] },
           d: [["Xét △OAM vuông tại A và △OBM vuông tại B có:", 0], ["OM là cạnh huyền chung", 1], ["{AOM} = {BOM}", 1], ["Vậy △OAM = △OBM", 2], ["Suy ra MA = MB", 3]],
           h: [[2, "Oz là tia phân giác của góc xOy", ["Hai góc đối đỉnh", "Hai góc phụ nhau"]], [3, "Trường hợp cạnh huyền – góc nhọn", ["Trường hợp cạnh huyền – cạnh góc vuông", "Trường hợp hai cạnh góc vuông"]], [4, "Hai cạnh tương ứng của hai tam giác bằng nhau", ["M là trung điểm của AB", "Giả thiết"]]]
         },
@@ -3539,6 +3601,1490 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
       ve();
     } };
   })();
+  const TD = (() => {
+    const rnd = (n) => Math.floor(Math.random() * n), mix = (a) => {
+      a = [...a];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = rnd(i + 1);
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+    const ccc = "Trường hợp c.c.c", cgc = "Trường hợp c.g.c", gcg = "Trường hợp g.c.g", CAN = "Đây chính là điều đang cần chứng minh nên chưa được dùng.", SAU = "Điều này chỉ suy ra được sau khi đã có hai tam giác bằng nhau.";
+    const BAI = [
+      {
+        de: "Cho hình vẽ có MA = MB, NA = NB. Chứng minh {AMN} = {BMN}.",
+        c: "{AMN} = {BMN}",
+        t: ["AMN", "BMN"],
+        f: { p: { M: [180, 26, 0, -10], A: [92, 104, -14, 6], B: [268, 104, 14, 6], N: [180, 214, 0, 24] }, s: ["MA1", "MB1", "NA2", "NB2", "MN"] },
+        b: [
+          { h: "Muốn có {AMN} = {BMN}, ta chứng minh hai tam giác nào bằng nhau?", d: "△AMN = △BMN", s: [["△AMN = △NMB", "Thứ tự đỉnh chưa đúng: A tương ứng với B, M tương ứng với M."], ["△AMB = △ANB", "Hai tam giác này không chứa hai góc AMN và BMN."]] },
+          { h: "Đã có MA = MB, NA = NB. Cần thêm điều kiện nào?", d: "MN là cạnh chung", n: "MA = MB, NA = NB, MN là cạnh chung", s: [["{AMN} = {BMN}", CAN], ["AB là cạnh chung", "AB không phải là cạnh của hai tam giác AMN và BMN."]] },
+          { h: "MA = MB vì sao?", d: "Giả thiết", w: 2, n: "MA = MB, NA = NB: giả thiết", s: [["Hai cạnh tương ứng", SAU], ["M là trung điểm của AB", "Đề bài không cho điều này. Trên hình, M không nằm trên đoạn thẳng AB."]] },
+          { h: "Hai tam giác bằng nhau theo trường hợp nào?", d: ccc, w: 1, n: "c.c.c", s: [[cgc, "Ta đang có ba cặp cạnh bằng nhau, không có cặp góc nào."], [gcg, "Ta đang có ba cặp cạnh bằng nhau, không có cặp góc nào."]] }
+        ]
+      },
+      {
+        de: "Hai đoạn thẳng AB và CD cắt nhau tại O. Biết O là trung điểm của AB và của CD. Chứng minh AC // BD.",
+        c: "AC // BD",
+        t: ["OAC", "OBD"],
+        f: { p: { A: [60, 60, -13, 0], B: [300, 200, 14, 10], C: [60, 200, -13, 10], D: [300, 60, 14, 0], O: [180, 130, 0, 28] }, s: ["OA1", "OB1", "OC2", "OD2", "AC", "BD"] },
+        b: [
+          { h: "Muốn có AC // BD, ta cần cặp góc nào bằng nhau?", d: "{OAC} = {OBD}", n: "{OAC} = {OBD} (hai góc so le trong)", s: [["{AOC} = {BOD}", "Hai góc đối đỉnh này luôn bằng nhau, không cho biết AC // BD."], ["{OAC} = {OCA}", "Hai góc này cùng nằm trong tam giác OAC, không phải hai góc so le trong."]] },
+          { h: "Muốn có {OAC} = {OBD}, ta chứng minh hai tam giác nào bằng nhau?", d: "△OAC = △OBD", s: [["△OAC = △ODB", "Thứ tự đỉnh chưa đúng: A tương ứng với B, C tương ứng với D."], ["△OAD = △OBC", "Hai tam giác này không chứa hai góc OAC và OBD."]] },
+          { h: "Đã có OA = OB, OC = OD. Cần thêm điều kiện nào?", d: "{AOC} = {BOD}", n: "OA = OB, OC = OD, {AOC} = {BOD}", s: [["{OAC} = {OBD}", CAN], ["AC = BD", SAU]] },
+          { h: "{AOC} = {BOD} vì sao?", d: "Hai góc đối đỉnh", w: 3, n: "{AOC} = {BOD}: hai góc đối đỉnh", s: [["Hai góc so le trong", "Ta chưa có AC // BD. Hai góc này có chung đỉnh O."], ["Hai góc kề bù", "Hai góc kề bù có tổng bằng 180° và có chung một cạnh."]] },
+          { h: "Hai tam giác bằng nhau theo trường hợp nào?", d: cgc, w: 2, n: "c.g.c", s: [[gcg, "Ta đang có hai cặp cạnh và một cặp góc xen giữa."], [ccc, "Ta mới có hai cặp cạnh bằng nhau."]] }
+        ]
+      },
+      {
+        de: "Cho Oz là tia phân giác của góc xOy, điểm M thuộc tia Oz. Đường thẳng vuông góc với Oz tại M cắt Ox tại A, cắt Oy tại B. Chứng minh OA = OB.",
+        c: "OA = OB",
+        t: ["OAM", "OBM"],
+        f: { p: { O: [40, 130, -14, 6], A: [220, 50, -2, -13], B: [220, 210, -2, 26], M: [220, 130, 14, -10] }, s: ["OA", "OB", "OM", "MA", "MB"], q: ["MOA"], a: ["OAM", "OBM"], ray: [[40, 130, 310, 10, "x"], [40, 130, 330, 130, "z"], [40, 130, 310, 250, "y"]] },
+        b: [
+          { h: "Muốn có OA = OB, ta chứng minh hai tam giác nào bằng nhau?", d: "△OAM = △OBM", s: [["△OAM = △MBO", "Thứ tự đỉnh chưa đúng: O tương ứng với O, M tương ứng với M."], ["△OAB = △OBM", "Tam giác OAB chứa cả tam giác OBM nên không thể bằng tam giác OBM."]] },
+          { h: "Đã có {AOM} = {BOM}, OM là cạnh chung. Cần thêm điều kiện nào để dùng trường hợp g.c.g?", d: "{OMA} = {OMB}", n: "{AOM} = {BOM}, OM là cạnh chung, {OMA} = {OMB}", s: [["{OAM} = {OBM}", "Góc A và góc B không kề với cạnh OM. Trường hợp g.c.g cần hai góc kề với cạnh chung."], ["OA = OB", CAN]] },
+          { h: "{OMA} = {OMB} vì sao?", d: "AB ⊥ Oz tại M nên hai góc cùng bằng 90°", w: 2, n: "{OMA} = {OMB} = 90° vì AB ⊥ Oz", s: [["Oz là tia phân giác của góc xOy", "Tia phân giác cho ta {AOM} = {BOM}, không cho hai góc ở đỉnh M."], ["Hai góc đối đỉnh", "Hai góc này có chung cạnh OM nên không phải hai góc đối đỉnh."]] },
+          { h: "{AOM} = {BOM} vì sao?", d: "Oz là tia phân giác của góc xOy", w: 2, n: "{AOM} = {BOM} vì Oz là tia phân giác", s: [["Hai góc tương ứng", SAU], ["AB ⊥ Oz tại M", "Điều này cho ta hai góc vuông ở đỉnh M, không cho hai góc ở đỉnh O."]] }
+        ],
+        cuoi: [1, "g.c.g"]
+      },
+      {
+        de: "Cho tam giác ABC cân tại A. Kẻ AH ⊥ BC tại H. Chứng minh HB = HC.",
+        c: "HB = HC",
+        t: ["AHB", "AHC"],
+        f: { p: { A: [180, 34, 0, -11], B: [70, 214, -14, 10], C: [290, 214, 14, 10], H: [180, 214, 0, 26] }, s: ["AB1", "AC1", "HB", "HC", "AH"], q: ["HAB"] },
+        b: [
+          { h: "Muốn có HB = HC, ta chứng minh hai tam giác nào bằng nhau?", d: "△AHB = △AHC", s: [["△AHB = △ACH", "Thứ tự đỉnh chưa đúng: H tương ứng với H, B tương ứng với C."], ["△ABC = △AHC", "Tam giác ABC chứa cả tam giác AHC nên không thể bằng tam giác AHC."]] },
+          { h: "Hai tam giác vuông tại H đã có AH là cạnh chung. Cần thêm điều kiện nào?", d: "AB = AC", n: "{AHB} = {AHC} = 90°, AH là cạnh chung, AB = AC", s: [["HB = HC", CAN], ["{AHB} = {AHC}", "Ta đã dùng điều này khi nói hai tam giác vuông tại H."]] },
+          { h: "AB = AC vì sao?", d: "Tam giác ABC cân tại A", w: 2, n: "AB = AC vì tam giác ABC cân tại A", s: [["AH ⊥ BC", "Điều này cho ta hai góc vuông ở đỉnh H, không cho AB = AC."], ["Hai cạnh tương ứng", SAU]] },
+          { h: "Hai tam giác vuông bằng nhau theo trường hợp nào?", d: "Cạnh huyền – cạnh góc vuông", w: 1, n: "cạnh huyền – cạnh góc vuông", s: [["Hai cạnh góc vuông", "AB và AC là hai cạnh huyền, không phải cạnh góc vuông."], ["Cạnh huyền – góc nhọn", "Ta đang có cạnh huyền và cạnh góc vuông AH, không dùng góc nhọn."]] }
+        ]
+      },
+      [
+        {
+          de: "Cho tam giác ABC cân tại A. Lấy điểm D trên cạnh AB, điểm E trên cạnh AC sao cho AD = AE. Chứng minh BE = CD.",
+          c: "BE = CD",
+          t: ["ABE", "ACD"],
+          f: { p: { A: [180, 30, 0, -11], B: [60, 214, -14, 10], C: [300, 214, 14, 10], D: [125, 114.3, -14, 0], E: [235, 114.3, 14, 0] }, s: ["AD1", "AE1", "DB", "EC", "BC", "BE", "CD"] },
+          b: [
+            { h: "Muốn có BE = CD, ta chứng minh hai tam giác nào bằng nhau?", d: "△ABE = △ACD", s: [["△ABE = △ADC", "Thứ tự đỉnh chưa đúng: B tương ứng với C, E tương ứng với D."], ["△ADE = △ABC", "Hai tam giác này không có cạnh BE và cạnh CD."]] },
+            { h: "Đã có AB = AC, AE = AD. Cần thêm điều kiện nào?", d: "Góc A chung", n: "AB = AC, góc A chung, AE = AD", s: [["BE = CD", CAN], ["BC là cạnh chung", "BC không phải là cạnh của hai tam giác ABE và ACD."]] },
+            { h: "AB = AC vì sao?", d: "Tam giác ABC cân tại A", w: 2, n: "AB = AC vì tam giác ABC cân tại A", s: [["AD = AE", "Điều này chưa đủ để có AB = AC."], ["Hai cạnh tương ứng", SAU]] },
+            { h: "Hai tam giác bằng nhau theo trường hợp nào?", d: cgc, w: 1, n: "c.g.c", s: [[gcg, "Ta đang có hai cặp cạnh và góc A xen giữa."], [ccc, "Ta mới có hai cặp cạnh bằng nhau."]] }
+          ]
+        },
+        {
+          de: "Cho tam giác ABC có M là trung điểm của BC và AM ⊥ BC. Chứng minh tam giác ABC cân tại A.",
+          c: "Tam giác ABC cân tại A",
+          t: ["ABM", "ACM"],
+          f: { p: { A: [180, 34, 0, -11], B: [70, 214, -14, 10], C: [290, 214, 14, 10], M: [180, 214, 0, 26] }, s: ["AB", "AC", "BM1", "MC1", "AM"], q: ["MAB"] },
+          b: [
+            { h: "Muốn có tam giác ABC cân tại A, ta cần chứng minh điều gì?", d: "AB = AC", s: [["AM = BC", "Hai đoạn thẳng này không phải hai cạnh của tam giác ABC."], ["BA = BC", "Khi đó tam giác ABC cân tại B, không phải cân tại A."]] },
+            { h: "Muốn có AB = AC, ta chứng minh hai tam giác nào bằng nhau?", d: "△ABM = △ACM", s: [["△ABM = △AMC", "Thứ tự đỉnh chưa đúng: B tương ứng với C, M tương ứng với M."], ["△ABC = △ACM", "Tam giác ABC chứa cả tam giác ACM nên không thể bằng tam giác ACM."]] },
+            { h: "Đã có BM = CM, AM là cạnh chung. Cần thêm điều kiện nào để dùng trường hợp c.g.c?", d: "{AMB} = {AMC}", n: "BM = CM, {AMB} = {AMC}, AM là cạnh chung", s: [["AB = AC", CAN], ["{ABM} = {ACM}", "Góc này không xen giữa hai cạnh BM và AM."]] },
+            { h: "{AMB} = {AMC} vì sao?", d: "AM ⊥ BC nên hai góc cùng bằng 90°", w: 3, n: "{AMB} = {AMC} = 90° vì AM ⊥ BC", s: [["M là trung điểm của BC", "Điều này cho ta BM = CM, không cho hai góc bằng nhau."], ["Tam giác ABC cân tại A", CAN]] }
+          ],
+          cuoi: [2, "c.g.c"]
+        }
+      ]
+    ];
+    const N = BAI.length, nm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let G = null, Q = null, y = 0;
+    const dat = (v) => {
+      y = v;
+      const X = 215 + v * 175, Y = 158 - v * 112, a = $("tdk"), d = $("tdd");
+      if (!a) return;
+      a.setAttribute("transform", `translate(${X.toFixed(1)} ${Y.toFixed(1)}) rotate(${(24 - v * 10).toFixed(1)})`);
+      d.setAttribute("d", `M113 142Q${((113 + X) / 2 + 14).toFixed(1)} ${((142 + Y) / 2 + 34 * (1 - v) + 8).toFixed(1)} ${X.toFixed(1)} ${Y.toFixed(1)}`);
+    };
+    const canh = () => `<div class="tdc"><svg viewBox="0 0 560 210" role="img" aria-label="Chiếc diều của em"><path d="M0 0H560V210H0Z" fill="#bfe6f7"/><circle cx="60" cy="40" r="22" fill="#ffd23f"/><path d="M395 40a20 20 0 0 1 38-8a24 24 0 0 1 44 6a17 17 0 0 1 4 33H402a16 16 0 0 1-7-31Z" fill="#fff"/><path d="M220 34a12 12 0 0 1 23-5a15 15 0 0 1 27 4a10 10 0 0 1 2 20H224a10 10 0 0 1-4-19Z" fill="#fff" opacity=".8"/><path d="M0 176Q140 150 300 174T560 166V210H0Z" fill="#6bb06f"/><path d="M78 176V192M98 176V192" stroke="#8f1d1b" stroke-width="7" stroke-linecap="round"/><path d="M56 174L88 116L120 174Z" fill="#e0413c" stroke="#e0413c" stroke-width="10" stroke-linejoin="round"/><circle cx="82" cy="150" r="6" fill="#fff"/><circle cx="97" cy="150" r="6" fill="#fff"/><circle cx="84" cy="149" r="2.6" fill="#2a1a12"/><circle cx="99" cy="149" r="2.6" fill="#2a1a12"/><path d="M83 163Q90 169 97 163" stroke="#2a1a12" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M104 158L114 142" stroke="#8f1d1b" stroke-width="7" stroke-linecap="round"/><path id="tdd" d="" fill="none" stroke="#5a5f6b" stroke-width="2"/><g id="tdk"><path d="M0 30Q14 44 2 56T8 80" stroke="#ff7b9c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M0 -40L-28 -8L0 30Z" fill="#ffd23f" stroke="#1c1a12" stroke-width="2.5" stroke-linejoin="round"/><path d="M0 -40L28 -8L0 30Z" fill="#ff8a3d" stroke="#1c1a12" stroke-width="2.5" stroke-linejoin="round"/></g></svg></div>`;
+    let lan = 0;
+    const bay = (den, rung) => {
+      const tu = y, k = ++lan, t0 = Date.now(), T = rung ? 500 : 900;
+      if (nm) {
+        dat(den);
+        return;
+      }
+      const b = () => {
+        if (k != lan || !$("tdk")) return;
+        const p = Math.min(1, (Date.now() - t0) / T);
+        dat(rung ? den - Math.sin(p * Math.PI * 3) * 0.05 * (1 - p) : tu + (den - tu) * (1 - (1 - p) * (1 - p)));
+        if (p < 1) requestAnimationFrame(b);
+        else dat(den);
+      };
+      b();
+    };
+    const nutAm = () => `<button class="am" data-k="am">${KC.am() ? "Tắt âm thanh" : "Bật âm thanh"}</button>`, cuon = () => scrollBy(0, $("td").getBoundingClientRect().top - 8);
+    const cao = () => Q.i / Q.b.b.length;
+    function make(n) {
+      let b = BAI[n];
+      if (Array.isArray(b)) b = b[rnd(b.length)];
+      const q = { b, i: 0, nut: [[b.c]], xong: 0, nham: 0, loi: "", sai: [] };
+      q.o = mix([[b.b[0].d, 1], ...b.b[0].s]);
+      return q;
+    }
+    const sodo = () => `<div class="tds">${Q.nut.map((x, i) => `${i ? '<i aria-hidden="true">↑</i>' : ""}<div>${i ? "" : "Cần chứng minh: "}<b>${hat(x[0])}</b>${x.slice(1).map((z) => `<small>${hat(z)}</small>`).join("")}</div>`).join("")}</div>`;
+    function ve() {
+      if (!G) {
+        const k = S.thadieu;
+        $("tdb").innerHTML = `<h3>Thả 5 chiếc diều</h3>${canh()}<p>Diều bay lên từ điều cần chứng minh. Em lần ngược từng bước: <b>muốn có điều này thì cần điều gì?</b></p><p>Mỗi bước đúng, diều bay cao thêm một đoạn. Không nhầm bước nào thì diều bay tới mây.</p>${k ? `<p>Nhiều nhất em đã thả được ${k.n}/${N} diều tới mây.</p>` : ""}<button data-k="choi">Bắt đầu</button>${nutAm()}`;
+        dat(0.75);
+        return;
+      }
+      if (G.het) {
+        $("tdb").innerHTML = `<h3 id="tdh" tabindex="-1">${G.may}/${N} chiếc diều bay tới mây!</h3>${canh()}<p>${G.may == N ? "Em tìm hướng chứng minh rất chắc rồi." : G.may >= 3 ? "Em tìm hướng khá tốt. Em xem lại các chỗ còn nhầm nhé." : "Chiếc diều nào của em cũng đã bay lên. Em xem lại các chỗ dưới đây rồi thả thêm ván nữa nhé."}</p>${G.sai.length ? `<ul>${G.sai.map((x) => `<li>${x}</li>`).join("")}</ul>` : ""}<button data-k="choi">Chơi lại</button>${nutAm()}`;
+        dat(Math.max(0.3, G.may / N));
+        return;
+      }
+      const c = Q.b.b[Q.i];
+      $("tdb").innerHTML = `<div class="mmtop"><span id="tdh" tabindex="-1">Diều ${G.n + 1}/${N}</span><span>Tới mây: ${G.may}</span></div>${canh()}<p class="q">${hat(Q.b.de)}</p><div class="hinh">${fig({ n: "thả diều", t: Q.b.t, f: Q.b.f, hien: 1 }, { open: 0 })}</div>${sodo()}<div id="tdm">${Q.xong ? `<div class="mmnote ok" role="status"><p><b>${Q.nham ? "Diều đã bay lên!" : "Diều bay tới mây rồi!"}</b> Bây giờ em đọc sơ đồ từ dưới lên, đó chính là thứ tự trình bày bài chứng minh.</p><button data-k="tiep">${G.n + 1 < N ? "Thả diều tiếp theo" : "Xem kết quả"}</button></div>` : `${Q.loi ? `<div class="mmnote" role="status"><p><b>Diều chao rồi!</b> ${hat(Q.loi)}</p></div>` : ""}<p class="q">${hat(c.h)}</p><div class="tdq">${Q.o.map((x, i) => `<button data-k="l${i}"${Q.sai.includes(i) ? ' class="sai" disabled' : ""}>${hat(x[0])}</button>`).join("")}</div>`}</div>`;
+      dat(y);
+    }
+    const dich = () => Q.xong ? Q.nham ? 0.82 : 1 : cao() * 0.8;
+    const xem = () => {
+      const x = $("tdm");
+      if (!x) return;
+      const b = x.getBoundingClientRect();
+      if (b.bottom > innerHeight || b.top < 0) scrollBy({ top: b.height > innerHeight - 24 ? b.top - 12 : b.bottom - innerHeight + 16, behavior: "smooth" });
+    };
+    function bam(k) {
+      if (k == "am") {
+        KC.doiAm();
+        ve();
+        return;
+      }
+      if (k == "choi") {
+        G = { n: 0, may: 0, sai: [] };
+        Q = make(0);
+        y = 0;
+        lan++;
+        ve();
+        cuon();
+        return;
+      }
+      if (!G || G.het) return;
+      if (k == "tiep") {
+        if (!Q.xong) return;
+        if (++G.n >= N) {
+          G.het = 1;
+          const m = S.thadieu || (S.thadieu = { v: 0, n: 0 });
+          m.v++;
+          m.n = Math.max(m.n, G.may);
+          save();
+        } else {
+          Q = make(G.n);
+          y = 0;
+          lan++;
+        }
+        ve();
+        cuon();
+        $("tdh").focus({ preventScroll: true });
+        return;
+      }
+      const i = +k.slice(1);
+      if (Q.xong || k[0] != "l" || !Q.o[i] || Q.sai.includes(i)) return;
+      const c = Q.b.b[Q.i], ok = Q.o[i][1] === 1;
+      KC.keu(ok);
+      if (!ok) {
+        Q.nham++;
+        Q.sai.push(i);
+        Q.loi = Q.o[i][1];
+        G.sai.push(`<b>Diều ${G.n + 1}.</b> ${hat(c.h)} <b>${hat(c.d)}</b>.`);
+        G.sai = [...new Set(G.sai)];
+        ve();
+        bay(cao() * 0.8, 1);
+        xem();
+        return;
+      }
+      if (c.w != null) Q.nut[c.w].push(c.n);
+      else Q.nut.push([c.n || c.d]);
+      Q.loi = "";
+      Q.sai = [];
+      Q.i++;
+      if (Q.i >= Q.b.b.length) {
+        Q.xong = 1;
+        if (Q.b.cuoi) Q.nut[Q.b.cuoi[0]].push(Q.b.cuoi[1]);
+        if (!Q.nham) G.may++;
+      } else {
+        const d = Q.b.b[Q.i];
+        Q.o = mix([[d.d, 1], ...d.s]);
+      }
+      ve();
+      bay(dich());
+      if (Q.xong) {
+        cuon();
+        $("tdm").querySelector("button").focus({ preventScroll: true });
+        const q = Q;
+        setTimeout(() => {
+          if (Q == q && !$("v-td").hidden && G && !G.het) xem();
+        }, 1300);
+      } else xem();
+    }
+    $("tdb").addEventListener("click", (e) => {
+      const t = e.target.closest("[data-k]");
+      if (t && !t.disabled) bam(t.dataset.k);
+    });
+    return { mo() {
+      lan++;
+      G = null;
+      ve();
+    } };
+  })();
+  const NC = (() => {
+    const rnd = (n) => Math.floor(Math.random() * n), mix = (a) => {
+      a = [...a];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = rnd(i + 1);
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+    const BAI = [
+      [
+        { de: "Cho tam giác ABC vuông tại A, góc B bằng 40°. Tính số đo góc C.", q: [["{A} = 90°", "g", "vuông tại A"], ["{B} = 40°", "g", "góc B bằng 40°"], ["{C} = ?", "k", "tính số đo góc C"], ["AB = AC", "n"]] },
+        { de: "Nếu hai tam giác ABC và DEF có góc A bằng góc D, góc B bằng góc E thì góc C bằng góc F.", q: [["{A} = {D}", "g", "góc A bằng góc D"], ["{B} = {E}", "g", "góc B bằng góc E"], ["{C} = {F}", "k", "!Điều này đứng sau chữ “thì” nên là kết luận."], ["AB = DE", "n"]] }
+      ],
+      [
+        { de: "Cho hai tam giác ABC và ADC có AB = AD, CB = CD. Chứng minh AC là tia phân giác của góc BAD.", q: [["AB = AD", "g", "AB = AD"], ["CB = CD", "g", "CB = CD"], ["{BAC} = {DAC}", "k", "chứng minh AC là tia phân giác của góc BAD"], ["{ABC} = 90°", "n"]] },
+        { de: "Hai đoạn thẳng AC và BD cắt nhau tại O. Biết O là trung điểm của mỗi đoạn thẳng. Chứng minh AB = CD và AB // CD.", q: [["OA = OC", "g", "O là trung điểm của AC"], ["OB = OD", "g", "O là trung điểm của BD"], ["AB = CD", "k", "chứng minh AB = CD"], ["AB // CD", "k", "chứng minh AB // CD"], ["AC = BD", "n"]] }
+      ],
+      [
+        { de: "Cho Oz là tia phân giác của góc xOy. Lấy điểm A trên tia Ox, điểm B trên tia Oy sao cho OA = OB. Lấy điểm M trên tia Oz. Chứng minh MA = MB.", q: [["{xOz} = {yOz}", "g", "Oz là tia phân giác của góc xOy"], ["OA = OB", "g", "OA = OB"], ["M ∈ Oz", "g", "lấy điểm M trên tia Oz"], ["MA = MB", "k", "chứng minh MA = MB"], ["OM = OA", "n"]] },
+        { de: "Cho tam giác ABC. Kẻ BD vuông góc với AC tại D, kẻ CE vuông góc với AB tại E. Biết BD = CE. Chứng minh tam giác ABC cân tại A.", q: [["BD ⊥ AC", "g", "kẻ BD vuông góc với AC"], ["CE ⊥ AB", "g", "kẻ CE vuông góc với AB"], ["BD = CE", "g", "BD = CE"], ["△ABC cân tại A", "k", "chứng minh tam giác ABC cân tại A"], ["BD = BC", "n"]] }
+      ],
+      [
+        { de: "Cho tam giác ABC cân tại A. Gọi M là trung điểm của BC. Chứng minh AM vuông góc với BC.", q: [["△ABC cân tại A", "g", "tam giác ABC cân tại A"], ["MB = MC", "g", "M là trung điểm của BC"], ["AM ⊥ BC", "k", "chứng minh AM vuông góc với BC"], ["AM = BC", "n"]] },
+        { de: "Cho △ABC = △MNP. Biết cạnh AB dài 5 cm, góc C bằng 50°. Tính độ dài cạnh MN và số đo góc P.", q: [["△ABC = △MNP", "g", "△ABC = △MNP"], ["AB = 5 cm", "g", "cạnh AB dài 5 cm"], ["{C} = 50°", "g", "góc C bằng 50°"], ["MN = ?", "k", "tính độ dài cạnh MN"], ["{P} = ?", "k", "tính số đo góc P"], ["BC = 5 cm", "n"]] }
+      ],
+      [
+        { de: "Cho đường thẳng d là đường trung trực của đoạn thẳng AB. Lấy điểm M trên đường thẳng d. Chứng minh M cách đều A và B.", q: [["d là đường trung trực của AB", "g", "d là đường trung trực của đoạn thẳng AB"], ["M ∈ d", "g", "lấy điểm M trên đường thẳng d"], ["MA = MB", "k", "chứng minh M cách đều A và B"], ["MA ⊥ MB", "n"]] },
+        { de: "Cho tam giác ABC đều. Trên tia đối của tia CB lấy điểm D sao cho CD = CB. Tính số đo góc CAD.", q: [["AB = BC = CA", "g", "tam giác ABC đều"], ["CD = CB", "g", "CD = CB"], ["{CAD} = ?", "k", "tính số đo góc CAD"], ["{BAC} = 90°", "n"]] },
+        { de: "Tam giác cân có một góc bằng 60° là tam giác đều.", q: [["Tam giác đó cân", "g", "!Tam giác được nói tới đã là tam giác cân nên đây là giả thiết."], ["Tam giác đó có một góc bằng 60°", "g", "!Tam giác được nói tới đã có một góc bằng 60° nên đây là giả thiết."], ["Tam giác đó đều", "k", "!Đây là điều được khẳng định về tam giác đó nên là kết luận."], ["Tam giác đó vuông", "n"]] }
+      ]
+    ];
+    const N = BAI.length, DICH = { g: [204, 66], k: [356, 66], n: [486, 184] }, nm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let G = null, Q = null, lan = 0, ban = 0;
+    const canh = () => `<div class="ncc"><svg viewBox="0 0 560 210" role="img" aria-label="Cây còn có vòng giả thiết màu đỏ và vòng kết luận màu xanh"><path d="M0 0H560V210H0Z" fill="#cfeaf5"/><path d="M0 120L90 60L170 118L260 72L360 124L450 66L560 122V210H0Z" fill="#9ccfae"/><path d="M0 170Q150 146 300 168T560 162V210H0Z" fill="#6bb06f"/><path d="M280 196V14" stroke="#9a6a2f" stroke-width="10" stroke-linecap="round"/><path d="M280 14L312 22L280 32Z" fill="#ffd23f"/><path d="M204 66H356" stroke="#9a6a2f" stroke-width="6"/><circle cx="204" cy="66" r="34" fill="#fff" fill-opacity=".85" stroke="#b3261e" stroke-width="9"/><circle cx="356" cy="66" r="34" fill="#fff" fill-opacity=".85" stroke="#1f4fa8" stroke-width="9"/><g font-size="22" font-weight="800" text-anchor="middle" stroke="#cfeaf5" stroke-width="5" paint-order="stroke"><text x="116" y="60" fill="#b3261e">Giả</text><text x="116" y="84" fill="#b3261e">thiết</text><text x="444" y="60" fill="#1f4fa8">Kết</text><text x="444" y="84" fill="#1f4fa8">luận</text></g><g id="ncv" transform="translate(280 184)"><path d="M-6 6L-22 28M0 9L-6 32M7 6L14 28" stroke="#ff8a3d" stroke-width="5" stroke-linecap="round"/><circle r="15" fill="#ffd23f" stroke="#1c1a12" stroke-width="2.5"/><path d="M-15 0H15M0 -15V15" stroke="#b3261e" stroke-width="3"/></g></svg></div>`;
+    const o = (x, y) => {
+      const e = $("ncv");
+      if (e) e.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+    };
+    const nem = (den, trat, xong) => {
+      const k = ++lan;
+      if (nm) {
+        xong();
+        return;
+      }
+      const [X, Y] = den, t0 = Date.now(), T = trat ? 900 : 650;
+      const b = () => {
+        if (k != lan || !$("ncv")) return;
+        const p = Math.min(1, (Date.now() - t0) / T);
+        if (!trat || p < 0.6) {
+          const u = trat ? p / 0.6 : p;
+          o(280 + (X + (trat ? 26 : 0) - 280) * u, 184 + (Y - 184) * u - 90 * 4 * u * (1 - u) * 0.5);
+        } else {
+          const u = (p - 0.6) / 0.4;
+          o(X + 26 + 18 * u, Y + (188 - Y) * u * u);
+        }
+        if (p < 1) requestAnimationFrame(b);
+        else xong();
+      };
+      b();
+    };
+    const nutAm = () => `<button class="am" data-k="am">${KC.am() ? "Tắt âm thanh" : "Bật âm thanh"}</button>`, cuon = () => scrollBy(0, $("nc").getBoundingClientRect().top - 8);
+    const li = (c) => c[1] == "n" ? "Đề bài không cho và cũng không yêu cầu điều này." : c[2][0] == "!" ? c[2].slice(1) : c[1] == "g" ? `Đề bài cho “${c[2]}” nên đây là giả thiết.` : `Đề bài yêu cầu “${c[2]}” nên đây là kết luận.`;
+    const goi2 = (c, k) => c[1] == "n" ? "Em đọc lại đề bài: điều này có được cho hoặc được yêu cầu không?" : k == "n" ? "Đề bài có nói tới điều này. Em đọc lại từng câu của đề bài nhé." : c[1] == "g" ? "Đây là điều đã biết, không phải điều cần tìm." : "Đây là điều cần tìm, đề bài chưa cho biết.";
+    function make(n) {
+      const b = BAI[n][rnd(BAI[n].length)];
+      return { b, q: mix(b.q), i: 0, sai: [], loi: "", dung: "", xong: 0 };
+    }
+    const bang = () => {
+      const L = (t) => {
+        const x = Q.b.q.filter((c) => c[1] == t && Q.q.indexOf(c) < Q.i);
+        return x.length ? x.map((c) => `<div>${hat(c[0])}</div>`).join("") : "<div>……</div>";
+      };
+      return `<table class="nct"><tr><th scope="row">GT</th><td>${L("g")}</td></tr><tr><th scope="row">KL</th><td>${L("k")}</td></tr></table>`;
+    };
+    function ve() {
+      if (!G) {
+        const k = S.nemcon;
+        $("ncb").innerHTML = `<h3>Ném còn qua vòng</h3>${canh()}<p>Mỗi quả còn mang một điều viết bằng kí hiệu. Em đọc đề bài rồi ném quả còn vào vòng <b>Giả thiết</b> hoặc vòng <b>Kết luận</b>.</p><p>Có quả còn mang điều mà đề bài không nói tới. Em bỏ quả đó ra ngoài.</p>${k ? `<p>Nhiều nhất em đã ném trúng ngay ${k.n} quả.</p>` : ""}<button data-k="choi">Bắt đầu</button>${nutAm()}`;
+        return;
+      }
+      if (G.het) {
+        $("ncb").innerHTML = `<h3 id="nch" tabindex="-1">Em ném trúng ngay ${G.dung}/${G.tong} quả!</h3>${canh()}<p>${G.dung == G.tong ? "Em phân biệt giả thiết và kết luận rất chắc rồi." : G.dung >= G.tong * 0.75 ? "Em làm khá tốt. Em xem lại các quả còn ném trật nhé." : "Em xem lại các quả còn dưới đây rồi chơi thêm ván nữa nhé."}</p>${G.sai.length ? `<ul>${G.sai.map((x) => `<li>${x}</li>`).join("")}</ul>` : ""}<button data-k="choi">Chơi lại</button>${nutAm()}`;
+        return;
+      }
+      const c = Q.q[Q.i];
+      $("ncb").innerHTML = `<div class="mmtop"><span id="nch" tabindex="-1">Bài ${G.n + 1}/${N}</span><span>Trúng ngay: ${G.dung}/${G.tong}</span></div>${canh()}<p class="q">${hat(Q.b.de)}</p>${Q.xong ? "" : `<div class="ncq">${hat(c[0])}</div><div class="ncn">${[["g", "Giả thiết"], ["k", "Kết luận"], ["n", "Bỏ ra ngoài"]].map(([k, t]) => `<button class="nc-${k}" data-k="${k}"${Q.sai.includes(k) ? " disabled" : ""}>${t}</button>`).join("")}</div>`}<div id="ncm" role="status">${Q.xong ? `<div class="mmnote ok"><p><b>Em đã ghi xong giả thiết, kết luận!</b> ${Q.dung}</p><button data-k="tiep">${G.n + 1 < N ? "Bài tiếp theo" : "Xem kết quả"}</button></div>` : Q.loi ? `<div class="mmnote"><p><b>Trật vòng rồi!</b> ${Q.loi}</p></div>` : Q.dung ? `<p>${Q.dung}</p>` : ""}</div>${bang()}`;
+    }
+    const xem = () => {
+      const x = $("ncm");
+      if (!x) return;
+      const b = x.getBoundingClientRect();
+      if (b.bottom > innerHeight) scrollBy({ top: b.bottom - innerHeight + 16, behavior: "smooth" });
+    };
+    function bam(k) {
+      if (k == "am") {
+        KC.doiAm();
+        ve();
+        return;
+      }
+      if (k == "choi") {
+        lan++;
+        ban = 0;
+        G = { n: 0, dung: 0, tong: 0, sai: [] };
+        Q = make(0);
+        ve();
+        cuon();
+        return;
+      }
+      if (!G || G.het || ban) return;
+      if (k == "tiep") {
+        if (!Q.xong) return;
+        if (++G.n >= N) {
+          G.het = 1;
+          const m = S.nemcon || (S.nemcon = { v: 0, n: 0 });
+          m.v++;
+          m.n = Math.max(m.n, G.dung);
+          save();
+        } else Q = make(G.n);
+        ve();
+        cuon();
+        $("nch").focus({ preventScroll: true });
+        return;
+      }
+      if (Q.xong || !DICH[k] || Q.sai.includes(k)) return;
+      const c = Q.q[Q.i], ok = k == c[1];
+      ban = 1;
+      document.querySelectorAll(".ncn button").forEach((b) => b.setAttribute("aria-disabled", "true"));
+      nem(DICH[k], !ok && k != "n", () => {
+        ban = 0;
+        if (!G || G.het) return;
+        KC.keu(ok);
+        if (!Q.sai.length) G.tong++;
+        if (!ok) {
+          if (!Q.sai.length) G.sai.push(`<b>Bài ${G.n + 1}.</b> ${hat(c[0])}: ${li(c)}`);
+          Q.sai.push(k);
+          Q.loi = goi2(c, k);
+          Q.dung = "";
+          ve();
+          xem();
+          return;
+        }
+        if (!Q.sai.length) G.dung++;
+        Q.dung = `<b>${c[1] == "n" ? "Đúng rồi!" : "Trúng vòng!"}</b> ${li(c)}`;
+        Q.loi = "";
+        Q.sai = [];
+        Q.i++;
+        if (Q.i >= Q.q.length) {
+          Q.xong = 1;
+          Q.dung = "Em viết lại vào vở như bảng dưới đây nhé.";
+        }
+        ve();
+        xem();
+        if (Q.xong) $("ncm").querySelector("button").focus({ preventScroll: true });
+      });
+    }
+    $("ncb").addEventListener("click", (e) => {
+      const t = e.target.closest("[data-k]");
+      if (t && !t.disabled) bam(t.dataset.k);
+    });
+    return { mo() {
+      lan++;
+      ban = 0;
+      G = null;
+      ve();
+    } };
+  })();
+  const OQ = (() => {
+    const LUOT = 10, NON = 8, rnd = (n) => Math.floor(Math.random() * n), mix = (a) => {
+      a = [...a];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = rnd(i + 1);
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+    const CH = [
+      [12, "Tam giác ABC có {A} = 70°, {B} = 60°. Số đo góc C bằng __.", ["50°", "60°", "130°"], "{C} = 180° − 70° − 60° = 50°."],
+      [12, "Tam giác vuông có một góc nhọn bằng 35°. Góc nhọn còn lại bằng __.", ["55°", "65°", "145°"], "Hai góc nhọn phụ nhau nên góc còn lại bằng 90° − 35° = 55°."],
+      [12, "Tam giác có ba góc bằng 30°, 50°, 100° là tam giác __.", ["tù", "nhọn", "vuông"], "Tam giác có góc 100° là góc tù nên là tam giác tù."],
+      [12, "Tam giác có một góc bằng tổng hai góc còn lại là tam giác vuông.", 1, "Ba góc có tổng bằng 180° nên góc đó bằng 180° : 2 = 90°."],
+      [12, "Tam giác tù có hai góc tù.", 0, "Hai góc tù có tổng lớn hơn 180°, trong khi ba góc của tam giác có tổng bằng 180°."],
+      [12, "Tam giác DEF vuông tại E. Hai cạnh góc vuông là hai cạnh nào?", ["ED và EF", "DE và DF", "FD và FE"], "Hai cạnh góc vuông cùng xuất phát từ đỉnh góc vuông E."],
+      [13, "Cho △ABC = △DEF, AB = 4 cm, BC = 5 cm, AC = 6 cm. Độ dài EF bằng __.", ["5 cm", "4 cm", "6 cm"], "EF tương ứng với BC nên EF = BC = 5 cm."],
+      [13, "Cho △ABC = △MNP, {A} = 50°, {N} = 70°. Số đo góc P bằng __.", ["60°", "50°", "70°"], "{M} = {A} = 50° nên {P} = 180° − 50° − 70° = 60°."],
+      [13, "Cho △ABC = △MNP. Cách viết nào cũng đúng?", ["△BCA = △NPM", "△BCA = △MNP", "△CAB = △PNM"], "B tương ứng với N, C tương ứng với P, A tương ứng với M."],
+      [13, "Hai tam giác bằng nhau thì có chu vi bằng nhau.", 1, "Các cạnh tương ứng bằng nhau nên tổng ba cạnh cũng bằng nhau."],
+      [13, "Hai tam giác có chu vi bằng nhau thì bằng nhau.", 0, "Tam giác có ba cạnh 3 cm, 4 cm, 5 cm và tam giác đều cạnh 4 cm cùng có chu vi 12 cm nhưng không bằng nhau."],
+      [13, "Cho △HIK = △XYZ. Đỉnh tương ứng với đỉnh I là __.", ["Y", "X", "Z"], "I và Y cùng là chữ thứ hai."],
+      [13, "Đã có AB = CD, BC = DA. Cần thêm điều gì để △ABC = △CDA theo trường hợp c.c.c?", ["AC là cạnh chung", "BD là cạnh chung", "AB // CD"], "Hai tam giác ABC và CDA có chung cạnh AC."],
+      [14, "Biết MA = MB, {AMC} = {BMC}, MC là cạnh chung. Khi đó △AMC = △BMC theo trường hợp __.", ["c.g.c", "g.c.g", "c.c.c"], "Góc bằng nhau xen giữa hai cặp cạnh bằng nhau."],
+      [14, "Góc xen giữa hai cạnh DE và DF là __.", ["góc D", "góc E", "góc F"], "Hai cạnh DE và DF có chung đầu mút D."],
+      [14, "Trong tam giác MNP, hai góc kề với cạnh MN là __.", ["góc M và góc N", "góc M và góc P", "góc N và góc P"], "Hai góc kề với một cạnh có đỉnh là hai đầu mút của cạnh đó."],
+      [14, "Hai đường thẳng AB và CD cắt nhau tại O (O nằm giữa A và B, nằm giữa C và D). Góc bằng góc AOC là __.", ["{BOD}", "{AOD}", "{BOC}"], "{AOC} và {BOD} là hai góc đối đỉnh."],
+      [14, "Hai tam giác có một cặp cạnh bằng nhau và hai cặp góc kề cạnh đó bằng nhau thì bằng nhau.", 1, "Đây là trường hợp góc – cạnh – góc (g.c.g)."],
+      [14, "Đã có BC = EF. Cần thêm hai cặp góc nào để △ABC = △DEF theo trường hợp g.c.g?", ["{B} = {E}, {C} = {F}", "{A} = {D}, {B} = {E}", "{A} = {D}, {C} = {F}"], "Hai góc kề với cạnh BC là góc B và góc C."],
+      [15, "Hai tam giác vuông có cạnh huyền bằng nhau thì bằng nhau.", 0, "Cần thêm một cặp góc nhọn hoặc một cặp cạnh góc vuông bằng nhau."],
+      [15, "Hai tam giác vuông có cạnh huyền bằng nhau và một cặp cạnh góc vuông bằng nhau thì bằng nhau.", 1, "Đây là trường hợp cạnh huyền – cạnh góc vuông."],
+      [15, "△ABC vuông tại A, △DEF vuông tại D, AB = DE, AC = DF. Hai tam giác bằng nhau theo trường hợp __.", ["hai cạnh góc vuông", "cạnh huyền – cạnh góc vuông", "cạnh huyền – góc nhọn"], "AB, AC và DE, DF đều là các cạnh góc vuông."],
+      [15, "Tam giác MNP vuông tại N. Góc nhọn kề với cạnh NP là __.", ["góc P", "góc M", "góc N"], "Góc P là góc nhọn có một cạnh chứa NP. Góc N là góc vuông."],
+      [15, "△ABC vuông tại A, △DEF vuông tại D, AC = DF. Cần thêm điều gì để hai tam giác bằng nhau theo trường hợp cạnh huyền – cạnh góc vuông?", ["BC = EF", "AB = DE", "{C} = {F}"], "BC và EF là hai cạnh huyền."],
+      [15, "△ABC vuông tại A, △DEF vuông tại D, AC = DF, {C} = {F}. Hai tam giác bằng nhau theo trường hợp __.", ["cạnh góc vuông – góc nhọn kề", "cạnh huyền – góc nhọn", "hai cạnh góc vuông"], "Góc C là góc nhọn kề với cạnh góc vuông AC."],
+      [16, "Tam giác ABC cân tại A có {B} = 70°. Số đo góc A bằng __.", ["40°", "70°", "55°"], "{C} = {B} = 70° nên {A} = 180° − 70° − 70° = 40°."],
+      [16, "Tam giác ABC cân tại A có {A} = 80°. Số đo góc B bằng __.", ["50°", "80°", "100°"], "{B} = (180° − 80°) : 2 = 50°."],
+      [16, "Tam giác MNP có MN = MP thì cân tại __.", ["M", "N", "P"], "Hai cạnh bằng nhau MN và MP cùng xuất phát từ đỉnh M."],
+      [16, "Điểm M nằm trên đường trung trực của AB, MA = 5 cm. Độ dài MB bằng __.", ["5 cm", "10 cm", "2,5 cm"], "Điểm nằm trên đường trung trực của AB thì cách đều A và B."],
+      [16, "Tam giác đều cũng là tam giác cân.", 1, "Tam giác đều có ba cạnh bằng nhau nên có hai cạnh bằng nhau."],
+      [16, "Tam giác vuông có một góc bằng 45° là tam giác vuông cân.", 1, "Góc nhọn còn lại bằng 90° − 45° = 45° nên hai góc nhọn bằng nhau."],
+      [16, "Nếu MA = MB thì M là trung điểm của AB.", 0, "MA = MB chỉ cho biết M nằm trên đường trung trực của AB. M còn phải nằm trên đoạn thẳng AB."]
+    ];
+    const QUAN = [
+      [12, "Tam giác ABC có {A} = 80°, góc B lớn hơn góc C 20°. Số đo góc C bằng __.", ["40°", "50°", "60°"], "{B} + {C} = 100°. Góc B lớn hơn góc C 20° nên {C} = (100° − 20°) : 2 = 40°."],
+      [12, "Tam giác ABC vuông tại A, {B} = 2 · {C}. Số đo góc C bằng __.", ["30°", "45°", "60°"], "{B} + {C} = 90° hay 3 · {C} = 90° nên {C} = 30°."],
+      [13, "Cho △ABC = △DEF, AB + BC = 9 cm, DF = 5 cm. Chu vi tam giác DEF bằng __.", ["14 cm", "9 cm", "19 cm"], "DE + EF = AB + BC = 9 cm nên chu vi tam giác DEF bằng 9 + 5 = 14 (cm)."],
+      [14, "Tứ giác ABCD có AB // CD và AB = CD. Khi đó △ABC = △CDA theo trường hợp __.", ["c.g.c", "g.c.g", "c.c.c"], "AB = CD, {BAC} = {DCA} (hai góc so le trong), AC là cạnh chung."],
+      [14, "Hai đoạn thẳng AC và BD cắt nhau tại trung điểm O của mỗi đoạn. Cách viết nào đúng?", ["△OAB = △OCD", "△OAB = △ODC", "△OAB = △OBC"], "OA = OC, {AOB} = {COD}, OB = OD nên △OAB = △OCD (c.g.c)."],
+      [15, "Tam giác nhọn ABC cân tại A. Kẻ BD ⊥ AC tại D, CE ⊥ AB tại E. Khi đó △ABD = △ACE theo trường hợp __.", ["cạnh huyền – góc nhọn", "cạnh huyền – cạnh góc vuông", "hai cạnh góc vuông"], "AB = AC là hai cạnh huyền, góc A là góc nhọn chung."],
+      [15, "Điểm M nằm trên tia phân giác của góc nhọn xOy. Kẻ MA ⊥ Ox tại A, MB ⊥ Oy tại B. Biết MA = 3 cm. Độ dài MB bằng __.", ["3 cm", "6 cm", "1,5 cm"], "△OAM = △OBM (cạnh huyền – góc nhọn) nên MB = MA = 3 cm."],
+      [16, "Tam giác ABC cân tại A, {A} = 40°, BD là tia phân giác của góc B. Số đo góc ABD bằng __.", ["35°", "70°", "20°"], "{ABC} = (180° − 40°) : 2 = 70° nên {ABD} = 70° : 2 = 35°."],
+      [16, "Tam giác ABC đều. Trên tia đối của tia CB lấy điểm D sao cho CD = CA. Số đo góc CAD bằng __.", ["30°", "60°", "45°"], "{ACD} = 180° − 60° = 120°, tam giác CAD cân tại C nên {CAD} = (180° − 120°) : 2 = 30°."],
+      [16, "Đường trung trực của BC cắt cạnh AC tại D. Biết AC = 8 cm, AD = 3 cm. Độ dài DB bằng __.", ["5 cm", "3 cm", "8 cm"], "D nằm trên đường trung trực của BC nên DB = DC = 8 − 3 = 5 (cm)."]
+    ];
+    let G = null, hen = 0;
+    const EM = [7, 8, 9, 10, 11], MAY = [1, 2, 3, 4, 5], V = (i) => (i + 12) % 12, laQ = (i) => i % 6 == 0;
+    function chay(b, q, o, d) {
+      b = [...b];
+      q = [...q];
+      const K = [], Q = (i2) => i2 == 0 ? q[0] : i2 == 6 ? q[1] : 0, co = (i2) => b[i2] > 0 || Q(i2) > 0;
+      let tay = b[o], i = o, an = 0, quan = 0;
+      b[o] = 0;
+      K.push({ b: [...b], q: [...q], tay, o, an });
+      for (let lap = 0; lap < 300; lap++) {
+        while (tay > 0) {
+          i = V(i + d);
+          b[i]++;
+          tay--;
+          K.push({ b: [...b], q: [...q], tay, o: i, an });
+        }
+        let n = V(i + d);
+        if (b[n] > 0 && !laQ(n)) {
+          tay = b[n];
+          b[n] = 0;
+          i = n;
+          K.push({ b: [...b], q: [...q], tay, o: n, an });
+          continue;
+        }
+        if (co(n)) break;
+        while (!co(n) && co(V(n + d))) {
+          const m = V(n + d);
+          if (Q(m) && b[m] < NON) break;
+          an += b[m];
+          b[m] = 0;
+          if (Q(m)) {
+            an += 10;
+            quan++;
+            q[m ? 1 : 0] = 0;
+          }
+          K.push({ b: [...b], q: [...q], tay: 0, o: m, an, bat: 1 });
+          i = m;
+          n = V(m + d);
+        }
+        break;
+      }
+      return { K, an, quan, b, q };
+    }
+    const nuoc = (b, ds) => ds.filter((i) => b[i]).flatMap((i) => [[i, 1], [i, -1]]);
+    const oX = (i) => i >= 1 && i <= 5 ? 70 + (i - 1) * 84 : 70 + (11 - i) * 84, oY = (i) => i >= 1 && i <= 5 ? 20 : 122;
+    const hat1 = (cx, cy, n, rx, ry) => {
+      let o = "";
+      const m = Math.min(n, 14);
+      for (let k = 0; k < m; k++) {
+        const g = k * 2.4, R = Math.sqrt((k + 0.4) / Math.max(m, 5));
+        o += `<circle cx="${(cx + Math.cos(g) * R * rx).toFixed(1)}" cy="${(cy + Math.sin(g) * R * ry).toFixed(1)}" r="6.5" fill="${["#1f6b4c", "#8c2f5c", "#234a86"][k % 3]}" stroke="#fff" stroke-width="1.2"/>`;
+      }
+      return o;
+    };
+    function ban(o = {}) {
+      const b = o.b || G.b, q = o.q || G.q;
+      let h = "";
+      [0, 6].forEach((i) => {
+        const t = i == 0, cx = t ? 36 : 524, s = (o.sang || []).includes(i);
+        h += `<g><path d="${t ? "M70 20A64 101 0 0 0 70 222Z" : "M490 20A64 101 0 0 1 490 222Z"}" fill="${s ? "#ffd23f" : "#e0b566"}" stroke="#4a2210" stroke-width="4"/>${q[t ? 0 : 1] ? `<ellipse cx="${cx + (t ? 4 : -4)}" cy="88" rx="17" ry="24" fill="${t ? "#d63a33" : "#234a86"}" stroke="#fff" stroke-width="3"${b[i] < NON ? ' opacity=".45"' : ""}/>` : ""}${hat1(cx + (t ? 6 : -6), 146, b[i], 15, 22)}<text x="${cx + (t ? 8 : -8)}" y="204" text-anchor="middle" font-size="24" font-weight="800" fill="#2a1a12">${b[i] || ""}</text></g>`;
+      });
+      [...MAY, ...EM].forEach((i) => {
+        const x = oX(i), y = oY(i), s = (o.sang || []).includes(i), bam2 = o.bam && o.bam(i);
+        h += `<g${bam2 ? ` data-k="o${i}" role="button" tabindex="0" aria-label="Ô thứ ${12 - i} từ trái sang của em, ${b[i]} quân"` : ""}><rect x="${x}" y="${y}" width="84" height="100" fill="${s ? "#ffd23f" : i < 6 ? "#e9cf98" : "#f6e7c1"}" stroke="#4a2210" stroke-width="4"/>${hat1(x + 42, y + 40, b[i], 26, 24)}<text x="${x + 42}" y="${y + 93}" text-anchor="middle" font-size="26" font-weight="800" fill="${b[i] ? "#2a1a12" : "#a98d5c"}">${b[i]}</text></g>`;
+      });
+      return `<div class="oqb"><svg viewBox="0 0 560 242" role="group" aria-label="Bàn ô ăn quan, hàng dưới là của em">${h}</svg></div>`;
+    }
+    const nutAm = () => `<button class="am" data-k="am">${KC.am() ? "Tắt âm thanh" : "Bật âm thanh"}</button>`, cuon = () => scrollBy(0, $("oq").getBoundingClientRect().top - 8);
+    const bang = () => `<div class="oqd"><span>Em: <b>${G.em}</b></span><span>Lượt ${Math.min(G.luot, LUOT)}/${LUOT}</span><span>Máy: <b>${G.may}</b></span></div>`;
+    const cau = (c, da) => c.q.replace("__", da ? `<u>${c.o.find((x) => x[1])[0]}</u>` : '<span aria-label="chỗ trống">………</span>') + (da && !c.ds && !c.q.includes("__") ? `<br>Đáp án: <u>${c.o.find((x) => x[1])[0]}</u>.` : "");
+    function lay(quan) {
+      const T = quan ? QUAN : CH, t = quan ? "q" : "c", da = (S.oanquan || {}).da || [], moi = (x, i2) => !G.qua.includes(t + i2);
+      let L = T.map((x, i2) => i2).filter((i2) => moi(0, i2));
+      if (!L.length) L = T.map((x, i2) => i2);
+      if (!quan) {
+        if (!G.bai.length) G.bai = mix([12, 13, 14, 15, 16]);
+        const b2 = G.bai.pop(), M = L.filter((i2) => T[i2][0] == b2);
+        if (M.length) L = M;
+      }
+      const U = L.filter((i2) => !da.includes(t + i2));
+      if (U.length) L = U;
+      const i = L[rnd(L.length)], [b, q, o, g] = T[i];
+      G.qua.push(t + i);
+      return { id: t + i, b, quan, q: hat(q), g: hat(g), ds: typeof o == "number", o: typeof o == "number" ? [["Đúng", o], ["Sai", 1 - o]] : mix(o.map((x, j) => [hat(x), +!j])) };
+    }
+    function ve() {
+      if (!G) {
+        const k = S.oanquan, b = Array(12).fill(5);
+        b[0] = b[6] = 0;
+        $("oqh").innerHTML = `<h3>Ô ăn quan với máy</h3>${ban({ b, q: [1, 1] })}<p>Hàng dưới là của em. Mỗi lượt, em chọn một ô rồi chọn chiều rải quân. Trả lời đúng câu hỏi thì được rải, trả lời sai thì mất lượt.</p><p>Rải hết quân mà ô kế tiếp có quân thì bốc lên rải tiếp. Ô kế tiếp trống mà sau đó có quân thì em <b>ăn</b> hết quân ở ô đó. Gặp ô quan thì dừng.</p><p>Mỗi quan bằng 10 quân. Ô quan có ít hơn ${NON} quân là <b>quan non</b>, chưa được ăn. Nước đi ăn được quan sẽ gặp <b>câu hỏi quan</b> khó hơn.</p>${k && k.v ? `<p>Em đã chơi ${k.v} ván, thắng ${k.n} ván.</p>` : ""}<button data-k="choi">Bắt đầu</button>${nutAm()}`;
+        return;
+      }
+      const p = G.pha;
+      let h = "";
+      if (p == "em") h = bang() + ban({ bam: (i) => EM.includes(i) && G.b[i] > 0, sang: G.ch != null ? [G.ch] : G.goiy || [] }) + (G.ch == null ? `<p role="status">${G.loi || "Đến lượt em. Em chọn một ô ở hàng dưới."}</p><button data-k="goi">Gợi ý</button>` : `<p role="status">Em muốn rải quân về phía nào?</p><button data-k="r1">← Bên trái</button><button data-k="r-1">Bên phải →</button>`);
+      if (p == "hoi" || p == "tl") {
+        const c = G.c, tl = p == "tl";
+        h = bang() + `<div class="oqq"><p>${c.quan ? "<em>Câu hỏi quan</em><br>" : ""}${tl ? "" : c.ds ? "Câu sau đúng hay sai?" : c.q.includes("__") ? "Em điền vào chỗ trống:" : "Em chọn câu trả lời đúng:"}</p><p><b>${cau(c, tl)}</b></p></div>` + (tl ? `<div class="mmnote${G.dg ? " ok" : ""}" role="status"><p><b>${G.dg ? "Đúng rồi, em được rải quân!" : "Chưa đúng, em mất lượt này."}</b> ${c.ds ? `Câu này ${c.o[0][1] ? "đúng" : "sai"}. ` : ""}${c.g}</p><button data-k="${G.dg ? "rai" : "bo"}">${G.dg ? "Rải quân" : "Đến lượt máy"}</button></div>` : `<div class="oqc">${c.o.map((x, i) => `<button data-k="t${i}">${x[0]}</button>`).join("")}</div><p role="status">Trả lời đúng thì em được rải quân.</p>`);
+      }
+      if (p == "chay") {
+        const k = G.kh;
+        h = bang() + ban({ b: k.b, q: k.q, sang: [k.o] }) + `<p>${G.ai == 1 ? "Em" : "Máy"} ${k.an ? `ăn được <b>${k.an}</b> quân!` : "đang rải quân…"}</p>`;
+      }
+      if (p == "nghi") h = bang() + ban({ sang: G.sang || [] }) + `<p role="status">${G.tin || "Máy đang nghĩ…"}</p>`;
+      if (p == "het") {
+        const e = G.em, m = G.may;
+        h = `<h3 id="oqk" tabindex="-1">${e > m ? "Em thắng rồi!" : e == m ? "Hai bên hòa nhau!" : "Máy thắng ván này"}</h3><ul><li>Em được ${e} quân, máy được ${m} quân.</li><li>Em làm đúng ${G.nd}/${G.nd + G.ns} câu hỏi.</li><li>Em ăn được ${G.quan} quan.</li></ul>${G.sai.length ? `<p><b>Kiến thức em cần ôn lại:</b></p><ul>${G.sai.map((x) => `<li>${x}</li>`).join("")}</ul>` : "<p>Em trả lời đúng tất cả các câu hỏi. Rất tốt!</p>"}<button data-k="choi">Chơi lại</button>${nutAm()}`;
+      }
+      $("oqh").innerHTML = h;
+    }
+    const xem = () => {
+      const x = document.querySelector("#oqh .mmnote,#oqh .oqc");
+      if (!x) return;
+      const b = x.getBoundingClientRect();
+      if (b.bottom > innerHeight) scrollBy({ top: b.bottom - innerHeight + 16, behavior: "smooth" });
+    };
+    const sau = (ms, f) => {
+      const g = G;
+      clearTimeout(hen);
+      hen = setTimeout(() => {
+        if (G == g && !$("v-oq").hidden) f();
+      }, ms);
+    };
+    const them = (ds, ai) => {
+      if (ds.every((i) => !G.b[i])) {
+        ds.forEach((i) => G.b[i] = 1);
+        if (ai == 1) G.em -= 5;
+        else G.may -= 5;
+        return true;
+      }
+      return false;
+    };
+    function dien(o, d, ai, xong) {
+      const k = chay(G.b, G.q, o, d);
+      G.ai = ai;
+      G.pha = "chay";
+      let n = 0;
+      const nh = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (nh) n = k.K.length - 1;
+      const b = () => {
+        G.kh = k.K[n];
+        ve();
+        if (G.kh.bat) KC.keu(ai == 1);
+        if (++n < k.K.length) sau(G.kh.bat ? 600 : 190, b);
+        else sau(700, () => {
+          G.b = k.b;
+          G.q = k.q;
+          if (ai == 1) {
+            G.em += k.an;
+            G.quan += k.quan;
+          } else G.may += k.an;
+          xong(k);
+        });
+      };
+      b();
+    }
+    const hetCo = () => !G.q[0] && !G.q[1];
+    function ket() {
+      EM.forEach((i) => {
+        G.em += G.b[i];
+        G.b[i] = 0;
+      });
+      MAY.forEach((i) => {
+        G.may += G.b[i];
+        G.b[i] = 0;
+      });
+      G.pha = "het";
+      const m = S.oanquan || (S.oanquan = { v: 0, n: 0 });
+      m.v++;
+      if (G.em > G.may) m.n++;
+      save();
+      ve();
+      cuon();
+      $("oqk").focus({ preventScroll: true });
+    }
+    function denMay(tin) {
+      if (hetCo()) {
+        ket();
+        return;
+      }
+      const t = them(MAY, 2);
+      G.pha = "nghi";
+      G.sang = [];
+      G.tin = (tin || "") + (t ? " Máy hết quân nên lấy 5 quân rải lại." : "") + " Máy đang nghĩ…";
+      ve();
+      sau(1300, () => {
+        const L = nuoc(G.b, MAY).map((m2) => [m2, chay(G.b, G.q, ...m2).an + Math.random()]).sort((x, y) => y[1] - x[1]), m = (Math.random() < 0.45 ? L[rnd(L.length)] : L[0])[0];
+        G.sang = [m[0]];
+        G.tin = "Máy chọn ô này.";
+        ve();
+        sau(800, () => dien(m[0], m[1], 2, (k) => {
+          G.luot++;
+          if (hetCo() || G.luot > LUOT) {
+            ket();
+            return;
+          }
+          denEm(k.an ? `Máy ăn được ${k.an} quân.` : "Máy không ăn được quân nào.");
+        }));
+      });
+    }
+    function denEm(tin) {
+      const t = them(EM, 1);
+      G.pha = "em";
+      G.ch = null;
+      G.goiy = null;
+      G.loi = tin + (t ? " Em hết quân ở hàng dưới nên lấy 5 quân rải lại." : "") + " Đến lượt em chọn ô.";
+      ve();
+    }
+    function bam(k) {
+      if (k == "am") {
+        KC.doiAm();
+        ve();
+        return;
+      }
+      if (k == "choi") {
+        const b = Array(12).fill(5);
+        b[0] = b[6] = 0;
+        clearTimeout(hen);
+        G = { b, q: [1, 1], em: 0, may: 0, luot: 1, pha: "em", ch: null, nd: 0, ns: 0, quan: 0, sai: [], qua: [], bai: [], loi: "" };
+        ve();
+        cuon();
+        return;
+      }
+      if (!G) return;
+      const p = G.pha, i = +k.slice(1);
+      if (p == "em" && k == "goi") {
+        const L = nuoc(G.b, EM).map((m) => [m, chay(G.b, G.q, ...m).an]).sort((x, y) => y[1] - x[1]);
+        G.goiy = [L[0][0][0]];
+        G.loi = L[0][1] ? "Rải quân từ ô màu vàng thì ăn được. Em thử tính xem nên rải về phía nào nhé." : "Lượt này chưa ăn được quân. Em có thể rải từ ô màu vàng.";
+        ve();
+        return;
+      }
+      if (p == "em" && k[0] == "o" && EM.includes(i) && G.b[i]) {
+        G.ch = G.ch == i ? null : i;
+        G.goiy = null;
+        ve();
+        const e = document.querySelector(`#oqh [data-k=o${i}]`);
+        if (e) e.focus({ preventScroll: true });
+        return;
+      }
+      if (p == "em" && k[0] == "r" && G.ch != null && (i == 1 || i == -1)) {
+        G.d = i;
+        G.c = lay(chay(G.b, G.q, G.ch, i).quan > 0);
+        G.pha = "hoi";
+        ve();
+        xem();
+        return;
+      }
+      if (p == "hoi" && k[0] == "t" && G.c.o[i]) {
+        const c = G.c;
+        G.dg = c.o[i][1];
+        const m = S.oanquan || (S.oanquan = { v: 0, n: 0 });
+        m.da = (m.da || []).filter((x) => x != c.id);
+        if (G.dg) {
+          G.nd++;
+          m.da.push(c.id);
+        } else {
+          G.ns++;
+          G.sai.push(`Bài ${c.b}: ${cau(c, 1)}${c.ds ? ` Câu này ${c.o[0][1] ? "đúng" : "sai"}.` : ""} ${c.g}`);
+        }
+        save();
+        KC.keu(!!G.dg);
+        G.pha = "tl";
+        ve();
+        xem();
+        return;
+      }
+      if (p == "tl" && k == "rai" && G.dg) {
+        dien(G.ch, G.d, 1, (x) => denMay(x.an ? `Em ăn được ${x.an} quân!` : "Em chưa ăn được quân nào."));
+        cuon();
+        return;
+      }
+      if (p == "tl" && k == "bo" && !G.dg) {
+        denMay("");
+        cuon();
+      }
+    }
+    $("oqh").addEventListener("click", (e) => {
+      const t = e.target.closest("[data-k]");
+      if (t && !t.disabled) bam(t.dataset.k);
+    });
+    $("oqh").addEventListener("keydown", (e) => {
+      const t = e.target.closest("g[data-k]");
+      if (t && (e.key == "Enter" || e.key == " ")) {
+        e.preventDefault();
+        bam(t.dataset.k);
+      }
+    });
+    return { CH, QUAN, mo() {
+      clearTimeout(hen);
+      G = null;
+      ve();
+    } };
+  })();
+  const TT_ = (() => {
+    const rnd = (n) => Math.floor(Math.random() * n), mix = (a) => {
+      a = [...a];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = rnd(i + 1);
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+    const fOz = { p: { O: [40, 130, -14, 6], A: [200, 58, -4, -13], B: [200, 202, -4, 26], M: [262, 130, 8, -12] }, s: ["OA1", "OB1", "OM", "MA", "MB"], a: ["OAM", "OBM"], ray: [[40, 130, 300, 13, "x"], [40, 130, 330, 130, "z"], [40, 130, 300, 247, "y"]] }, fOzv = { p: { O: [40, 130, -14, 6], A: [196, 64, -4, -12], B: [196, 196, -4, 24], M: [223.9, 130, 12, -12] }, s: ["OA", "OB", "OM", "MA", "MB"], q: ["AOM", "BOM"], a: ["OAM", "OBM"], ray: [[40, 130, 300, 20, "x"], [40, 130, 330, 130, "z"], [40, 130, 300, 240, "y"]] }, fCan = { p: { A: [180, 34, 0, -11], B: [70, 214, -14, 10], C: [290, 214, 14, 10], H: [180, 214, 0, 26] }, s: ["AB1", "AC1", "HB", "HC", "AH"], q: ["HAB"] }, fM = { p: { A: [180, 34, 0, -11], B: [70, 214, -14, 10], C: [290, 214, 14, 10], M: [180, 214, 0, 26] }, s: ["AB", "AC", "BM1", "MC1", "AM"], q: ["MAB"] }, fX = { p: { A: [60, 60, -13, 0], B: [300, 200, 14, 10], C: [60, 200, -13, 10], D: [300, 60, 14, 0], O: [180, 130, 0, 28] }, s: ["OA1", "OB1", "OC2", "OD2", "AC", "BD"] };
+    const BA = "Đây là tính chất tổng số đo ba góc của một tam giác.", TU = "Hai tam giác bằng nhau nên các cạnh, các góc tương ứng bằng nhau.", KL = "Kết luận này suy ra đúng từ dòng trước.", XET = "Chọn đúng hai tam giác cần xét.", GT = "Đề bài đã cho điều này.", CH = "Hai tam giác có chung cạnh này.", DK = "Khi các điều kiện phía trên đều đúng thì kết luận này đúng.";
+    const VU = [
+      [
+        {
+          ten: "Góc C biến mất",
+          de: "Cho tam giác ABC vuông tại A, {B} = 35°. Tính số đo góc C.",
+          t: ["ABC"],
+          f: { p: { A: [90, 200, -13, 12], B: [300, 200, 14, 12], C: [90, 53, 0, -12] }, s: ["AB", "AC", "BC"], q: ["ABC"] },
+          d: [["Tam giác ABC vuông tại A nên {A} = 90°.", "Tam giác vuông tại đỉnh nào thì góc ở đỉnh đó bằng 90°."], ["Hai góc nhọn của tam giác vuông bù nhau nên {B} + {C} = 180°.", "", { v: ["Hai góc nhọn của tam giác vuông phụ nhau, không bù nhau", ["Tổng ba góc của tam giác phải bằng 90°", "Tổng ba góc của mọi tam giác đều bằng 180°."], ["Góc B và góc C phải bằng nhau", "Hai góc nhọn chỉ bằng nhau khi tam giác vuông cân."]], s: "Hai góc nhọn của tam giác vuông phụ nhau nên {B} + {C} = 90°." }], ["Do đó {C} = 90° − 35° = 55°.", "Phép tính này đúng, vì hai góc nhọn có tổng bằng 90°."]]
+        },
+        {
+          ten: "Tam giác cân bị lệch",
+          de: "Cho tam giác ABC cân tại A, {A} = 40°. Tính số đo góc B.",
+          t: ["ABC"],
+          f: { p: { A: [180, 26, 0, -10], B: [110, 218, -14, 10], C: [250, 218, 14, 10] }, s: ["AB1", "AC1", "BC"] },
+          d: [["Tam giác ABC cân tại A nên {B} = {C}.", "Tam giác cân có hai góc ở đáy bằng nhau."], ["Ta có {A} + {B} + {C} = 180°.", BA], ["Suy ra {B} + {C} = 180° − 40° = 140°.", "Lấy 180° trừ đi góc A là đúng."], ["Vậy {B} = 140°.", "", { v: ["140° là tổng của góc B và góc C, chưa phải số đo góc B", ["Góc B phải bằng góc A", "Góc B bằng góc C. Góc A là góc ở đỉnh."], ["Tổng ba góc của tam giác bằng 360°", "Tổng ba góc của một tam giác bằng 180°."]], s: "Vậy {B} = 140° : 2 = 70°." }]]
+        }
+      ],
+      [
+        {
+          ten: "Kẻ đổi chỗ các đỉnh",
+          de: "Cho hình vẽ có AB = AD, CB = CD. Chứng minh {ABC} = {ADC}.",
+          t: ["ABC", "ADC"],
+          f: { p: { A: [50, 130, -15, 6], C: [305, 130, 15, 6], B: [140, 45, 0, -12], D: [140, 215, 0, 24] }, s: ["AB1", "AD1", "CB2", "CD2", "AC"] },
+          d: [["Xét △ABC và △ADC có:", XET], ["AB = AD (giả thiết)", GT], ["CB = CD (giả thiết)", GT], ["AC là cạnh chung", CH], ["Do đó △ABC = △DAC (c.c.c).", "", { v: ["Các đỉnh chưa viết theo đúng thứ tự tương ứng", ["Phải là trường hợp c.g.c", "Bài giải có ba cặp cạnh bằng nhau nên trường hợp c.c.c là đúng."], ["Chưa đủ ba điều kiện", "Bài giải đã có đủ ba cặp cạnh bằng nhau."]], s: "Do đó △ABC = △ADC (c.c.c)." }], ["Suy ra {ABC} = {ADC} (hai góc tương ứng).", TU]]
+        },
+        {
+          ten: "Góc tương ứng giả mạo",
+          de: "Cho △ABC = △MNP, {A} = 50°, {B} = 60°. Tính số đo góc P.",
+          d: [["Tam giác ABC có {C} = 180° − 50° − 60° = 70°.", BA], ["△ABC = △MNP nên {C} = {N} (hai góc tương ứng).", "", { v: ["C là chữ thứ ba nên phải tương ứng với P", ["Hai tam giác bằng nhau chỉ có các cạnh bằng nhau", "Hai tam giác bằng nhau có cả các cạnh và các góc tương ứng bằng nhau."], ["Góc C phải tương ứng với góc M", "M là chữ thứ nhất nên tương ứng với A."]], s: "△ABC = △MNP nên {C} = {P} (hai góc tương ứng)." }], ["Vậy {P} = 70°.", "Góc P bằng góc C nên bằng 70°."]]
+        }
+      ],
+      [
+        {
+          ten: "Cặp góc đối đỉnh nhầm chỗ",
+          de: "Hai đoạn thẳng AB và CD cắt nhau tại O. Biết O là trung điểm của AB và của CD. Chứng minh AC = BD.",
+          t: ["OAC", "OBD"],
+          f: fX,
+          d: [["Xét △OAC và △OBD có:", XET], ["OA = OB (O là trung điểm của AB)", GT], ["{OAC} = {OBD} (hai góc đối đỉnh)", "", { v: ["Hai góc này không đối đỉnh, vì đỉnh của chúng là A và B", ["Hai góc này là hai góc kề bù", "Hai góc kề bù phải có chung đỉnh và chung một cạnh."], ["Hai góc này phải cộng lại bằng 90°", "Không có dữ kiện nào cho biết hai góc này phụ nhau."]], s: "{AOC} = {BOD} (hai góc đối đỉnh)" }], ["OC = OD (O là trung điểm của CD)", GT], ["Do đó △OAC = △OBD (c.g.c).", DK], ["Suy ra AC = BD (hai cạnh tương ứng).", TU]]
+        },
+        {
+          ten: "Trường hợp đội lốt",
+          de: "Cho Oz là tia phân giác của góc xOy. Lấy A trên Ox, B trên Oy sao cho OA = OB. Lấy M trên Oz (M khác O). Chứng minh MA = MB.",
+          t: ["OAM", "OBM"],
+          f: fOz,
+          d: [["Xét △OAM và △OBM có:", XET], ["OA = OB (giả thiết)", GT], ["{AOM} = {BOM} (Oz là tia phân giác của góc xOy)", "Tia phân giác chia góc xOy thành hai góc bằng nhau."], ["OM là cạnh chung", CH], ["Do đó △OAM = △OBM (g.c.g).", "", { v: ["Ta có hai cặp cạnh và cặp góc xen giữa nên phải là c.g.c", ["Phải là trường hợp c.c.c", "Ta chưa có MA = MB nên chưa đủ ba cặp cạnh."], ["Các đỉnh viết sai thứ tự", "O tương ứng với O, A tương ứng với B, M tương ứng với M là đúng."]], s: "Do đó △OAM = △OBM (c.g.c)." }], ["Suy ra MA = MB (hai cạnh tương ứng).", TU]]
+        },
+        {
+          ten: "Vị trí của hai góc",
+          de: "Hai đoạn thẳng AB và CD cắt nhau tại O. Biết O là trung điểm của AB và của CD. Chứng minh AC // BD.",
+          t: ["OAC", "OBD"],
+          f: fX,
+          d: [["Xét △OAC và △OBD có: OA = OB, {AOC} = {BOD}, OC = OD.", "O là trung điểm của hai đoạn thẳng, hai góc ở đỉnh O là hai góc đối đỉnh."], ["Do đó △OAC = △OBD (c.g.c).", "Đủ hai cặp cạnh và cặp góc xen giữa."], ["Suy ra {OAC} = {OBD} (hai góc tương ứng).", TU], ["Mà hai góc này ở vị trí đồng vị.", "", { v: ["Hai góc này nằm khác phía đối với AB và ở trong hai đường thẳng nên là so le trong", ["Hai góc này là hai góc đối đỉnh", "Hai góc đối đỉnh phải có chung đỉnh."], ["Hai góc này là hai góc trong cùng phía", "Hai góc này nằm khác phía đối với đường thẳng AB."]], s: "Mà hai góc này ở vị trí so le trong." }], ["Vậy AC // BD.", KL]]
+        }
+      ],
+      [
+        {
+          ten: "Cạnh huyền cải trang",
+          de: "Cho tam giác ABC cân tại A. Kẻ AH ⊥ BC tại H. Chứng minh HB = HC.",
+          t: ["AHB", "AHC"],
+          f: fCan,
+          d: [["Xét △AHB vuông tại H và △AHC vuông tại H có:", "AH ⊥ BC tại H nên hai tam giác cùng vuông tại H."], ["AB = AC (tam giác ABC cân tại A)", "Tam giác cân tại A có hai cạnh bên AB, AC bằng nhau."], ["AH là cạnh chung", CH], ["Do đó △AHB = △AHC (hai cạnh góc vuông).", "", { v: ["AB và AC là hai cạnh huyền, không phải cạnh góc vuông", ["Phải là trường hợp cạnh huyền – góc nhọn", "Bài giải chưa dùng cặp góc nhọn nào."], ["Các đỉnh viết sai thứ tự", "B tương ứng với C là đúng."]], s: "Do đó △AHB = △AHC (cạnh huyền – cạnh góc vuông)." }], ["Suy ra HB = HC (hai cạnh tương ứng).", TU]]
+        },
+        {
+          ten: "Cạnh chung nói dối",
+          de: "Điểm M nằm trên tia phân giác Oz của góc nhọn xOy. Kẻ MA ⊥ Ox tại A, MB ⊥ Oy tại B. Chứng minh MA = MB.",
+          t: ["OAM", "OBM"],
+          f: fOzv,
+          d: [["Xét △OAM vuông tại A và △OBM vuông tại B có:", "MA ⊥ Ox, MB ⊥ Oy nên hai tam giác vuông tại A và B."], ["OM là cạnh góc vuông chung", "", { v: ["OM đối diện với góc vuông nên là cạnh huyền", ["OM không phải là cạnh chung", "OM là cạnh của cả hai tam giác OAM và OBM."], ["OM là cạnh đáy", "Hai tam giác đang xét là tam giác vuông. Cạnh đối diện với góc vuông gọi là cạnh huyền."]], s: "OM là cạnh huyền chung" }], ["{AOM} = {BOM} (Oz là tia phân giác của góc xOy)", "Tia phân giác chia góc xOy thành hai góc bằng nhau."], ["Do đó △OAM = △OBM (cạnh huyền – góc nhọn).", DK], ["Suy ra MA = MB (hai cạnh tương ứng).", TU]]
+        }
+      ],
+      [
+        {
+          ten: "Kẻ đi đường tắt",
+          de: "Cho tam giác ABC có M là trung điểm của BC và AM ⊥ BC. Chứng minh tam giác ABC cân tại A.",
+          t: ["ABM", "ACM"],
+          f: fM,
+          d: [["Xét △ABM và △ACM có:", XET], ["BM = CM (M là trung điểm của BC)", GT], ["AB = AC (tam giác ABC cân tại A)", "", { v: ["Đây là điều cần chứng minh nên chưa được dùng", ["AB và AC không phải là cạnh của hai tam giác này", "AB là cạnh của △ABM, AC là cạnh của △ACM."], ["AB = AC vì hai cạnh tương ứng", "Ta chưa chứng minh được hai tam giác bằng nhau."]], s: "{AMB} = {AMC} = 90° (AM ⊥ BC)" }], ["AM là cạnh chung", CH], ["Do đó △ABM = △ACM.", DK], ["Suy ra AB = AC. Vậy tam giác ABC cân tại A.", KL]]
+        },
+        {
+          ten: "Trung điểm mạo danh",
+          de: "Cho đoạn thẳng AB và hai điểm phân biệt M, N sao cho MA = MB, NA = NB. Chứng minh đường thẳng MN là đường trung trực của AB.",
+          t: ["AMN", "BMN"],
+          f: { p: { M: [180, 26, 0, -10], A: [92, 104, -14, 6], B: [268, 104, 14, 6], N: [180, 214, 0, 24] }, s: ["MA1", "MB1", "NA2", "NB2", "MN", "AB"] },
+          d: [["MA = MB nên M nằm trên đường trung trực của AB.", "Điểm cách đều A và B thì nằm trên đường trung trực của AB."], ["NA = NB nên N là trung điểm của AB.", "", { v: ["NA = NB chỉ cho biết N nằm trên đường trung trực của AB", ["NA = NB thì N nằm trên tia phân giác của góc A", "Điểm cách đều hai điểm A, B thì nằm trên đường trung trực của AB."], ["N phải trùng với M", "Đề bài cho M, N là hai điểm phân biệt."]], s: "NA = NB nên N nằm trên đường trung trực của AB." }], ["Vậy đường thẳng MN là đường trung trực của AB.", "Đường thẳng đi qua hai điểm phân biệt của đường trung trực chính là đường trung trực đó."]]
+        },
+        {
+          ten: "Góc đi lạc",
+          de: "Cho tam giác ABC cân tại A. Lấy D trên cạnh AB, E trên cạnh AC sao cho AD = AE. Chứng minh BE = CD.",
+          t: ["ABE", "ACD"],
+          f: { p: { A: [180, 30, 0, -11], B: [60, 214, -14, 10], C: [300, 214, 14, 10], D: [125, 114.3, -14, 0], E: [235, 114.3, 14, 0] }, s: ["AD1", "AE1", "DB", "EC", "BC", "BE", "CD"] },
+          d: [["Xét △ABE và △ACD có:", XET], ["AB = AC (tam giác ABC cân tại A)", "Tam giác cân tại A có hai cạnh bên AB, AC bằng nhau."], ["{ABC} = {ACB} (hai góc ở đáy)", "", { v: ["Hai góc này bằng nhau nhưng không phải là góc của △ABE và △ACD", ["Hai góc ở đáy của tam giác cân không bằng nhau", "Hai góc ở đáy của tam giác cân luôn bằng nhau."], ["Phải viết là hai góc đối đỉnh", "Hai góc này có đỉnh là B và C, không đối đỉnh."]], s: "Góc A là góc chung" }], ["AE = AD (giả thiết)", GT], ["Do đó △ABE = △ACD (c.g.c).", DK], ["Suy ra BE = CD (hai cạnh tương ứng).", TU]]
+        }
+      ]
+    ];
+    const N = VU.length;
+    let G = null, Q = null;
+    const canh = (k) => `<div class="ttc"><svg viewBox="0 0 560 150" role="img" aria-label="Thám tử tam giác cầm kính lúp"><path d="M0 0H560V150H0Z" fill="#232840"/><circle cx="486" cy="34" r="20" fill="#f7e7a6"/><path d="M0 150V84H60V60H118V96H170V44H226V104H300V70H352V92H420V54H470V100H560V150Z" fill="#171b2e"/><path d="M76 74h10v10h-10ZM186 60h10v10h-10ZM204 82h10v10h-10ZM318 84h10v10h-10ZM436 70h10v10h-10Z" fill="#ffd23f"/><path d="M0 136H560V150H0Z" fill="#4a5278"/><path d="M262 122V138M288 122V138" stroke="#8f1d1b" stroke-width="7" stroke-linecap="round"/><path d="M236 120L275 48L314 120Z" fill="#e0413c" stroke="#e0413c" stroke-width="10" stroke-linejoin="round"/><path d="M240 62Q275 74 310 62L298 54Q296 24 275 24T252 54Z" fill="#8a6a3c"/><path d="M252 52Q275 60 298 52" stroke="#3b2b14" stroke-width="5" fill="none"/><circle cx="265" cy="90" r="7" fill="#fff"/><circle cx="286" cy="90" r="7" fill="#fff"/><circle cx="268" cy="91" r="3" fill="#2a1a12"/><circle cx="289" cy="91" r="3" fill="#2a1a12"/><path d="M268 107Q276 113 284 107" stroke="#2a1a12" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M308 108L330 98" stroke="#8f1d1b" stroke-width="7" stroke-linecap="round"/><path d="M330 100L342 90" stroke="#ffd23f" stroke-width="7" stroke-linecap="round"/><circle cx="356" cy="78" r="18" fill="#bfe6f7" fill-opacity=".5" stroke="#ffd23f" stroke-width="5"/>${[...Array(N)].map((_, i) => `<path d="M${36 + i * 34} 14l4.7 9.5 10.5 1.5-7.6 7.4 1.8 10.4-9.4-4.9-9.4 4.9 1.8-10.4-7.6-7.4 10.5-1.5Z" fill="${i < k ? "#ffd23f" : "none"}" stroke="#ffd23f" stroke-width="2"/>`).join("")}</svg></div>`;
+    const nutAm = () => `<button class="am" data-k="am">${KC.am() ? "Tắt âm thanh" : "Bật âm thanh"}</button>`, cuon = () => scrollBy(0, $("tt").getBoundingClientRect().top - 8);
+    function make(n) {
+      const b = VU[n][rnd(VU[n].length)], w = b.d.findIndex((x) => x[2]), c = b.d[w][2];
+      return { b, w, c, pha: "tim", oan: [], o: mix(c.v.map((x, i) => i ? [x[0], x[1]] : [x, 1])), sai: [], tin: "" };
+    }
+    const cap = (d) => d >= 9 ? "Thám tử trưởng" : d >= 6 ? "Thám tử" : "Thám tử tập sự";
+    function ve() {
+      if (!G) {
+        const k = S.thamtu;
+        $("ttb").innerHTML = `<h3>Phá 5 vụ án</h3>${canh(0)}<p>Mỗi vụ án là một bài giải. Trong bài có <b>đúng một dòng sai</b>, các dòng còn lại đều đúng.</p><p>Em đọc kĩ từng dòng, bấm vào dòng đáng nghi, rồi nói rõ vì sao dòng đó sai. Tìm đúng ngay được 1 điểm, nêu đúng lí do ngay được thêm 1 điểm.</p>${k ? `<p>Cao nhất em đã được ${k.n}/${N * 2} điểm: ${cap(k.n)}.</p>` : ""}<button data-k="choi">Nhận vụ án</button>${nutAm()}`;
+        return;
+      }
+      if (G.het) {
+        $("ttb").innerHTML = `<h3 id="tth" tabindex="-1">${cap(G.d)}: ${G.d}/${N * 2} điểm!</h3>${canh(N)}<p>${G.d == N * 2 ? "Không dòng sai nào qua được mắt em. Em soát bài chứng minh rất chắc." : G.d >= 6 ? "Em phá án khá tốt. Em xem lại các chỗ còn nhầm nhé." : "Em đã phá xong cả 5 vụ án. Em xem lại các chỗ dưới đây rồi nhận thêm vụ mới nhé."}</p>${G.sai.length ? `<ul>${G.sai.map((x2) => `<li>${x2}</li>`).join("")}</ul>` : ""}<p>Khi làm bài vào vở, em cũng soát lại từng dòng như thế này nhé.</p><button data-k="choi">Nhận vụ án mới</button>${nutAm()}`;
+        return;
+      }
+      const p = Q.pha, x = Q.pha == "xong";
+      $("ttb").innerHTML = `<div class="mmtop"><span id="tth" tabindex="-1">Vụ án ${G.n + 1}/${N}</span><span>${G.d} điểm</span></div>${canh(G.n + (x ? 1 : 0))}<p class="q"><b>${Q.b.ten}</b><br>${hat(Q.b.de)}</p>${Q.b.f ? `<div class="hinh">${fig({ n: "thám tử", t: Q.b.t, f: Q.b.f, hien: 1 }, { open: 0 })}</div>` : ""}<div class="tth"><p class="tn">${x ? '<span class="dau">ĐÃ PHÁ ÁN</span>' : p == "tim" ? "Bài giải có một dòng sai. Em bấm vào dòng đáng nghi:" : "Em bắt đúng dòng sai rồi!"}</p>${Q.b.d.map((c, i) => {
+        const bat = p != "tim" && i == Q.w;
+        return `<button data-k="d${i}" class="${bat ? "bat" : Q.oan.includes(i) ? "oan" : ""}"${p != "tim" || Q.oan.includes(i) ? " disabled" : ""}>${x && bat ? `<s>${hat(c[0])}</s>` : hat(c[0])}</button>${x && bat ? `<div class="sua"><b>Sửa lại:</b> ${hat(Q.c.s)}</div>` : ""}`;
+      }).join("")}</div><div id="ttm">${p == "vi" ? `${Q.tin ? `<div class="mmnote" role="status"><p><b>Chưa đúng lí do.</b> ${Q.tin}</p></div>` : ""}<p class="q">Vì sao dòng này sai?</p><div class="ttq">${Q.o.map((o, i) => `<button data-k="v${i}"${Q.sai.includes(i) ? " disabled" : ""}>${hat(o[0])}</button>`).join("")}</div>` : x ? `<div class="mmnote ok" role="status"><p><b>Phá án thành công!</b> ${hat(Q.c.v[0])}.</p><button data-k="tiep">${G.n + 1 < N ? "Vụ án tiếp theo" : "Xem kết quả"}</button></div>` : Q.tin ? `<div class="mmnote" role="status"><p><b>Dòng này bị nghi oan!</b> ${Q.tin}</p></div>` : ""}</div>`;
+    }
+    const xem = () => {
+      const x = $("ttm");
+      if (!x) return;
+      const b = x.getBoundingClientRect();
+      if (b.bottom > innerHeight) scrollBy({ top: b.bottom - innerHeight + 16, behavior: "smooth" });
+    };
+    const ghi = () => {
+      const t = `<b>${Q.b.ten}.</b> Dòng sai: ${hat(Q.b.d[Q.w][0])}<br>Lí do: ${hat(Q.c.v[0])}.<br>Sửa lại: ${hat(Q.c.s)}`;
+      if (!G.sai.includes(t)) G.sai.push(t);
+    };
+    function bam(k) {
+      if (k == "am") {
+        KC.doiAm();
+        ve();
+        return;
+      }
+      if (k == "choi") {
+        G = { n: 0, d: 0, sai: [] };
+        Q = make(0);
+        ve();
+        cuon();
+        return;
+      }
+      if (!G || G.het) return;
+      const i = +k.slice(1);
+      if (k == "tiep") {
+        if (Q.pha != "xong") return;
+        if (++G.n >= N) {
+          G.het = 1;
+          const m = S.thamtu || (S.thamtu = { v: 0, n: 0 });
+          m.v++;
+          m.n = Math.max(m.n, G.d);
+          save();
+        } else Q = make(G.n);
+        ve();
+        cuon();
+        $("tth").focus({ preventScroll: true });
+        return;
+      }
+      if (Q.pha == "tim" && k[0] == "d" && Q.b.d[i] && !Q.oan.includes(i)) {
+        const ok = i == Q.w;
+        KC.keu(ok);
+        if (ok) {
+          if (!Q.oan.length) G.d++;
+          Q.pha = "vi";
+          Q.tin = "";
+        } else {
+          Q.oan.push(i);
+          Q.tin = hat(Q.b.d[i][1]);
+          ghi();
+        }
+        ve();
+        xem();
+        return;
+      }
+      if (Q.pha == "vi" && k[0] == "v" && Q.o[i] && !Q.sai.includes(i)) {
+        const ok = Q.o[i][1] === 1;
+        KC.keu(ok);
+        if (ok) {
+          if (!Q.sai.length) G.d++;
+          Q.pha = "xong";
+          Q.tin = "";
+        } else {
+          Q.sai.push(i);
+          Q.tin = hat(Q.o[i][1]);
+          ghi();
+        }
+        ve();
+        xem();
+        if (ok) $("ttm").querySelector("button").focus({ preventScroll: true });
+      }
+    }
+    $("ttb").addEventListener("click", (e) => {
+      const t = e.target.closest("[data-k]");
+      if (t && !t.disabled) bam(t.dataset.k);
+    });
+    return { mo() {
+      G = null;
+      ve();
+    } };
+  })();
+  const mayTrai = { lay: (ma) => goi({ v: "lay", ma }), gui: async (ma, d) => (await goi({ v: "trai", ma, d }, { keepalive: true })).ok === true };
+  const NT = (() => {
+    const NGAY = 25, QUA = 5, rnd = (n) => Math.floor(Math.random() * n), mix = (a) => {
+      a = [...a];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = rnd(i + 1);
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+    const CAY = { ca: { t: "Cà chua", n: 2, g: 10, c: 1 }, bap: { t: "Bắp", n: 3, g: 18, c: 2 }, dua: { t: "Dưa hấu", n: 4, g: 28, c: 3 } };
+    const qua = { ca: '<circle cx="0" cy="-14" r="13" fill="#e8402f"/><path d="M-7 -26Q0 -18 7 -26Q0 -31 -7 -26Z" fill="#3f8a4c"/>', bap: '<ellipse cx="0" cy="-17" rx="8" ry="16" fill="#ffd23f"/><path d="M-9 0Q-14 -18 -3 -24Q-6 -8 0 0ZM9 0Q14 -18 3 -24Q6 -8 0 0Z" fill="#5aa64f"/>', dua: '<ellipse cx="0" cy="-13" rx="19" ry="14" fill="#2f8a43"/><path d="M-10 -25Q-14 -13 -10 -1M0 -27V1M10 -25Q14 -13 10 -1" stroke="#1d5c2b" stroke-width="3" fill="none"/>' };
+    const nha = (tuong, mai, them = "") => `<path d="M-44 0V-46H44V0Z" fill="${tuong}"/><path d="M-56 -44L0 -92L56 -44Z" fill="${mai}"/><path d="M-10 0V-30H10V0Z" fill="#7a4a22"/><path d="M-36 -34H-20V-18H-36ZM20 -34H36V-18H20Z" fill="#bfe6f7" stroke="#fff" stroke-width="2.5"/>${them}`;
+    const DO = {
+      n0: ["n", "Nhà tranh", 0, nha("#e9d3a2", "#c79a4b", '<path d="M-46 -52L-40 -44M-20 -74L-14 -62M14 -62L20 -74M40 -44L46 -52" stroke="#9a7230" stroke-width="3"/>')],
+      n1: ["n", "Nhà ngói đỏ", 60, nha("#fff3dc", "#d9482f", '<path d="M-34 -58H34M-20 -70H20" stroke="#a83220" stroke-width="3"/>')],
+      n2: ["n", "Nhà gỗ xanh", 110, nha("#8fc7d8", "#2f5f86", '<path d="M-44 -34H-38M-44 -12H-12M12 -12H44" stroke="#6ba4b6" stroke-width="3"/><path d="M26 -72V-92H38V-58Z" fill="#9a5b3c"/>')],
+      n3: ["n", "Nhà nấm", 170, '<path d="M-30 0Q-36 -30 -26 -46H26Q36 -30 30 0Z" fill="#fff3dc"/><path d="M-56 -42Q-50 -92 0 -92T56 -42Q0 -28 -56 -42Z" fill="#e0413c"/><g fill="#fff"><circle cx="-26" cy="-60" r="8"/><circle cx="4" cy="-74" r="9"/><circle cx="30" cy="-56" r="7"/></g><path d="M-9 0V-22A9 9 0 0 1 9 -22V0Z" fill="#7a4a22"/>'],
+      n4: ["n", "Lâu đài tam giác", 260, '<path d="M-48 0V-56H48V0Z" fill="#d9d3ee"/><path d="M-56 -50L-38 -88L-20 -50ZM20 -50L38 -88L56 -50Z" fill="#6a4fe0"/><path d="M-26 -48L0 -100L26 -48Z" fill="#ff8a3d"/><path d="M-11 0V-24A11 11 0 0 1 11 -24V0Z" fill="#5a3d2a"/><path d="M-40 -38H-28V-22H-40ZM28 -38H40V-22H28Z" fill="#ffe79a"/><path d="M0 -100V-114L14 -108L0 -103" fill="#ffd23f" stroke="#ffd23f" stroke-width="2"/>'],
+      hoa: ["d", "Luống hoa", 30, '<path d="M-28 0Q0 -12 28 0Z" fill="#8a5a2b"/><path d="M-18 -4V-22M0 -6V-28M18 -4V-22" stroke="#3f8a4c" stroke-width="4"/><circle cx="-18" cy="-24" r="8" fill="#ff7b9c"/><circle cx="0" cy="-31" r="9" fill="#ffd23f"/><circle cx="18" cy="-24" r="8" fill="#a78bfa"/><g fill="#fff"><circle cx="-18" cy="-24" r="3"/><circle cx="0" cy="-31" r="3"/><circle cx="18" cy="-24" r="3"/></g>'],
+      rao: ["d", "Hàng rào gỗ", 30, '<path d="M-30 -10H30M-30 -24H30" stroke="#c98a3c" stroke-width="6"/><path d="M-24 0V-30L-18 -38L-12 -30V0ZM-6 0V-30L0 -38L6 -30V0ZM12 0V-30L18 -38L24 -30V0Z" fill="#f0d9a8" stroke="#a06b2c" stroke-width="2"/>'],
+      ga: ["d", "Gà mẹ, gà con", 45, '<ellipse cx="-6" cy="-18" rx="18" ry="14" fill="#fff"/><circle cx="10" cy="-32" r="9" fill="#fff"/><path d="M6 -40L9 -47L13 -41L17 -45L17 -38Z" fill="#e0413c"/><path d="M18 -32L27 -29L18 -27Z" fill="#ff9f1c"/><circle cx="12" cy="-33" r="2" fill="#222"/><path d="M-10 -5V0M0 -5V0" stroke="#ff9f1c" stroke-width="3"/><circle cx="24" cy="-7" r="7" fill="#ffd23f"/><circle cx="26" cy="-9" r="1.5" fill="#222"/>'],
+      cho: ["d", "Chú chó giữ nhà", 60, '<ellipse cx="-4" cy="-14" rx="18" ry="12" fill="#c98a3c"/><circle cx="14" cy="-28" r="12" fill="#c98a3c"/><path d="M4 -36Q0 -24 6 -20ZM22 -38Q30 -28 24 -20Z" fill="#7a4a22"/><circle cx="10" cy="-30" r="2" fill="#222"/><circle cx="18" cy="-30" r="2" fill="#222"/><ellipse cx="14" cy="-24" rx="3" ry="2" fill="#222"/><path d="M-22 -18Q-32 -28 -26 -34" stroke="#c98a3c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-14 -4V0M8 -4V0" stroke="#7a4a22" stroke-width="5"/>'],
+      rom: ["d", "Cây rơm", 35, '<path d="M-26 0Q-28 -34 0 -48Q28 -34 26 0Z" fill="#e8b84a"/><path d="M-16 -4Q-16 -26 -4 -38M0 -4V-42M16 -4Q16 -26 4 -38" stroke="#b98a24" stroke-width="3" fill="none"/><path d="M0 -44V-58" stroke="#8a5a2b" stroke-width="4"/>'],
+      bu: ["d", "Bù nhìn", 50, '<path d="M0 0V-34M-24 -26H24" stroke="#8a5a2b" stroke-width="5"/><path d="M-14 -32H14L18 -8H-18Z" fill="#3f7fbf"/><circle cx="0" cy="-42" r="10" fill="#f0d9a8"/><path d="M-16 -48H16L0 -66Z" fill="#c98a3c"/><circle cx="-4" cy="-43" r="1.8" fill="#222"/><circle cx="4" cy="-43" r="1.8" fill="#222"/><path d="M-4 -37Q0 -34 4 -37" stroke="#222" stroke-width="2" fill="none"/>'],
+      xoai: ["d", "Cây xoài", 55, '<path d="M-5 0V-28H5V0Z" fill="#8a5a2b"/><circle cx="-14" cy="-36" r="15" fill="#3f8a4c"/><circle cx="14" cy="-36" r="15" fill="#3f8a4c"/><circle cx="0" cy="-48" r="17" fill="#4c9c58"/><g fill="#ffb52e"><ellipse cx="-12" cy="-32" rx="4" ry="6"/><ellipse cx="6" cy="-42" rx="4" ry="6"/><ellipse cx="17" cy="-32" rx="4" ry="6"/></g>'],
+      gieng: ["d", "Giếng nước", 70, '<path d="M-20 -24V-52M20 -24V-52" stroke="#8a5a2b" stroke-width="5"/><path d="M-30 -48L0 -68L30 -48Z" fill="#d9482f"/><path d="M-26 0V-22H26V0Z" fill="#a9b0bd"/><path d="M-26 -11H26M-10 -22V-11M8 -11V0" stroke="#7d8594" stroke-width="2.5"/><ellipse cx="0" cy="-23" rx="26" ry="6" fill="#4db3d6" stroke="#7d8594" stroke-width="3"/>'],
+      ao: ["d", "Ao cá", 80, '<ellipse cx="0" cy="-14" rx="32" ry="16" fill="#4db3d6" stroke="#c9a56a" stroke-width="5"/><path d="M-14 -14Q-4 -22 6 -14Q-4 -6 -14 -14ZM6 -14L14 -20V-8Z" fill="#ff8a3d"/><circle cx="-8" cy="-15" r="1.6" fill="#222"/><ellipse cx="17" cy="-22" rx="7" ry="4" fill="#3f8a4c"/>'],
+      bo: ["d", "Bò sữa", 95, '<ellipse cx="-6" cy="-22" rx="22" ry="14" fill="#fff"/><path d="M-18 -30Q-8 -34 -8 -22Q-18 -18 -18 -30ZM4 -16Q12 -22 14 -12Q8 -8 4 -16Z" fill="#333"/><path d="M-20 -10V0M-8 -10V0M4 -10V0M12 -12V0" stroke="#d8d8d8" stroke-width="5"/><ellipse cx="22" cy="-32" rx="10" ry="9" fill="#fff"/><ellipse cx="25" cy="-27" rx="8" ry="5" fill="#ffb3c1"/><circle cx="20" cy="-35" r="2" fill="#222"/><path d="M13 -40L10 -48M27 -40L31 -48" stroke="#c9a56a" stroke-width="4"/>'],
+      den: ["d", "Đèn lồng", 40, '<path d="M-16 0V-56H12" stroke="#8a5a2b" stroke-width="5" fill="none"/><path d="M10 -56V-46" stroke="#8a5a2b" stroke-width="3"/><ellipse cx="10" cy="-34" rx="13" ry="12" fill="#e0413c"/><path d="M10 -46V-22M2 -44Q-3 -34 2 -24M18 -44Q23 -34 18 -24" stroke="#ffd23f" stroke-width="2" fill="none"/><path d="M10 -22V-12" stroke="#ffd23f" stroke-width="3"/>'],
+      coi: ["d", "Cối xay gió", 130, '<path d="M-15 0L-9 -44H9L15 0Z" fill="#fff3dc" stroke="#c9a56a" stroke-width="2"/><path d="M-12 -42L0 -56L12 -42Z" fill="#d9482f"/><path d="M-5 0V-13H5V0Z" fill="#7a4a22"/><g fill="#8fc7d8" stroke="#2f5f86" stroke-width="2"><path d="M0 -44L-6 -70H6ZM0 -44L26 -50V-38ZM0 -44L6 -18H-6ZM0 -44L-26 -38V-50Z"/></g><circle cx="0" cy="-44" r="4" fill="#2f5f86"/>']
+    };
+    const CHO = [[212, 172], [282, 172], [352, 172], [212, 250], [282, 250], [352, 250], [44, 250], [118, 250]], DAT = [0, 1, 2, 3, 4, 5].map((i) => [20 + i % 3 * 124, 288 + Math.floor(i / 3) * 104]);
+    const hinh = (id, k = 1) => `<svg viewBox="-40 -${DO[id] && DO[id][0] == "n" ? 118 : 74} 80 80" aria-hidden="true">${DO[id][0] == "n" ? `<g transform="translate(0 -40) scale(.66)">${DO[id][3]}</g>` : DO[id][3]}</svg>`, hinhC = (c) => `<svg viewBox="-24 -38 48 44" aria-hidden="true">${qua[c]}</svg>`;
+    let T = null, G = null;
+    const homNay = () => {
+      const d = /* @__PURE__ */ new Date();
+      return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
+    }, cap = () => 1 + Math.floor(T.xp / 10), soDat = () => Math.min(6, 2 + cap()), mo = (c) => CAY[c].c <= cap();
+    const KHO = () => {
+      const o = {};
+      CG.LT.forEach((x, i) => {
+        if (typeof x[1] != "number") o["g" + i] = x;
+      });
+      OQ.CH.forEach((x, i) => o["c" + i] = x);
+      OQ.QUAN.forEach((x, i) => o["q" + i] = x);
+      return o;
+    };
+    let K = null;
+    function donMoi() {
+      const L = Object.keys(CAY).filter(mo), m = mix(L).slice(0, 1 + rnd(Math.min(2, L.length))), c = {};
+      let x = 0;
+      m.forEach((k) => {
+        c[k] = 1 + rnd(m.length > 1 ? 2 : 3);
+        x += c[k] * CAY[k].g;
+      });
+      return { c, x: Math.ceil(x * 1.4 / 5) * 5 };
+    }
+    const KN = "nong-trai-hinh-7:", NHO = {};
+    let gui2 = 0, dangGui2 = 0, may = "", lanMo = 0;
+    const doc = (k) => {
+      try {
+        return JSON.parse(localStorage.getItem(k));
+      } catch (e) {
+        return null;
+      }
+    }, so = (x, a, b, m) => {
+      x = Math.floor(+x);
+      return x >= a && x <= b ? x : m;
+    };
+    const moiT = () => {
+      T = { xu: 20, xp: 0, o: [null, null, null, null, null, null], kho: { ca: 0, bap: 0, dua: 0 }, co: ["n0"], nha: "n0", cho: Array(8).fill(null), don: [], ngay: "", nay: 0, qua: 0, hoi: [], sai: [], bai: 0, cham: 0, ngayHoa: "", thu: 0, dau: homNay(), t: 0 };
+      T.don = [donMoi(), donMoi(), donMoi()];
+      return T;
+    };
+    function sach(d) {
+      if (!d || typeof d != "object" || !Array.isArray(d.o) || !Array.isArray(d.co)) return null;
+      const ngay = (x) => /^\d{4}-\d{1,2}-\d{1,2}$/.test(x) ? x : "", ma = (a) => (Array.isArray(a) ? a : []).filter((k, i, b) => typeof k == "string" && K[k] && b.indexOf(k) == i);
+      const co = ["n0", ...d.co.filter((k, i, a) => k != "n0" && DO.hasOwnProperty(k) && a.indexOf(k) == i)], cho = Array(8).fill(null);
+      (Array.isArray(d.cho) ? d.cho : []).slice(0, 8).forEach((k, i) => {
+        if (co.includes(k) && DO[k][0] == "d" && !cho.includes(k)) cho[i] = k;
+      });
+      const o = [0, 1, 2, 3, 4, 5].map((i) => {
+        const x = d.o[i];
+        return x && CAY.hasOwnProperty(x.c) ? { c: x.c, s: so(x.s, 1, CAY[x.c].n, 1) } : null;
+      }), kho2 = {};
+      Object.keys(CAY).forEach((c) => kho2[c] = so((d.kho || {})[c], 0, 9999, 0));
+      const don = (Array.isArray(d.don) ? d.don : []).slice(0, 3).map((x) => {
+        const c = {};
+        Object.keys(CAY).forEach((k) => {
+          const n = so(((x || {}).c || {})[k], 1, 3, 0);
+          if (n) c[k] = n;
+        });
+        return Object.keys(c).length ? { c, x: so(x.x, 5, 500, 20) } : null;
+      }).filter(Boolean);
+      const t = { xu: so(d.xu, 0, 999999, 0), xp: so(d.xp, 0, 99999, 0), o, kho: kho2, co, nha: co.includes(d.nha) && DO[d.nha][0] == "n" ? d.nha : "n0", cho, don, ngay: ngay(d.ngay), nay: so(d.nay, 0, NGAY, 0), qua: so(d.qua, 0, QUA - 1, 0), hoi: ma(d.hoi), sai: ma(d.sai), bai: so(d.bai, 12, 16, 0), cham: so(d.cham, 0, 9999, d.xp > 0 ? 1 : 0), ngayHoa: ngay(d.ngayHoa), thu: so(d.thu, 0, 99999, 0), dau: ngay(d.dau) || homNay(), t: so(d.t, 0, 9e15, 0) };
+      const cu = T;
+      T = t;
+      while (t.don.length < 3) t.don.push(donMoi());
+      T = cu;
+      return t;
+    }
+    const hon = (a, b) => !b || !!a && (a.xp > b.xp || a.xp == b.xp && a.t > b.t);
+    function ghi() {
+      const k = KN + T.ma, d = JSON.stringify(T);
+      NHO[T.ma] = d;
+      let ok = true;
+      try {
+        localStorage.setItem(k, d);
+        localStorage.setItem(k + ":2", d);
+      } catch (e) {
+        ok = false;
+      }
+      return ok;
+    }
+    function luuT() {
+      T.t = Date.now();
+      T.may_ = ghi();
+      if (mayTrai) {
+        may = "cho";
+        clearTimeout(gui2);
+        gui2 = setTimeout(guiMay, 1500);
+      }
+      tt();
+    }
+    async function guiMay() {
+      if (!mayTrai || !T || dangGui2) return;
+      clearTimeout(gui2);
+      dangGui2 = 1;
+      const x = T, t = T.t;
+      let ok = false;
+      try {
+        ok = await mayTrai.gui(x.ma, JSON.stringify(x));
+      } catch (e) {
+      }
+      dangGui2 = 0;
+      if (x != T) return;
+      if (!ok) {
+        may = "loi";
+        gui2 = setTimeout(guiMay, 6e4);
+      } else if (T.t != t) {
+        gui2 = setTimeout(guiMay, 3e3);
+      } else may = "xong";
+      tt();
+    }
+    const tt = () => {
+      const e = $("nttt");
+      if (e) e.textContent = may == "xong" ? `✓ Nông trại của ${T.ma} đã lưu trên mạng. Em đổi máy vẫn thấy.` : T.may_ === false && may != "xong" ? "Máy này không cho lưu. Em đừng mở trang ở chế độ ẩn danh nhé." : may == "cho" ? `✓ Đã lưu trên máy này, đang gửi bản sao lên mạng…` : `✓ Nông trại của ${T.ma} đã lưu trên máy này.`;
+    };
+    function nap() {
+      K = K || KHO();
+      const ma = S.code, a = [KN + ma, KN + ma + ":2"].map((k) => sach(doc(k))).concat(sach(NHO[ma] ? JSON.parse(NHO[ma]) : null), sach(S.trai));
+      let b = null;
+      a.forEach((x) => {
+        if (x && hon(x, b)) b = x;
+      });
+      const moi = !b;
+      T = b || moiT();
+      T.ma = ma;
+      if (T.ngay != homNay()) {
+        T.ngay = homNay();
+        T.nay = 0;
+      }
+      T.may_ = ghi();
+      if (S.trai) {
+        delete S.trai;
+        save();
+      }
+      may = "";
+      try {
+        if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {
+        });
+      } catch (e) {
+      }
+      if (mayTrai) {
+        const n = ++lanMo;
+        mayTrai.lay(ma).then((o) => {
+          if (n != lanMo || !T || T.ma != ma) return;
+          const m = o && o.ok && o.d ? sach(doi(o.d)) : null;
+          if (m && hon(m, T)) {
+            T = m;
+            T.ma = ma;
+            if (T.ngay != homNay()) {
+              T.ngay = homNay();
+              T.nay = 0;
+            }
+            T.may_ = ghi();
+            may = "xong";
+            if (["chao", "trai", "ngam", "don", "shop"].includes(G.man)) {
+              G.man = G.man == "chao" ? "trai" : G.man;
+              ve();
+            }
+          } else if (o && o.ok) {
+            if (T.xp > 0 || T.t > 0) guiMay();
+          } else may = "";
+        }).catch(() => {
+        });
+      }
+      return moi;
+    }
+    const doi = (x) => {
+      try {
+        return typeof x == "string" ? JSON.parse(x) : x;
+      } catch (e) {
+        return null;
+      }
+    };
+    function lay(kho2) {
+      const hop = (k2) => (kho2 ? k2[0] == "q" : k2[0] != "q") && (!T.bai || K[k2][0] == T.bai), A = Object.keys(K).filter(hop), gan = T.hoi.slice(-4);
+      let L = T.sai.filter((k2) => K[k2] && hop(k2) && !gan.includes(k2));
+      const cu = L.length > 0 && T.hoi.length % 3 == 0;
+      if (!cu) L = A.filter((k2) => !T.hoi.includes(k2));
+      if (!L.length) L = A.filter((k2) => !gan.includes(k2));
+      if (!L.length) L = A;
+      if (!L.length) {
+        const b2 = T.bai;
+        T.bai = 0;
+        const r = lay(kho2);
+        T.bai = b2;
+        return r;
+      }
+      const k = L[rnd(L.length)], [b, q, o, g] = K[k];
+      T.hoi = T.hoi.filter((x) => x != k).concat(k);
+      if (T.hoi.length >= Object.keys(K).length) T.hoi = T.hoi.slice(-20);
+      return { k, b, kho: kho2, q: hat(q), g: hat(g), ds: typeof o == "number", o: typeof o == "number" ? [["Đúng", o], ["Sai", 1 - o]] : mix(o.map((x, j) => [hat(x), +!j])) };
+    }
+    const cau = (c, da) => c.q.replace("__", da ? `<u>${c.o.find((x) => x[1])[0]}</u>` : '<span aria-label="chỗ trống">………</span>') + (da && !c.ds && !c.q.includes("__") ? `<br>Đáp án: <u>${c.o.find((x) => x[1])[0]}</u>.` : "");
+    const cayVe = (o, moi) => {
+      const n = CAY[o.c].n, p = o.s / n, x = [-30, 0, 30];
+      if (p >= 1) return x.map((a) => `<g transform="translate(${a} 0)"><path d="M0 0V-20" stroke="#3f8a4c" stroke-width="4"/>${o.c == "dua" ? "" : `<path d="M0 -6Q-14 -10 -15 -22Q-3 -20 0 -6ZM0 -6Q14 -10 15 -22Q3 -20 0 -6Z" fill="#5aa64f"/>`}<g transform="translate(0 ${o.c == "dua" ? 2 : -12}) scale(${o.c == "dua" ? 0.72 : 0.85})">${qua[o.c]}</g></g>`).join("");
+      const h = o.s <= 1 ? 12 : o.s == 2 ? 22 : 30;
+      return x.map((a) => `<g transform="translate(${a} 0)"><path d="M0 0V-${h}" stroke="#3f8a4c" stroke-width="4"/><path d="M0 -${h - 4}Q-${h * 0.6} -${h} -${h * 0.7} -${h + 8}Q-2 -${h + 6} 0 -${h - 4}ZM0 -${h - 4}Q${h * 0.6} -${h} ${h * 0.7} -${h + 8}Q2 -${h + 6} 0 -${h - 4}Z" fill="#6cc15c"/></g>`).join("");
+    };
+    function canh() {
+      const gio = (/* @__PURE__ */ new Date()).getHours(), dem = gio < 5 || gio >= 19, chieu = gio >= 17 && gio < 19;
+      let h = `<path d="M0 0H400V566H0Z" fill="#8fd07a"/><path d="M0 0H400V112H0Z" fill="${dem ? "#1d2a5c" : chieu ? "#ffc48a" : "#bfe6f7"}"/>${dem ? '<circle cx="352" cy="36" r="17" fill="#fff3c4"/><g fill="#fff"><circle cx="40" cy="26" r="2"/><circle cx="96" cy="48" r="1.6"/><circle cx="130" cy="18" r="2"/><circle cx="226" cy="22" r="1.8"/><circle cx="286" cy="52" r="2"/><circle cx="318" cy="16" r="1.6"/></g>' : `<circle cx="352" cy="${chieu ? 62 : 36}" r="20" fill="${chieu ? "#ff8a3d" : "#ffd23f"}"/>`}<path class="ntmay" opacity="${dem ? 0.35 : 1}" d="M150 40a13 13 0 0 1 25-5a16 16 0 0 1 29 5a10 10 0 0 1 1 20H153a10 10 0 0 1-3-20Z" fill="#fff"/><path d="M0 112Q60 72 130 100T270 92T400 104V124H0Z" fill="#6bb06f"/><path d="M84 198Q92 250 170 268T330 276V284H70Q60 230 74 198Z" fill="#e6cf98"/>`;
+      h += `<g data-k="nha" role="button" tabindex="0" aria-label="${DO[T.nha][1]}, bấm để đổi nhà"><rect class="vien" x="14" y="66" width="140" height="136" rx="14" fill="#fff" fill-opacity="0"/><g transform="translate(84 198) scale(1.12)"${G.moi == "nha" ? "" : ""}><g class="${G.moi == "nha" ? "ntmoi" : ""}">${DO[T.nha][3]}</g></g></g>`;
+      CHO.forEach(([x, y], i) => {
+        const d = T.cho[i];
+        h += `<g data-k="c${i}" role="button" tabindex="0" aria-label="${d ? DO[d][1] : "Chỗ trống để đặt đồ trang trí"}"><rect class="vien" x="${x - 32}" y="${y - 66}" width="64" height="70" rx="12" fill="#fff" fill-opacity="0"/>${d ? `<g transform="translate(${x} ${y})"><g class="${G.moi == "c" + i ? "ntmoi" : ["ga", "cho", "bo"].includes(d) ? "ntvat" : ""}">${DO[d][3]}</g></g>` : `<ellipse cx="${x}" cy="${y - 8}" rx="22" ry="9" fill="#7cc067" stroke="#fff" stroke-width="2" stroke-dasharray="4 4" opacity=".75"/><path d="M${x - 6} ${y - 8}h12M${x} ${y - 14}v12" stroke="#fff" stroke-width="3" opacity=".9"/>`}</g>`;
+      });
+      DAT.forEach(([x, y], i) => {
+        const o = T.o[i], kh = i >= soDat(), chin = o && o.s >= CAY[o.c].n;
+        h += `<g${kh ? "" : ` data-k="o${i}" role="button" tabindex="0"`} aria-label="Ô đất ${i + 1}, ${kh ? "chưa mở" : !o ? "đang trống" : chin ? CAY[o.c].t + " đã chín" : CAY[o.c].t + " đang lớn"}"><rect class="vien" x="${x}" y="${y}" width="112" height="92" rx="14" fill="${kh ? "#7cb869" : "#8a5a2b"}" stroke="${chin ? "#ffd23f" : kh ? "#6ba859" : "#6b431d"}" stroke-width="${chin ? 6 : 4}"/>${kh ? `<text x="${x + 56}" y="${y + 44}" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Mở ở</text><text x="${x + 56}" y="${y + 66}" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">cấp ${i - 1}</text>` : `<path d="M${x + 12} ${y + 34}H${x + 100}M${x + 12} ${y + 58}H${x + 100}M${x + 12} ${y + 80}H${x + 100}" stroke="#74481d" stroke-width="5" stroke-linecap="round"/>${o ? `<g transform="translate(${x + 56} ${y + 66})"><g class="${G.moi == "o" + i ? "ntmoi" : ""}">${cayVe(o)}</g></g>${chin ? "" : [...Array(CAY[o.c].n)].map((_, k) => `<circle cx="${x + 56 + (k - (CAY[o.c].n - 1) / 2) * 16}" cy="${y + 81}" r="5.5" fill="${k < o.s ? "#ffd23f" : "#5a3714"}" stroke="#fff" stroke-width="1.5"/>`).join("")}` : `<text x="${x + 56}" y="${y + 54}" text-anchor="middle" font-size="19" font-weight="800" fill="#ffe9c2">Gieo hạt</text>`}`}</g>`;
+      });
+      const nh = Math.min(T.cham, 30), mau = ["#ff7b9c", "#ffd23f", "#a78bfa", "#ff8a3d", "#ffffff", "#e0413c"];
+      h += `<path d="M0 508H400M0 520H400" stroke="#c98a3c" stroke-width="5"/>${[...Array(14)].map((_, i) => `<path d="M${8 + i * 29} 528V504L${14 + i * 29} 496L${20 + i * 29} 504V528Z" fill="#f0d9a8" stroke="#a06b2c" stroke-width="1.5"/>`).join("")}`;
+      for (let i = 0; i < nh; i++) {
+        const x = 17 + i % 15 * 26, y = 544 + Math.floor(i / 15) * 17, v = T.cham > 30 && i < T.cham - 30;
+        h += `<path d="M${x} ${y + 7}V${y - 4}" stroke="#2f7d3f" stroke-width="3"/>${[0, 72, 144, 216, 288].map((g) => `<circle cx="${(x + 5 * Math.sin(g * Math.PI / 180)).toFixed(1)}" cy="${(y - 6 - 5 * Math.cos(g * Math.PI / 180)).toFixed(1)}" r="4" fill="${v ? "#ffb400" : mau[i % 6]}"/>`).join("")}<circle cx="${x}" cy="${y - 6}" r="3" fill="${v || i % 6 != 1 ? "#fff6c9" : "#c98a00"}"/>`;
+      }
+      if (dem) h += '<path d="M0 112H400V566H0Z" fill="#0b1d4a" opacity=".3" pointer-events="none"/>';
+      return `<div class="ntc"><svg viewBox="0 0 400 566" role="group" aria-label="Nông trại của em">${h}</svg></div>`;
+    }
+    const het = () => T.nay >= NGAY, dau = () => `<div class="ntd"><span id="nth" tabindex="-1">Cấp <b>${cap()}</b></span><span><b>${T.xu}</b> xu</span><span>Hôm nay <b>${T.nay}</b>/${NGAY} câu</span></div><div class="ntq" role="img" aria-label="Quà: ${T.qua} trên ${QUA} câu đúng"><i style="width:${T.qua / QUA * 100}%"></i></div><p class="ntn">Còn ${QUA - T.qua} câu đúng nữa là được chọn quà</p>`;
+    const ve_ = (t) => `<button data-k="ve">${t || "Về nông trại"}</button>`, noi = (t, ok) => t ? `<div class="mmnote${ok ? " ok" : ""}" role="status"><p>${t}</p></div>` : "", cuon = () => scrollBy(0, $("nt").getBoundingClientRect().top - 8);
+    const chuaCo = () => Object.keys(DO).filter((k) => !T.co.includes(k));
+    function ve() {
+      let h = "";
+      const m = G.man;
+      if (m == "chao") h = `<h3>Chào mừng em!</h3><p>Em có ba ô đất và một ngôi nhà tranh. Mỗi câu trả lời đúng giúp cây lớn thêm một đoạn.</p><ul><li>Gieo hạt, tưới cây, rồi thu hoạch.</li><li>Giao đơn hàng để có xu.</li><li>Dùng xu mua nhà mới và đồ trang trí. Cứ ${QUA} câu đúng, em còn được chọn một món quà.</li></ul><p>Mỗi ngày em trả lời tối đa ${NGAY} câu. Nông trại được lưu theo mã số của em, thoát ra rồi vào lại vẫn còn nguyên.</p>${ve_("Vào nông trại")}`;
+      if (m == "trai") h = dau() + noi(G.tin, G.ok) + canh() + `<p class="ntn">Kho: ${Object.keys(CAY).filter(mo).map((c) => `${CAY[c].t} <b>${T.kho[c]}</b>`).join(" · ")}</p><div class="ntb"><button data-k="don">Đơn hàng</button><button data-k="shop">Cửa hàng</button><button data-k="ngam">Ngắm nông trại</button></div><p class="ntn" id="nttt" role="status"></p><p class="ntn"><label>Ôn kiến thức: <select class="nts" id="ntbai">${[[0, "cả chương"], ...[12, 13, 14, 15, 16].map((b) => [b, "Bài " + b])].map((x) => `<option value="${x[0]}"${T.bai == x[0] ? " selected" : ""}>${x[1]}</option>`).join("")}</select></label></p><button class="am" data-k="am">${KC.am() ? "Tắt âm thanh" : "Bật âm thanh"}</button>`;
+      if (m == "ngam") {
+        const d = T.dau.split("-");
+        h = `<h3>Nông trại của ${T.ma}</h3>${canh()}<ul><li>Bắt đầu từ ngày ${d[2]}/${d[1]}/${d[0]}, đã chăm <b>${T.cham}</b> ngày.</li><li>Trả lời đúng <b>${T.xp}</b> câu, thu hoạch <b>${T.thu}</b> giỏ.</li><li>Có <b>${T.co.length}</b>/${Object.keys(DO).length} món nhà và đồ trang trí.</li></ul><p>Mỗi ngày em chăm nông trại, một bông hoa nở bên hàng rào.</p>${ve_("Chăm nông trại tiếp")}`;
+      }
+      if (m == "nghi") h = dau() + `<h3>Hôm nay nghỉ nhé!</h3><p>Em đã trả lời đủ ${NGAY} câu. Cây cối vẫn ở nguyên đó, ngày mai em chăm tiếp.</p><p>Bây giờ em có thể vào mục Làm bài, hoặc nghỉ ngơi một chút.</p>${ve_()}`;
+      if (m == "hat") h = dau() + `<h3>Em gieo hạt gì?</h3><div class="nto">${Object.keys(CAY).map((c) => `<button data-k="h${c}"${mo(c) ? "" : " disabled"}>${hinhC(c)}${CAY[c].t}<small>${mo(c) ? `${CAY[c].n} câu đúng<br>bán ${CAY[c].g} xu` : `Mở ở cấp ${CAY[c].c}`}</small></button>`).join("")}</div>${ve_("Để sau")}`;
+      if (m == "hoi" || m == "tl") {
+        const c = G.c, tl = m == "tl", L = G.lam;
+        h = dau() + `<div class="nth"><p>${tl ? "" : `<small>${L.k == "mua" ? `Câu hỏi khó để mua ${DO[L.id][1]}` : L.k == "gieo" ? `Gieo ${CAY[L.c].t.toLowerCase()}` : `Tưới ${CAY[T.o[L.i].c].t.toLowerCase()}`}</small><br>${c.ds ? "Câu sau đúng hay sai?" : c.q.includes("__") ? "Em điền vào chỗ trống:" : "Em chọn câu trả lời đúng:"}`}</p><p><b>${cau(c, tl)}</b></p></div>` + (tl ? `<div class="mmnote${G.dg ? " ok" : ""}" role="status"><p><b>${G.dg ? G.xong : L.k == "mua" ? "Chưa đúng, em chưa mua được." : "Chưa đúng, cây chưa lớn thêm."}</b> ${c.ds ? `Câu này ${c.o[0][1] ? "đúng" : "sai"}. ` : ""}${c.g}</p>${G.quaMoi ? '<button data-k="qua">Chọn quà</button>' : (G.tiep ? `<button data-k="nua">${G.dg ? "Tưới tiếp" : "Thử câu khác"}</button>` : "") + ve_()}</div>` : `<div class="ntt">${c.o.map((x, i) => `<button data-k="t${i}">${x[0]}</button>`).join("")}</div>`);
+      }
+      if (m == "qua") h = `<h3>Em được chọn một món quà!</h3><p>Em đã trả lời đúng ${QUA} câu.</p><div class="nto">${G.ds.map((k) => k == "xu" ? `<button data-k="qxu"><svg viewBox="-40 -74 80 80" aria-hidden="true"><circle cx="0" cy="-34" r="26" fill="#ffd23f" stroke="#c98a00" stroke-width="5"/><path d="M0 -52L16 -24H-16Z" fill="#c98a00"/></svg>40 xu</button>` : `<button data-k="q${k}">${hinh(k)}${DO[k][1]}</button>`).join("")}</div>`;
+      if (m == "don") h = dau() + `<h3>Đơn hàng</h3>${noi(G.tin, G.ok)}${T.don.map((d, i) => {
+        const du = Object.keys(d.c).every((c) => T.kho[c] >= d.c[c]);
+        return `<div class="nte"><p>${Object.keys(d.c).map((c) => `${hinhC(c)} ${CAY[c].t} ${T.kho[c]}/${d.c[c]}`).join(" &nbsp; ")}</p><button data-k="d${i}"${du ? "" : " disabled"}>${du ? `Giao hàng, nhận ${d.x} xu` : `Chưa đủ hàng (${d.x} xu)`}</button></div>`;
+      }).join("")}${ve_()}`;
+      if (m == "shop") {
+        const N = G.loai == "n";
+        h = dau() + `<h3>Cửa hàng</h3>${noi(G.tin, G.ok)}<div class="ntb"><button data-k="ln"${N ? " disabled" : ""}>Nhà</button><button data-k="ld"${N ? "" : " disabled"}>Đồ trang trí</button></div><p class="ntn">Chọn món em thích, rồi trả lời đúng một câu hỏi khó để mua.</p><div class="nto">${Object.keys(DO).filter((k) => DO[k][0] == G.loai).map((k) => {
+          const co = T.co.includes(k), o = N ? T.nha == k : T.cho.includes(k);
+          return `<button data-k="m${k}" class="${co ? "co" : ""}"${co ? o ? " disabled" : "" : T.xu < DO[k][2] ? " disabled" : ""}>${hinh(k)}${DO[k][1]}<small>${co ? o ? N ? "Đang ở" : "Đang bày" : N ? "Chuyển vào ở" : "Bày ra" : DO[k][2] + " xu"}</small></button>`;
+        }).join("")}</div>${ve_()}`;
+      }
+      if (m == "dat") h = `<h3>Em đặt ${DO[G.id][1].toLowerCase()} ở đâu?</h3><p>Bấm vào một chỗ có dấu cộng, hoặc bấm vào món đồ cũ để đổi chỗ.</p>${canh()}${ve_("Để sau")}`;
+      if (m == "bay") {
+        const L = T.co.filter((k) => DO[k][0] == "d" && !T.cho.includes(k)), d = T.cho[G.i];
+        h = `<h3>${d ? DO[d][1] : "Chỗ trống"}</h3><p>${L.length ? "Em chọn món muốn đặt ở đây:" : d ? "Em có thể cất món này đi." : "Em chưa có món nào để bày. Em vào Cửa hàng hoặc trả lời đúng để nhận quà nhé."}</p><div class="nto">${L.map((k) => `<button data-k="b${k}">${hinh(k)}${DO[k][1]}</button>`).join("")}</div>${d ? '<button data-k="cat">Cất đi</button>' : ""}${L.length || d ? "" : '<button data-k="shop">Vào Cửa hàng</button>'}${ve_()}`;
+      }
+      $("ntb").innerHTML = h;
+      G.moi = "";
+      tt();
+      const e = $("ntbai");
+      if (e) e.addEventListener("change", () => {
+        T.bai = +e.value;
+        luuT();
+      });
+    }
+    const man = (m, o = {}) => {
+      Object.assign(G, { tin: "", ok: 0 }, o);
+      G.man = m;
+      ve();
+      cuon();
+    };
+    function hoi(L) {
+      if (het()) {
+        man("nghi");
+        return;
+      }
+      G.lam = L;
+      G.c = lay(L.k == "mua");
+      luuT();
+      man("hoi");
+    }
+    function traLoi(i) {
+      const c = G.c, L = G.lam;
+      if (!c.o[i]) return;
+      G.dg = c.o[i][1];
+      T.nay++;
+      G.quaMoi = 0;
+      G.tiep = 0;
+      KC.keu(!!G.dg);
+      T.sai = T.sai.filter((k) => k != c.k);
+      if (!G.dg) {
+        T.sai.push(c.k);
+        G.tiep = !het();
+      } else {
+        const c0 = cap();
+        T.xp++;
+        if (T.ngayHoa != homNay()) {
+          T.ngayHoa = homNay();
+          T.cham++;
+          G.hoaMoi = 1;
+        }
+        T.qua++;
+        if (T.qua >= QUA) {
+          T.qua = 0;
+          G.quaMoi = 1;
+        }
+        if (L.k == "gieo") {
+          T.o[L.i] = { c: L.c, s: 1 };
+          G.moi = "";
+          G.sau = "o" + L.i;
+          G.xong = "Đúng rồi, hạt đã nảy mầm!";
+          G.lam = { k: "tuoi", i: L.i };
+          G.tiep = !het();
+        } else if (L.k == "tuoi") {
+          const o = T.o[L.i];
+          o.s++;
+          const x = o.s >= CAY[o.c].n;
+          G.sau = "o" + L.i;
+          G.xong = x ? `Đúng rồi, ${CAY[o.c].t.toLowerCase()} đã chín!` : "Đúng rồi, cây lớn thêm một đoạn!";
+          G.tiep = !x && !het();
+        } else {
+          T.xu -= DO[L.id][2];
+          T.co.push(L.id);
+          G.xong = `Đúng rồi, ${DO[L.id][1].toLowerCase()} là của em!`;
+          G.nhan = L.id;
+        }
+        if (cap() > c0) G.xong += ` Nông trại lên cấp ${cap()}.`;
+        if (G.hoaMoi) {
+          G.xong += ` Hôm nay em đã chăm nông trại nên có thêm một bông hoa bên hàng rào.`;
+          G.hoaMoi = 0;
+        }
+      }
+      luuT();
+      G.man = "tl";
+      ve();
+      cuon();
+    }
+    const nhan = (id) => {
+      if (DO[id][0] == "n") {
+        T.nha = id;
+        luuT();
+        man("trai", { tin: `<b>${DO[id][1]}</b> đã dựng xong. Em chuyển vào ở nhé!`, ok: 1, moi: "nha" });
+      } else man("dat", { id });
+    };
+    function bam(k) {
+      const m = G.man, d = k.slice(1), i = +d;
+      if (k == "am") {
+        KC.doiAm();
+        ve();
+        return;
+      }
+      if (k == "ve") {
+        const id = G.nhan;
+        G.nhan = "";
+        if (m == "tl" && id) {
+          nhan(id);
+          return;
+        }
+        man("trai", { moi: m == "tl" && G.dg ? G.sau : "" });
+        return;
+      }
+      if (k == "don" || k == "shop" || k == "ngam") {
+        man(k, { loai: G.loai || "n" });
+        return;
+      }
+      if (m == "tl" && k == "nua" && G.tiep) {
+        hoi(G.lam);
+        return;
+      }
+      if (m == "tl" && k == "qua" && G.quaMoi) {
+        const L = mix(chuaCo().filter((x) => DO[x][2] <= 170)).slice(0, 3);
+        while (L.length < 3 && !L.includes("xu")) L.push("xu");
+        man("qua", { ds: L });
+        return;
+      }
+      if (m == "qua" && k[0] == "q" && G.ds.includes(d)) {
+        G.quaMoi = 0;
+        const cu = G.nhan;
+        G.nhan = "";
+        if (d == "xu") T.xu += 40;
+        else T.co.push(d);
+        luuT();
+        KC.keu(true);
+        if (cu && d != "xu" && DO[cu][0] == "n") {
+          T.nha = cu;
+          luuT();
+        }
+        if (d == "xu") {
+          if (cu) nhan(cu);
+          else man("trai", { tin: "Em nhận được 40 xu.", ok: 1 });
+        } else nhan(d);
+        return;
+      }
+      if (m == "ngam") {
+        if (k[0] == "o" || k[0] == "c" || k == "nha") {
+          man("trai");
+          if (k != "nha") bam(k);
+        }
+        return;
+      }
+      if (m == "trai" && k == "nha") {
+        man("shop", { loai: "n" });
+        return;
+      }
+      if (m == "trai" && k[0] == "o" && i < soDat()) {
+        const o = T.o[i];
+        if (!o) {
+          if (het()) man("nghi");
+          else man("hat", { i });
+        } else if (o.s >= CAY[o.c].n) {
+          T.kho[o.c]++;
+          T.thu++;
+          T.o[i] = null;
+          KC.keu(true);
+          luuT();
+          man("trai", { tin: `Em thu hoạch được 1 giỏ ${CAY[o.c].t.toLowerCase()}. Em xem có đơn hàng nào cần không nhé.`, ok: 1 });
+        } else hoi({ k: "tuoi", i });
+        return;
+      }
+      if (m == "trai" && k[0] == "c" && i < 8) {
+        man("bay", { i });
+        return;
+      }
+      if (m == "hat" && k[0] == "h" && CAY[d] && mo(d)) {
+        hoi({ k: "gieo", i: G.i, c: d });
+        return;
+      }
+      if (m == "hoi" && k[0] == "t") {
+        traLoi(i);
+        return;
+      }
+      if (m == "don" && k[0] == "d" && T.don[i]) {
+        const D = T.don[i];
+        if (!Object.keys(D.c).every((c) => T.kho[c] >= D.c[c])) return;
+        Object.keys(D.c).forEach((c) => T.kho[c] -= D.c[c]);
+        T.xu += D.x;
+        T.don[i] = donMoi();
+        KC.keu(true);
+        luuT();
+        man("don", { tin: `<b>Giao hàng xong!</b> Em nhận ${D.x} xu.`, ok: 1 });
+        return;
+      }
+      if (m == "shop" && (k == "ln" || k == "ld")) {
+        man("shop", { loai: d });
+        return;
+      }
+      if (m == "shop" && k[0] == "m" && DO[d]) {
+        if (T.co.includes(d)) nhan(d);
+        else if (T.xu >= DO[d][2]) hoi({ k: "mua", id: d });
+        return;
+      }
+      if (m == "dat" && k[0] == "c" && i < 8) {
+        T.cho = T.cho.map((x) => x == G.id ? null : x);
+        T.cho[i] = G.id;
+        luuT();
+        man("trai", { tin: `Em đã đặt ${DO[G.id][1].toLowerCase()}. Đẹp quá!`, ok: 1, moi: "c" + i });
+        return;
+      }
+      if (m == "bay" && k[0] == "b" && T.co.includes(d)) {
+        T.cho[G.i] = d;
+        luuT();
+        man("trai", { moi: "c" + G.i });
+        return;
+      }
+      if (m == "bay" && k == "cat") {
+        T.cho[G.i] = null;
+        luuT();
+        man("trai");
+      }
+    }
+    $("ntb").addEventListener("click", (e) => {
+      const t = e.target.closest("[data-k]");
+      if (t && !t.disabled) bam(t.dataset.k);
+    });
+    $("ntb").addEventListener("keydown", (e) => {
+      const t = e.target.closest("g[data-k]");
+      if (t && (e.key == "Enter" || e.key == " ")) {
+        e.preventDefault();
+        bam(t.dataset.k);
+      }
+    });
+    addEventListener("pagehide", () => {
+      if (may == "cho") guiMay();
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden && may == "cho") guiMay();
+    });
+    return { mo() {
+      G = { man: "chao", tin: "", loai: "n" };
+      if (!nap()) G.man = "trai";
+      ve();
+    } };
+  })();
   const GV_X = "the-hinh-7-xem";
   let gvX = kho(() => sessionStorage.getItem(GV_X)) || kho(() => localStorage.getItem(GV_X)), tuGui = [], taiT = 0, taiN = 0;
   if (!gvX) gvMo = false;
@@ -3622,6 +5168,21 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     } else if (v == "rong-ran") {
       v = "rr";
       if (inn) RR.mo();
+    } else if (v == "tha-dieu") {
+      v = "td";
+      if (inn) TD.mo();
+    } else if (v == "nem-con") {
+      v = "nc";
+      if (inn) NC.mo();
+    } else if (v == "o-an-quan") {
+      v = "oq";
+      if (inn) OQ.mo();
+    } else if (v == "tham-tu") {
+      v = "tt";
+      if (inn) TT_.mo();
+    } else if (v == "nong-trai") {
+      v = "nt";
+      if (inn) NT.mo();
     } else if (!["on-theo-bai", "ket-qua", "giao-vien", "kho-tro-choi"].includes(v)) v = "on-theo-bai";
     const g = !inn && v != "giao-vien";
     if (g) v = "vao";
@@ -3632,7 +5193,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
     $("who").hidden = !inn;
     $("me").textContent = S.code;
     demSao();
-    const tab = v == "tc" || v == "mm" || v == "bc" || v == "sg" || v == "cg" || v == "lc" || v == "rr" ? "kho-tro-choi" : v == "kho-tro-choi" ? v : v == "khoa" ? "giao-vien" : v == "ket-qua" || v == "giao-vien" ? v : "lam-bai";
+    const tab = v == "tc" || v == "mm" || v == "bc" || v == "sg" || v == "cg" || v == "lc" || v == "rr" || v == "td" || v == "nc" || v == "oq" || v == "tt" ? "kho-tro-choi" : v == "kho-tro-choi" ? v : v == "nt" ? "nong-trai" : v == "khoa" ? "giao-vien" : v == "ket-qua" || v == "giao-vien" ? v : "lam-bai";
     document.querySelectorAll("nav a").forEach((a) => a.hash == "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     document.querySelectorAll("video").forEach((x) => x.pause());
     if (v == "on-theo-bai") lessons();
@@ -3661,7 +5222,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
   document.addEventListener("click", (e) => {
     var _a2, _b2, _c, _d;
     const t = e.target.closest("button");
-    if (!t || t.closest("#v-tc,#v-mm,#v-bc,#v-sg,#v-cg,#v-lc,#v-rr")) return;
+    if (!t || t.closest("#v-tc,#v-mm,#v-bc,#v-sg,#v-cg,#v-lc,#v-rr,#v-td,#v-nc,#v-oq,#v-tt,#v-nt")) return;
     if (t.closest("#v-lt")) {
       ltClick(t);
       return;
@@ -3769,10 +5330,13 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
       }
       sure = 0;
       t.textContent = "Xóa để làm lại";
-      const c = S.code, p = S.paste;
+      const c = S.code, p = S.paste, cu = S;
       S = fresh();
       S.code = c;
       S.paste = p;
+      ["keoco", "matma", "baccau", "sangoc", "coganh", "loco", "rongran", "thadieu", "nemcon", "oanquan", "thamtu", "may"].forEach((k) => {
+        if (cu[k]) S[k] = cu[k];
+      });
       save();
       result();
       return;
