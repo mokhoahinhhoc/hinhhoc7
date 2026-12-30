@@ -390,7 +390,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 @keyframes ntmay{from{transform:translateX(-30px)}to{transform:translateX(60px)}}.ntmay{animation:ntmay 24s ease-in-out infinite alternate}@keyframes ntvat{0%,86%,100%{transform:none}90%,96%{transform:translateY(-5px)}93%{transform:translateY(0)}}.ntvat{animation:ntvat 5s infinite}@media(prefers-reduced-motion:reduce){.ntmoi,.ntmay,.ntvat{animation:none}}
 .nto{margin:10px -4px 0;font-size:0}.dg .nto button,.dg .nto .mon{display:inline-block;vertical-align:top;width:calc(33.33% - 8px);margin:4px;box-sizing:border-box;background:#fffdf6;color:#1c1a12;font-size:16px;line-height:1.25;padding:8px 4px;border-radius:14px;min-height:0;font-weight:700;text-align:center}
 .nto svg{display:block;width:72px;height:72px;margin:0 auto 4px}.nhat{font-weight:600;font-size:19px;margin:0 0 14px;color:var(--g)}.nto small{display:block;font-size:14px;font-weight:600;color:#4d4634}.dg .nto button.co{background:#dff3e7}.dg .nto button:disabled{opacity:.55}.dg .nto button.chon{background:#ffd23f}
-.dg .nth{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:10px 14px;margin:10px 0}.nth u{text-decoration-color:#d63a33;text-underline-offset:4px}
+.nthv{display:block;width:100%;height:auto;margin:6px auto}.dg .nth{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:10px 14px;margin:10px 0}.nth u{text-decoration-color:#d63a33;text-underline-offset:4px}
 .dg .ntt button{display:block;width:100%;margin:8px 0 0;background:#fff;font-size:18px;line-height:1.35;text-align:left;padding:10px 14px}
 .dg .ntb button{font-size:17px;padding:6px 14px;min-height:46px}.dg .nte{background:#fffdf6;color:#1c1a12;border-radius:14px;padding:8px 12px;margin:8px 0;font-size:17px}.nte svg{width:34px;height:34px;vertical-align:middle}
 .dg .nte button:disabled{opacity:.5}#nt .mmnote{margin-bottom:10px}.dg select.nts{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:0;padding:4px 10px;background:#fffdf6;color:#1c1a12}
@@ -4579,7 +4579,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
   })();
   const mayTrai = { lay: (ma) => goi({ v: "lay", ma }), gui: async (ma, d) => (await goi({ v: "trai", ma, d }, { keepalive: true })).ok === true };
   const NT = (() => {
-    const NGAY = 25, QUA = 5, rnd = (n) => Math.floor(Math.random() * n), mix = (a) => {
+    const NGAY = 10, QUA = 5, rnd = (n) => Math.floor(Math.random() * n), mix = (a) => {
       a = [...a];
       for (let i = a.length - 1; i > 0; i--) {
         const j = rnd(i + 1);
@@ -4616,6 +4616,160 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
       const d = /* @__PURE__ */ new Date();
       return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
     }, cap = () => 1 + Math.floor(T.xp / 10), soDat = () => Math.min(6, 2 + cap()), mo = (c) => CAY[c].c <= cap();
+    const NX = [
+      [12, "Tam giác ABC có {A} = 45°, {B} = 75°. Số đo góc C bằng __.", ["60°", "50°", "70°"], "{C} = 180° − 45° − 75° = 60°."],
+      [12, "Tam giác có hai góc bằng 35° và 55° là tam giác __.", ["vuông", "nhọn", "tù"], "Góc còn lại bằng 180° − 35° − 55° = 90°."],
+      [12, "Tam giác có hai góc bằng 25° và 40° là tam giác __.", ["tù", "nhọn", "vuông"], "Góc còn lại bằng 180° − 25° − 40° = 115°, là góc tù."],
+      [12, "Một tam giác có thể có ba góc đều nhỏ hơn 60°.", 0, "Khi đó tổng số đo ba góc nhỏ hơn 180°, không thể xảy ra."],
+      [12, "Mỗi tam giác có ít nhất hai góc nhọn.", 1, "Nếu chỉ có nhiều nhất một góc nhọn thì hai góc còn lại đã có tổng từ 180° trở lên, không thể xảy ra."],
+      [12, "Tam giác vuông có thể có một góc tù.", 0, "Góc vuông và góc tù có tổng lớn hơn 180°."],
+      [12, "Bộ ba số đo nào là số đo ba góc của một tam giác vuông?", ["90°, 37°, 53°", "90°, 47°, 53°", "90°, 35°, 45°"], "Hai góc nhọn phải phụ nhau: 37° + 53° = 90°."],
+      [12, "Tam giác ABC vuông tại A có {C} = 41°. Số đo góc B bằng __.", ["49°", "59°", "51°"], "Hai góc nhọn phụ nhau nên {B} = 90° − 41° = 49°."],
+      [12, "Tam giác có hai góc bằng 30° và 40° là tam giác nhọn.", 0, "Góc còn lại bằng 180° − 30° − 40° = 110° nên đây là tam giác tù."],
+      [12, "Tam giác MNP có {M} = 100°, {N} = {P}. Số đo góc N bằng __.", ["40°", "80°", "50°"], "{N} = {P} = (180° − 100°) : 2 = 40°."],
+      [12, "Tam giác DEF có {D} = {E} = 65°. Số đo góc F bằng __.", ["50°", "65°", "115°"], "{F} = 180° − 65° − 65° = 50°."],
+      [12, "Tam giác có góc lớn nhất bằng 89° là tam giác __.", ["nhọn", "vuông", "tù"], "Góc lớn nhất là góc nhọn nên cả ba góc đều nhọn."],
+      [12, "Tam giác có hai góc có tổng bằng 90° là tam giác vuông.", 1, "Góc còn lại bằng 180° − 90° = 90°."],
+      [12, "Hai tam giác có hai cặp góc bằng nhau thì cặp góc còn lại cũng bằng nhau.", 1, "Góc còn lại của mỗi tam giác bằng 180° trừ đi tổng hai góc kia."],
+      [12, "Cái thang dựa vào bức tường thẳng đứng, chân thang tạo với mặt đất nằm ngang góc 70°. Góc giữa thang và tường bằng __.", ["20°", "70°", "110°"], "Thang, tường và mặt đất tạo thành tam giác vuông nên góc cần tìm bằng 90° − 70° = 20°."],
+      [12, "Tam giác ABC có {A} = 120°, {B} = 25°. Số đo góc C bằng __.", ["35°", "45°", "60°"], "{C} = 180° − 120° − 25° = 35°."],
+      [12, "Số đo góc C trong hình bằng __.", ["70°", "60°", "80°"], "{C} = 180° − 62° − 48° = 70°.", [{ d: "ABC", g: [62, 48], n: ["62°", "48°", "?"] }]],
+      [12, "Số đo góc C trong hình bằng __.", ["57°", "47°", "67°"], "Tam giác ABC vuông tại A nên {C} = 90° − 33° = 57°.", [{ d: "ABC", g: [90, 33], v: 0, n: ["", "33°", "?"] }]],
+      [13, "Cho △ABC = △DEF. Cạnh tương ứng với cạnh AB là __.", ["DE", "EF", "DF"], "A tương ứng với D, B tương ứng với E nên AB tương ứng với DE."],
+      [13, "Cho △ABC = △DEF. Góc tương ứng với góc C là __.", ["góc F", "góc D", "góc E"], "C và F cùng là chữ thứ ba trong cách viết."],
+      [13, "Cho △PQR = △XYZ, PQ = 7 cm. Cạnh nào của tam giác XYZ chắc chắn dài 7 cm?", ["XY", "YZ", "XZ"], "P tương ứng với X, Q tương ứng với Y nên XY = PQ = 7 cm."],
+      [13, "Cho △ABC = △MNP, {B} = 65°. Góc nào của tam giác MNP chắc chắn bằng 65°?", ["góc N", "góc M", "góc P"], "B tương ứng với N nên {N} = {B} = 65°."],
+      [13, "Nếu △ABC = △DEF thì BC = EF.", 1, "B tương ứng với E, C tương ứng với F nên BC = EF."],
+      [13, "Nếu △MNP = △HIK thì MP = HI.", 0, "M tương ứng với H, P tương ứng với K nên MP = HK."],
+      [13, "Cho △ABC = △DEF, AB = 3 cm, BC = 4 cm, DF = 6 cm. Chu vi tam giác ABC bằng __.", ["13 cm", "7 cm", "10 cm"], "AC = DF = 6 cm nên chu vi bằng 3 + 4 + 6 = 13 (cm)."],
+      [13, "Cho △ABC = △DEF, {A} = 80°, {B} = 60°. Số đo góc F bằng __.", ["40°", "60°", "80°"], "{F} = {C} = 180° − 80° − 60° = 40°."],
+      [13, "Biết MN = XY, NP = YZ, PM = ZX. Cách viết nào đúng?", ["△MNP = △XYZ", "△MNP = △YXZ", "△MNP = △ZYX"], "M tương ứng với X, N tương ứng với Y, P tương ứng với Z."],
+      [13, "Muốn kết luận hai tam giác bằng nhau theo trường hợp c.c.c, cần __ cặp cạnh bằng nhau.", ["ba", "hai", "một"], "c.c.c là cạnh – cạnh – cạnh, cần đủ ba cặp cạnh bằng nhau."],
+      [13, "Hai tam giác bằng nhau thì có diện tích bằng nhau.", 1, "Hai tam giác bằng nhau có thể chồng khít lên nhau nên có diện tích bằng nhau."],
+      [13, "Hai tam giác chỉ cần có hai cặp cạnh bằng nhau là bằng nhau theo trường hợp c.c.c.", 0, "Trường hợp c.c.c cần đủ ba cặp cạnh bằng nhau."],
+      [13, "Nếu △ABC = △DEF thì cũng viết được △BAC = △EDF.", 1, "Các đỉnh tương ứng vẫn đứng đúng vị trí: B với E, A với D, C với F."],
+      [13, "Nếu △ABC = △DEF và △DEF = △GHK thì △ABC = △GHK.", 1, "Hai tam giác cùng bằng tam giác DEF thì bằng nhau."],
+      [13, "Hai tam giác ABC và ABD có AC = AD, BC = BD. Cạnh chung của hai tam giác là __.", ["AB", "CD", "BC"], "Hai tam giác ABC và ABD cùng có cạnh AB. Do đó △ABC = △ABD (c.c.c)."],
+      [13, "Cho △ABC = △DEF, {A} + {B} = 130°. Số đo góc F bằng __.", ["50°", "130°", "65°"], "{F} = {C} = 180° − 130° = 50°."],
+      [13, "Theo các kí hiệu trong hình, hai tam giác bằng nhau theo trường hợp __.", ["c.c.c", "c.g.c", "g.c.g"], "Hình cho ba cặp cạnh bằng nhau.", [{ d: "ABC", g: [70, 48], c: [1, 2, 3] }, { d: "DEF", g: [70, 48], c: [1, 2, 3] }]],
+      [13, "Theo các kí hiệu trong hình, đỉnh tương ứng với đỉnh A là __.", ["đỉnh E", "đỉnh D", "đỉnh F"], "AB = ED, AC = EF, BC = DF nên △ABC = △EDF. Đỉnh A tương ứng với đỉnh E.", [{ d: "ABC", g: [70, 48], c: [1, 2, 3] }, { d: "EDF", g: [70, 48], c: [1, 2, 3], l: 1 }]],
+      [14, "Trong tam giác ABC, góc xen giữa hai cạnh AB và BC là __.", ["góc B", "góc A", "góc C"], "Hai cạnh AB và BC có chung đầu mút B."],
+      [14, "Trong tam giác DEF, góc E và góc F cùng kề với cạnh __.", ["EF", "DE", "DF"], "Hai góc kề với cạnh EF có đỉnh là E và F."],
+      [14, "Nếu AB = MN, AC = MP, {A} = {M} thì △ABC = △MNP (c.g.c).", 1, "Góc A xen giữa hai cạnh AB và AC, góc M xen giữa hai cạnh MN và MP."],
+      [14, "Nếu AB = MN, AC = MP, {B} = {N} thì △ABC = △MNP (c.g.c).", 0, "Góc B không xen giữa hai cạnh AB và AC."],
+      [14, "Biết MN = HK, NP = KI, {N} = {K}. Cách viết nào đúng?", ["△MNP = △HKI", "△MNP = △HIK", "△MNP = △KHI"], "N tương ứng với K, M tương ứng với H, P tương ứng với I."],
+      [14, "Biết {A} = {D}, AC = DF, {C} = {F}. Khi đó △ABC = △DEF theo trường hợp __.", ["g.c.g", "c.g.c", "c.c.c"], "Góc A và góc C cùng kề với cạnh AC."],
+      [14, "Biết AC = DF, {C} = {F}, BC = EF. Khi đó △ABC = △DEF theo trường hợp __.", ["c.g.c", "g.c.g", "c.c.c"], "Góc C xen giữa hai cạnh AC và BC."],
+      [14, "Đã có BC = EF, {B} = {E}. Cần thêm điều kiện nào để △ABC = △DEF theo trường hợp c.g.c?", ["AB = DE", "AC = DF", "{C} = {F}"], "Góc B xen giữa hai cạnh BA và BC nên cần thêm AB = DE."],
+      [14, "Đã có BC = EF, {C} = {F}. Cần thêm điều kiện nào để △ABC = △DEF theo trường hợp g.c.g?", ["{B} = {E}", "{A} = {D}", "AC = DF"], "Hai góc kề với cạnh BC là góc B và góc C nên cần thêm {B} = {E}."],
+      [14, "Trường hợp g.c.g cần hai cặp cạnh bằng nhau.", 0, "Trường hợp g.c.g cần một cặp cạnh bằng nhau và hai cặp góc kề với cạnh đó bằng nhau."],
+      [14, "Trường hợp c.g.c cần hai cặp cạnh bằng nhau và cặp góc xen giữa bằng nhau.", 1, "c.g.c là cạnh – góc – cạnh, góc phải xen giữa hai cạnh."],
+      [14, "Hai đoạn thẳng AB và CD cắt nhau tại trung điểm O của mỗi đoạn. Khi đó △OAC = △OBD theo trường hợp __.", ["c.g.c", "g.c.g", "c.c.c"], "OA = OB, {AOC} = {BOD} (hai góc đối đỉnh), OC = OD."],
+      [14, "Oz là tia phân giác của góc xOy. Lấy A trên Ox, B trên Oy sao cho OA = OB, lấy M trên Oz (M khác O). Khi đó △OAM = △OBM theo trường hợp __.", ["c.g.c", "g.c.g", "c.c.c"], "OA = OB, {AOM} = {BOM}, OM là cạnh chung."],
+      [14, "Hai tam giác ABC và ADC có {BAC} = {DAC}, {BCA} = {DCA}. Cạnh chung để kết luận theo trường hợp g.c.g là __.", ["AC", "BC", "BD"], "Cạnh AC kề với cả hai cặp góc bằng nhau nên △ABC = △ADC (g.c.g)."],
+      [14, "Nếu △ABC = △DEF (c.g.c) thì AC = DF.", 1, "Hai tam giác đã bằng nhau thì mọi cặp cạnh tương ứng đều bằng nhau."],
+      [14, "Muốn chứng minh hai đoạn thẳng bằng nhau, em có thể chứng minh hai tam giác nhận hai đoạn đó làm cạnh tương ứng __.", ["bằng nhau", "có chung đỉnh", "có chung cạnh"], "Hai tam giác bằng nhau thì các cạnh tương ứng bằng nhau."],
+      [14, "Tứ giác ABCD có AB // CD. Góc bằng góc BAC là __.", ["{ACD}", "{CAD}", "{ACB}"], "{BAC} và {ACD} là hai góc so le trong."],
+      [14, "Nếu M là trung điểm của BC thì hai tam giác ABM và ACM luôn bằng nhau.", 0, "Mới có MB = MC và cạnh chung AM, còn thiếu một điều kiện, ví dụ AB = AC."],
+      [14, "M là trung điểm của BC, AM ⊥ BC. Khi đó △ABM = △ACM (c.g.c) vì MB = MC, AM là cạnh chung và {AMB} = {AMC} = __.", ["90°", "60°", "45°"], "AM ⊥ BC nên hai góc AMB và AMC cùng bằng 90°."],
+      [14, "Theo các kí hiệu trong hình, hai tam giác bằng nhau theo trường hợp __.", ["c.g.c", "g.c.g", "c.c.c"], "Hình cho hai cặp cạnh bằng nhau và cặp góc xen giữa bằng nhau.", [{ d: "ABC", g: [70, 48], c: [1, 0, 2], a: [1] }, { d: "DEF", g: [70, 48], c: [1, 0, 2], a: [1] }]],
+      [14, "Theo các kí hiệu trong hình, hai tam giác bằng nhau theo trường hợp __.", ["g.c.g", "c.g.c", "c.c.c"], "Hình cho một cặp cạnh bằng nhau và hai cặp góc kề với cạnh đó bằng nhau.", [{ d: "ABC", g: [70, 48], c: [1], a: [1, 2] }, { d: "DEF", g: [70, 48], c: [1], a: [1, 2], l: 1 }]],
+      [14, "Các kí hiệu trong hình đã đủ để kết luận hai tam giác bằng nhau theo trường hợp c.g.c.", 0, "Cặp góc bằng nhau trong hình không xen giữa hai cặp cạnh bằng nhau.", [{ d: "ABC", g: [70, 48], c: [1, 2], a: [1] }, { d: "DEF", g: [70, 48], c: [1, 2], a: [1] }]],
+      [15, "Tam giác DEF vuông tại F có cạnh huyền là __.", ["DE", "DF", "EF"], "Cạnh huyền là cạnh đối diện với góc vuông F."],
+      [15, "Tam giác ABC vuông tại C. Góc nhọn kề với cạnh góc vuông BC là __.", ["góc B", "góc A", "góc C"], "Góc B là góc nhọn có một cạnh chứa BC. Góc C là góc vuông."],
+      [15, "Tam giác HIK vuông tại H. Hai cạnh góc vuông là hai cạnh nào?", ["HI và HK", "IH và IK", "KH và KI"], "Hai cạnh góc vuông cùng xuất phát từ đỉnh góc vuông H."],
+      [15, "△ABC vuông tại A, △MNP vuông tại M, AB = MN, AC = MP. Cách viết nào đúng?", ["△ABC = △MNP", "△ABC = △MPN", "△ABC = △NMP"], "A tương ứng với M, B tương ứng với N, C tương ứng với P."],
+      [15, "△ABC vuông tại B, △DEF vuông tại E, AC = DF, {A} = {D}. Hai tam giác bằng nhau theo trường hợp __.", ["cạnh huyền – góc nhọn", "cạnh huyền – cạnh góc vuông", "cạnh góc vuông – góc nhọn kề"], "AC và DF là hai cạnh huyền, góc A và góc D là hai góc nhọn."],
+      [15, "△ABC vuông tại B, △DEF vuông tại E, AC = DF, BC = EF. Hai tam giác bằng nhau theo trường hợp __.", ["cạnh huyền – cạnh góc vuông", "hai cạnh góc vuông", "cạnh huyền – góc nhọn"], "AC và DF là hai cạnh huyền, BC và EF là hai cạnh góc vuông."],
+      [15, "△ABC vuông tại C, △DEF vuông tại F, AC = DF, {A} = {D}. Hai tam giác bằng nhau theo trường hợp __.", ["cạnh góc vuông – góc nhọn kề", "cạnh huyền – góc nhọn", "hai cạnh góc vuông"], "AC là cạnh góc vuông, góc A là góc nhọn kề với cạnh AC."],
+      [15, "△MNP vuông tại M, △HIK vuông tại H, MN = HI. Cần thêm điều gì để hai tam giác bằng nhau theo trường hợp hai cạnh góc vuông?", ["MP = HK", "NP = IK", "{N} = {I}"], "Cạnh góc vuông còn lại của hai tam giác là MP và HK."],
+      [15, "△MNP vuông tại M, △HIK vuông tại H, NP = IK. Cần thêm điều gì để hai tam giác bằng nhau theo trường hợp cạnh huyền – góc nhọn?", ["{N} = {I}", "MN = HI", "MP = HK"], "Đã có hai cạnh huyền bằng nhau, cần thêm một cặp góc nhọn bằng nhau."],
+      [15, "△MNP vuông tại M, △HIK vuông tại H, MN = HI. Cần thêm điều gì để hai tam giác bằng nhau theo trường hợp cạnh góc vuông – góc nhọn kề?", ["{N} = {I}", "{P} = {K}", "NP = IK"], "Góc nhọn kề với cạnh MN là góc N, góc nhọn kề với cạnh HI là góc I."],
+      [15, "Tam giác ABC vuông tại A có cạnh huyền là AB.", 0, "Cạnh huyền là cạnh đối diện với góc vuông A, đó là BC."],
+      [15, "Hai tam giác vuông có một cặp cạnh góc vuông bằng nhau thì bằng nhau.", 0, "Cần thêm cặp cạnh góc vuông còn lại, cặp cạnh huyền hoặc một cặp góc nhọn tương ứng bằng nhau."],
+      [15, "Hai tam giác vuông có một cặp cạnh góc vuông bằng nhau và cặp góc nhọn kề với cạnh đó bằng nhau thì bằng nhau.", 1, "Đây là trường hợp cạnh góc vuông – góc nhọn kề."],
+      [15, "Trường hợp cạnh huyền – cạnh góc vuông chỉ dùng cho hai tam giác __.", ["vuông", "cân", "nhọn"], "Chỉ tam giác vuông mới có cạnh huyền và cạnh góc vuông."],
+      [15, "Trường hợp hai cạnh góc vuông chính là trường hợp c.g.c, với góc xen giữa là góc vuông.", 1, "Góc vuông xen giữa hai cạnh góc vuông."],
+      [15, "Theo các kí hiệu trong hình, hai tam giác vuông bằng nhau theo trường hợp __.", ["hai cạnh góc vuông", "cạnh huyền – cạnh góc vuông", "cạnh góc vuông – góc nhọn kề"], "Hình cho hai cặp cạnh góc vuông bằng nhau.", [{ d: "ABC", g: [90, 38], v: 0, c: [1, 0, 2] }, { d: "DEF", g: [90, 38], v: 0, c: [1, 0, 2] }]],
+      [15, "Theo các kí hiệu trong hình, hai tam giác vuông bằng nhau theo trường hợp __.", ["cạnh huyền – góc nhọn", "cạnh góc vuông – góc nhọn kề", "cạnh huyền – cạnh góc vuông"], "Hình cho hai cạnh huyền BC, EF bằng nhau và cặp góc nhọn B, E bằng nhau.", [{ d: "ABC", g: [90, 38], v: 0, c: [0, 1], a: [0, 1] }, { d: "DEF", g: [90, 38], v: 0, c: [0, 1], a: [0, 1], l: 1 }]],
+      [15, "Theo các kí hiệu trong hình, hai tam giác vuông bằng nhau theo trường hợp __.", ["cạnh huyền – cạnh góc vuông", "hai cạnh góc vuông", "cạnh huyền – góc nhọn"], "Hình cho hai cạnh huyền BC, EF bằng nhau và hai cạnh góc vuông AC, DF bằng nhau.", [{ d: "ABC", g: [90, 38], v: 0, c: [0, 1, 2] }, { d: "DEF", g: [90, 38], v: 0, c: [0, 1, 2] }]],
+      [16, "Tam giác ABC cân tại A có cạnh đáy là __.", ["BC", "AB", "AC"], "Cạnh đáy là cạnh đối diện với đỉnh cân A."],
+      [16, "Tam giác DEF cân tại E. Hai góc ở đáy là hai góc nào?", ["góc D và góc F", "góc E và góc F", "góc D và góc E"], "Cạnh đáy là DF nên hai góc ở đáy là góc D và góc F."],
+      [16, "Tam giác ABC cân tại A có {C} = 65°. Số đo góc A bằng __.", ["50°", "65°", "115°"], "{B} = {C} = 65° nên {A} = 180° − 65° − 65° = 50°."],
+      [16, "Tam giác ABC cân tại A có {A} = 100°. Số đo góc B bằng __.", ["40°", "80°", "50°"], "{B} = (180° − 100°) : 2 = 40°."],
+      [16, "Tam giác MNP cân tại M có {N} = 45°. Tam giác MNP là tam giác __.", ["vuông cân", "đều", "tù"], "{P} = {N} = 45° nên {M} = 90°."],
+      [16, "Tam giác ABC có {B} = {C} = 55°. Tam giác ABC cân tại __.", ["A", "B", "C"], "Hai góc ở đáy là góc B và góc C nên tam giác cân tại A."],
+      [16, "Tam giác ABC có {A} = 70°, {B} = 40°. Tam giác ABC cân tại __.", ["B", "A", "C"], "{C} = 180° − 70° − 40° = 70° = {A} nên tam giác cân tại B."],
+      [16, "Tam giác có ba cạnh bằng nhau là tam giác đều.", 1, "Đây là định nghĩa tam giác đều."],
+      [16, "Mọi tam giác cân đều là tam giác đều.", 0, "Tam giác cân chỉ cần hai cạnh bằng nhau, tam giác đều phải có ba cạnh bằng nhau."],
+      [16, "Tam giác cân có thể là tam giác tù.", 1, "Ví dụ tam giác cân có ba góc bằng 100°, 40°, 40°."],
+      [16, "Góc ở đáy của tam giác cân có thể là góc tù.", 0, "Hai góc ở đáy bằng nhau, nếu cùng là góc tù thì tổng lớn hơn 180°."],
+      [16, "Tam giác đều có cạnh 6 cm thì chu vi bằng __.", ["18 cm", "12 cm", "24 cm"], "Ba cạnh bằng nhau nên chu vi bằng 6 · 3 = 18 (cm)."],
+      [16, "Tam giác ABC cân tại A có AB = 7 cm, BC = 4 cm. Chu vi tam giác bằng __.", ["18 cm", "11 cm", "15 cm"], "AC = AB = 7 cm nên chu vi bằng 7 + 7 + 4 = 18 (cm)."],
+      [16, "Điểm cách đều hai đầu mút của một đoạn thẳng thì nằm trên đường __ của đoạn thẳng đó.", ["trung trực", "phân giác", "song song"], "Đây là tính chất của đường trung trực của đoạn thẳng."],
+      [16, "Mỗi đoạn thẳng có đúng một đường trung trực.", 1, "Qua trung điểm của đoạn thẳng chỉ có một đường thẳng vuông góc với đoạn thẳng đó."],
+      [16, "Đường trung trực của AB cắt AB tại I. Biết AB = 10 cm. Độ dài IA bằng __.", ["5 cm", "10 cm", "2,5 cm"], "I là trung điểm của AB nên IA = 10 : 2 = 5 (cm)."],
+      [16, "Điểm M nằm trên đường trung trực của AB, M không thuộc AB. Tam giác MAB là tam giác __.", ["cân tại M", "cân tại A", "vuông tại M"], "MA = MB nên tam giác MAB cân tại M."],
+      [16, "Mọi đường thẳng vuông góc với AB đều là đường trung trực của AB.", 0, "Đường thẳng đó còn phải đi qua trung điểm của AB."],
+      [16, "Tam giác ABC vuông cân tại A. Hai cạnh nào bằng nhau?", ["AB và AC", "BA và BC", "CA và CB"], "Hai cạnh góc vuông AB và AC bằng nhau."],
+      [16, "Tam giác có hai góc bằng 60° là tam giác __.", ["đều", "vuông", "tù"], "Góc còn lại cũng bằng 60° nên ba góc bằng nhau."],
+      [16, "Số đo góc B trong hình bằng __.", ["72°", "36°", "54°"], "AB = AC nên tam giác ABC cân tại A, {B} = (180° − 36°) : 2 = 72°.", [{ d: "BCA", g: [72, 72], c: [0, 1, 1], n: ["?", "", "36°"] }]],
+      [16, "Theo các kí hiệu trong hình, tam giác ABC cân tại đỉnh nào?", ["đỉnh B", "đỉnh A", "đỉnh C"], "BA = BC nên tam giác ABC cân tại B.", [{ d: "ABC", g: [40, 100], c: [1, 1] }]]
+    ], NK = [
+      [12, "Tam giác ABC có {A} = 2 · {C}, {B} = 3 · {C}. Số đo góc B bằng __.", ["90°", "60°", "120°"], "{A} + {B} + {C} = 6 · {C} = 180° nên {C} = 30°, {B} = 3 · 30° = 90°."],
+      [12, "Tam giác ABC có {A} = 60°. Hai tia phân giác của góc B và góc C cắt nhau tại I. Số đo góc BIC bằng __.", ["120°", "60°", "150°"], "{IBC} + {ICB} = (180° − 60°) : 2 = 60° nên {BIC} = 180° − 60° = 120°."],
+      [12, "Tam giác ABC có {B} = 70°, {C} = 50°. Tia phân giác của góc A cắt BC tại D. Số đo góc ADB bằng __.", ["80°", "100°", "70°"], "{BAC} = 60° nên {BAD} = 30°. Do đó {ADB} = 180° − 70° − 30° = 80°."],
+      [12, "Tam giác ABC vuông tại A có {B} = 35°. Kẻ AH ⊥ BC tại H. Số đo góc HAC bằng __.", ["35°", "55°", "45°"], "{C} = 90° − 35° = 55°, tam giác AHC vuông tại H nên {HAC} = 90° − 55° = 35°."],
+      [13, "Cho △ABC = △DEF, {A} = 60°, {E} = 2 · {F}. Số đo góc B bằng __.", ["80°", "40°", "60°"], "{D} = {A} = 60° nên {E} + {F} = 120° hay 3 · {F} = 120°, {F} = 40°. Do đó {B} = {E} = 80°."],
+      [13, "Cho △ABC = △MNP. Chu vi tam giác MNP bằng 24 cm, AB = 7 cm, AC = 9 cm. Độ dài NP bằng __.", ["8 cm", "16 cm", "9 cm"], "MN = AB = 7 cm, MP = AC = 9 cm nên NP = 24 − 7 − 9 = 8 (cm)."],
+      [13, "Lấy A trên tia Ox, B trên tia Oy sao cho OA = OB. Điểm M nằm trong góc xOy và MA = MB. Khi đó tia OM là __ của góc xOy.", ["tia phân giác", "tia đối", "cạnh"], "△OAM = △OBM (c.c.c) nên {AOM} = {BOM}."],
+      [13, "Tứ giác ABCD có AB = CD, AD = BC. Góc nào chắc chắn bằng góc BAC?", ["{DCA}", "{BCA}", "{DAC}"], "△ABC = △CDA (c.c.c) nên {BAC} = {DCA}."],
+      [14, "Tam giác ABC có M là trung điểm của BC. Trên tia đối của tia MA lấy điểm D sao cho MD = MA. Khi đó hai đường thẳng AB và CD __.", ["song song", "vuông góc", "cắt nhau"], "△ABM = △DCM (c.g.c) nên {ABM} = {DCM}. Hai góc này ở vị trí so le trong nên AB // CD."],
+      [14, "Tam giác ABC có AB = 6 cm, AC = 8 cm, M là trung điểm của BC. Trên tia đối của tia MA lấy điểm D sao cho MD = MA. Độ dài CD bằng __.", ["6 cm", "8 cm", "4 cm"], "△ABM = △DCM (c.g.c) nên CD = AB = 6 cm."],
+      [14, "Cho góc nhọn xOy. Trên tia Ox lấy A, B, trên tia Oy lấy C, D sao cho OA = OC, OB = OD, OA < OB. Cách viết nào đúng?", ["△OAD = △OCB", "△OAD = △OBC", "△OAD = △CBO"], "OA = OC, góc O chung, OD = OB nên △OAD = △OCB (c.g.c)."],
+      [14, "Tứ giác ABCD có AB // CD, AD // BC. Khi đó △ABC = △CDA theo trường hợp __.", ["g.c.g", "c.g.c", "c.c.c"], "{BAC} = {DCA}, AC là cạnh chung, {BCA} = {DAC} (các cặp góc so le trong)."],
+      [15, "Tam giác ABC có AB < AC, M là trung điểm của BC. Kẻ BE và CF vuông góc với đường thẳng AM tại E và F. Khi đó △BME = △CMF theo trường hợp __.", ["cạnh huyền – góc nhọn", "cạnh huyền – cạnh góc vuông", "hai cạnh góc vuông"], "MB = MC là hai cạnh huyền, {BME} = {CMF} (hai góc đối đỉnh)."],
+      [15, "Tam giác ABC vuông tại A, AB = 5 cm. Tia phân giác của góc B cắt AC tại D. Kẻ DE ⊥ BC tại E. Độ dài BE bằng __.", ["5 cm", "10 cm", "2,5 cm"], "△ABD = △EBD (cạnh huyền – góc nhọn) nên BE = BA = 5 cm."],
+      [15, "Điểm M nằm trong góc nhọn xOy. Kẻ MA ⊥ Ox tại A, MB ⊥ Oy tại B. Biết MA = MB. Khi đó △OAM = △OBM theo trường hợp __.", ["cạnh huyền – cạnh góc vuông", "cạnh huyền – góc nhọn", "cạnh góc vuông – góc nhọn kề"], "OM là cạnh huyền chung, MA = MB là hai cạnh góc vuông."],
+      [15, "Tam giác nhọn ABC, kẻ BD ⊥ AC tại D, CE ⊥ AB tại E. Biết BD = CE. Khi đó △BCD = △CBE theo trường hợp __.", ["cạnh huyền – cạnh góc vuông", "cạnh huyền – góc nhọn", "hai cạnh góc vuông"], "BC là cạnh huyền chung, BD = CE là hai cạnh góc vuông."],
+      [16, "Tam giác ABC cân tại A có {B} = 65°, M là trung điểm của BC. Số đo góc BAM bằng __.", ["25°", "50°", "65°"], "△ABM = △ACM (c.c.c) nên {AMB} = 90°. Do đó {BAM} = 90° − 65° = 25°."],
+      [16, "Tam giác ABC cân tại A có {A} = 40°. Đường trung trực của AB cắt AC tại D. Số đo góc DBC bằng __.", ["30°", "40°", "70°"], "{ABC} = 70°. DA = DB nên {ABD} = {A} = 40°. Do đó {DBC} = 70° − 40° = 30°."],
+      [16, "Tam giác ABC có AC = 6 cm, BC = 9 cm. Đường trung trực của AB cắt cạnh BC tại D. Chu vi tam giác ACD bằng __.", ["15 cm", "12 cm", "21 cm"], "DA = DB nên AC + CD + DA = AC + CD + DB = AC + BC = 6 + 9 = 15 (cm)."],
+      [16, "Tam giác ABC cân tại A có {A} = 2 · {B}. Tam giác ABC là tam giác __.", ["vuông cân", "đều", "tù"], "{B} = {C} nên {A} + {B} + {C} = 4 · {B} = 180°, {B} = 45° và {A} = 90°."]
+    ];
+    function hve(D) {
+      const R = Math.PI / 180, W = 170, so1 = (x) => x.toFixed(1);
+      let s = "";
+      D.forEach((d, q) => {
+        const a = d.g[0] * R, b = d.g[1] * R, r = Math.sin(b) / Math.sin(a + b);
+        let P2 = [[0, 0], [1, 0], [r * Math.cos(a), -r * Math.sin(a)]];
+        if (d.l) P2 = P2.map((p) => [-p[0], p[1]]);
+        const x = P2.map((p) => p[0]), y = P2.map((p) => p[1]), x0 = Math.min(...x), y0 = Math.min(...y), w = Math.max(...x) - x0, h = -y0, k = Math.min(122 / w, 106 / h);
+        P2 = P2.map((p) => [q * W + W / 2 + (p[0] - x0 - w / 2) * k, 76 + (p[1] - y0 - h / 2) * k]);
+        const G2 = [(P2[0][0] + P2[1][0] + P2[2][0]) / 3, (P2[0][1] + P2[1][1] + P2[2][1]) / 3], dv = (A, B) => {
+          const u = B[0] - A[0], v = B[1] - A[1], l = Math.hypot(u, v);
+          return [u / l, v / l];
+        };
+        s += `<path d="M${P2.map((p) => so1(p[0]) + " " + so1(p[1])).join("L")}Z" fill="#eef7f3" stroke="#1c1a12" stroke-width="2.4" stroke-linejoin="round"/>`;
+        P2.forEach((p, i) => {
+          const A = P2[(i + 1) % 3], B = P2[(i + 2) % 3], u = dv(p, A), v = dv(p, B), e = dv(G2, p), m = dv([0, 0], [u[0] + v[0], u[1] + v[1]]), kc = Math.min(58, Math.max(33, 14 / Math.sin(Math.acos(u[0] * v[0] + u[1] * v[1]) / 2))), f = u[0] * v[1] - u[1] * v[0] > 0 ? 1 : 0;
+          s += `<text x="${so1(p[0] + e[0] * 14)}" y="${so1(p[1] + e[1] * 14 + 6)}" text-anchor="middle" font-size="17" font-weight="700" fill="#1c1a12">${d.d[i]}</text>`;
+          if (d.v === i) s += `<path d="M${so1(p[0] + u[0] * 12)} ${so1(p[1] + u[1] * 12)}l${so1(v[0] * 12)} ${so1(v[1] * 12)}L${so1(p[0] + v[0] * 12)} ${so1(p[1] + v[1] * 12)}" fill="none" stroke="#d63a33" stroke-width="2"/>`;
+          const nc = (d.a || [])[i] || ((d.n || [])[i] ? 1 : 0);
+          for (let j = 0; j < nc; j++) {
+            const c = 15 + j * 5;
+            s += `<path d="M${so1(p[0] + u[0] * c)} ${so1(p[1] + u[1] * c)}A${c} ${c} 0 0 ${f} ${so1(p[0] + v[0] * c)} ${so1(p[1] + v[1] * c)}" fill="none" stroke="#d63a33" stroke-width="2"/>`;
+          }
+          if ((d.n || [])[i]) s += `<text x="${so1(p[0] + m[0] * kc)}" y="${so1(p[1] + m[1] * kc + 5)}" text-anchor="middle" font-size="15" font-weight="700" fill="#b3261e">${d.n[i]}</text>`;
+          const t = (d.c || [])[i] || 0;
+          for (let j = 0; j < t; j++) {
+            const o = (j - (t - 1) / 2) * 5, X = (p[0] + A[0]) / 2 + u[0] * o, Y = (p[1] + A[1]) / 2 + u[1] * o;
+            s += `<path d="M${so1(X - u[1] * 7)} ${so1(Y + u[0] * 7)}L${so1(X + u[1] * 7)} ${so1(Y - u[0] * 7)}" stroke="#1f4fbf" stroke-width="2.4"/>`;
+          }
+        });
+      });
+      return `<svg class="nthv" viewBox="0 0 ${W * D.length} 152" style="max-width:${D.length * 210}px" role="img" aria-label="Hình vẽ ${D.map((d) => "tam giác " + d.d).join(" và ")}">${s}</svg>`;
+    }
     const KHO = () => {
       const o = {};
       CG.LT.forEach((x, i) => {
@@ -4623,6 +4777,8 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
       });
       OQ.CH.forEach((x, i) => o["c" + i] = x);
       OQ.QUAN.forEach((x, i) => o["q" + i] = x);
+      NX.forEach((x, i) => o["n" + i] = x);
+      NK.forEach((x, i) => o["qn" + i] = x);
       return o;
     };
     let K = null;
@@ -4672,7 +4828,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
         });
         return Object.keys(c).length ? { c, x: so(x.x, 5, 500, 20) } : null;
       }).filter(Boolean);
-      const t = { xu: so(d.xu, 0, 999999, 0), xp: so(d.xp, 0, 99999, 0), o, kho: kho2, co, nha: co.includes(d.nha) && DO[d.nha][0] == "n" ? d.nha : "n0", cho, don, ngay: ngay(d.ngay), nay: so(d.nay, 0, NGAY, 0), qua: so(d.qua, 0, QUA - 1, 0), hoi: ma(d.hoi), sai: ma(d.sai), bai: so(d.bai, 12, 16, 0), cham: so(d.cham, 0, 9999, d.xp > 0 ? 1 : 0), ngayHoa: ngay(d.ngayHoa), thu: so(d.thu, 0, 99999, 0), dau: ngay(d.dau) || homNay(), t: so(d.t, 0, 9e15, 0) };
+      const t = { xu: so(d.xu, 0, 999999, 0), xp: so(d.xp, 0, 99999, 0), o, kho: kho2, co, nha: co.includes(d.nha) && DO[d.nha][0] == "n" ? d.nha : "n0", cho, don, ngay: ngay(d.ngay), nay: Math.min(NGAY, so(d.nay, 0, 99, 0)), qua: so(d.qua, 0, QUA - 1, 0), hoi: ma(d.hoi), sai: ma(d.sai), bai: so(d.bai, 12, 16, 0), cham: so(d.cham, 0, 9999, d.xp > 0 ? 1 : 0), ngayHoa: ngay(d.ngayHoa), thu: so(d.thu, 0, 99999, 0), dau: ngay(d.dau) || homNay(), t: so(d.t, 0, 9e15, 0) };
       const cu = T;
       T = t;
       while (t.don.length < 3) t.don.push(donMoi());
@@ -4798,10 +4954,10 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
         T.bai = b2;
         return r;
       }
-      const k = L[rnd(L.length)], [b, q, o, g] = K[k];
+      const k = L[rnd(L.length)], [b, q, o, g, hv] = K[k];
       T.hoi = T.hoi.filter((x) => x != k).concat(k);
       if (T.hoi.length >= Object.keys(K).length) T.hoi = T.hoi.slice(-20);
-      return { k, b, kho: kho2, q: hat(q), g: hat(g), ds: typeof o == "number", o: typeof o == "number" ? [["Đúng", o], ["Sai", 1 - o]] : mix(o.map((x, j) => [hat(x), +!j])) };
+      return { k, b, kho: kho2, hv: hv ? hve(hv) : "", q: hat(q), g: hat(g), ds: typeof o == "number", o: typeof o == "number" ? [["Đúng", o], ["Sai", 1 - o]] : mix(o.map((x, j) => [hat(x), +!j])) };
     }
     const cau = (c, da) => c.q.replace("__", da ? `<u>${c.o.find((x) => x[1])[0]}</u>` : '<span aria-label="chỗ trống">………</span>') + (da && !c.ds && !c.q.includes("__") ? `<br>Đáp án: <u>${c.o.find((x) => x[1])[0]}</u>.` : "");
     const cayVe = (o, moi) => {
@@ -4847,7 +5003,7 @@ if(!String.prototype.matchAll)String.prototype.matchAll=function(r){var a=[],m,x
       if (m == "hat") h = dau() + `<h3>Em gieo hạt gì?</h3><div class="nto">${Object.keys(CAY).map((c) => `<button data-k="h${c}"${mo(c) ? "" : " disabled"}>${hinhC(c)}${CAY[c].t}<small>${mo(c) ? `${CAY[c].n} câu đúng<br>bán ${CAY[c].g} xu` : `Mở ở cấp ${CAY[c].c}`}</small></button>`).join("")}</div>${ve_("Để sau")}`;
       if (m == "hoi" || m == "tl") {
         const c = G.c, tl = m == "tl", L = G.lam;
-        h = dau() + `<div class="nth"><p>${tl ? "" : `<small>${L.k == "mua" ? `Câu hỏi khó để mua ${DO[L.id][1]}` : L.k == "gieo" ? `Gieo ${CAY[L.c].t.toLowerCase()}` : `Tưới ${CAY[T.o[L.i].c].t.toLowerCase()}`}</small><br>${c.ds ? "Câu sau đúng hay sai?" : c.q.includes("__") ? "Em điền vào chỗ trống:" : "Em chọn câu trả lời đúng:"}`}</p><p><b>${cau(c, tl)}</b></p></div>` + (tl ? `<div class="mmnote${G.dg ? " ok" : ""}" role="status"><p><b>${G.dg ? G.xong : L.k == "mua" ? "Chưa đúng, em chưa mua được." : "Chưa đúng, cây chưa lớn thêm."}</b> ${c.ds ? `Câu này ${c.o[0][1] ? "đúng" : "sai"}. ` : ""}${c.g}</p>${G.quaMoi ? '<button data-k="qua">Chọn quà</button>' : (G.tiep ? `<button data-k="nua">${G.dg ? "Tưới tiếp" : "Thử câu khác"}</button>` : "") + ve_()}</div>` : `<div class="ntt">${c.o.map((x, i) => `<button data-k="t${i}">${x[0]}</button>`).join("")}</div>`);
+        h = dau() + `<div class="nth"><p>${tl ? "" : `<small>${L.k == "mua" ? `Câu hỏi khó để mua ${DO[L.id][1]}` : L.k == "gieo" ? `Gieo ${CAY[L.c].t.toLowerCase()}` : `Tưới ${CAY[T.o[L.i].c].t.toLowerCase()}`}</small><br>${c.ds ? "Câu sau đúng hay sai?" : c.q.includes("__") ? "Em điền vào chỗ trống:" : "Em chọn câu trả lời đúng:"}`}</p>${c.hv}<p><b>${cau(c, tl)}</b></p></div>` + (tl ? `<div class="mmnote${G.dg ? " ok" : ""}" role="status"><p><b>${G.dg ? G.xong : L.k == "mua" ? "Chưa đúng, em chưa mua được." : "Chưa đúng, cây chưa lớn thêm."}</b> ${c.ds ? `Câu này ${c.o[0][1] ? "đúng" : "sai"}. ` : ""}${c.g}</p>${G.quaMoi ? '<button data-k="qua">Chọn quà</button>' : (G.tiep ? `<button data-k="nua">${G.dg ? "Tưới tiếp" : "Thử câu khác"}</button>` : "") + ve_()}</div>` : `<div class="ntt">${c.o.map((x, i) => `<button data-k="t${i}">${x[0]}</button>`).join("")}</div>`);
       }
       if (m == "qua") h = `<h3>Em được chọn một món quà!</h3><p>Em đã trả lời đúng ${QUA} câu.</p><div class="nto">${G.ds.map((k) => k == "xu" ? `<button data-k="qxu"><svg viewBox="-40 -74 80 80" aria-hidden="true"><circle cx="0" cy="-34" r="26" fill="#ffd23f" stroke="#c98a00" stroke-width="5"/><path d="M0 -52L16 -24H-16Z" fill="#c98a00"/></svg>40 xu</button>` : `<button data-k="q${k}">${hinh(k)}${DO[k][1]}</button>`).join("")}</div>`;
       if (m == "don") h = dau() + `<h3>Đơn hàng</h3>${noi(G.tin, G.ok)}${T.don.map((d, i) => {
